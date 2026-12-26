@@ -1,7 +1,8 @@
-Cocosmos Web / 星际漫游 — 非官方社区移植
+Cocosmos Web / 星际漫游 — 原作与开源许可
 
 原作：《掌中宇宙》（Cocosmos）
 原作者：圣子（DuskyHuang） · 参赛团队：星空守望者
+Web 版：Xtaiyang 基于原作继续开发
 上游：https://gitcode.com/cocos_projects/xkswz
 版本：8cba60886f0edaaf30045d45b4281ea799ea3d07
 许可：Apache License 2.0，见 LICENSE。

@@ -1,12 +1,13 @@
-《掌中宇宙》· 非官方网页移植 / Unofficial WebGL port
-Based on 掌中宇宙 (Cocosmos), 星空守望者, DuskyHuang 圣子
-https://gitcode.com/cocos_projects/xkswz
+《掌中宇宙》（Cocosmos）· 原作与开源许可
+原作：圣子（DuskyHuang）· 星空守望者团队
+Web 版：Xtaiyang 基于原作继续开发
+原作源码：https://gitcode.com/cocos_projects/xkswz
 作者自述：https://mp.weixin.qq.com/s/RmKFeaEBpmWWoUg4CgXXFg
-社区移植：https://github.com/Xtaiyang/cocosmos-web
+Web 版源码：https://github.com/Xtaiyang/cocosmos-web
 Source revision 8cba60886f0edaaf30045d45b4281ea799ea3d07
 Apache License 2.0 (Apache-2.0.txt). See changes.txt for port changes.
 This is not the original website, nor is it endorsed by the author or Cocos.
-本社区版在上述原作源码基础上继续开发，具体修改见 NOTICE.txt 与 changes.txt。
+本 Web 版不代表原作者、参赛团队或 Cocos 官方。具体修改见 NOTICE.txt 与 changes.txt。
 仅供本地技术验证。以下是公开来源比对线索，不代表已确认全部权属或完成分发授权。
 
 星座插画：南北天图集抽样与 Johan Meuris 为 Stellarium 创作的插画高度吻合。

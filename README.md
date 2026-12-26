@@ -1,8 +1,8 @@
 # 星际漫游 · Cocosmos Web
 
-**原作者：圣子（DuskyHuang）｜参赛团队：星空守望者｜原作：《掌中宇宙》**
+**原作：圣子（DuskyHuang）· 星空守望者团队｜Web 版：Xtaiyang 基于原作继续开发**
 
-[作者自述](https://mp.weixin.qq.com/s/RmKFeaEBpmWWoUg4CgXXFg) · [原工程](https://gitcode.com/cocos_projects/xkswz) · [原作演示](https://www.bilibili.com/video/BV1u46uYmEks/) · [许可与致谢](NOTICE)
+[作者自述](https://mp.weixin.qq.com/s/RmKFeaEBpmWWoUg4CgXXFg) · [原工程](https://gitcode.com/cocos_projects/xkswz) · [原作演示](https://www.bilibili.com/video/BV1u46uYmEks/) · [原作与开源许可](NOTICE)
 
 本仓库在圣子（DuskyHuang）和星空守望者团队开源的《掌中宇宙》参赛工程基础上继续开发，面向浏览器和天文科普。原作实现了从行星近景到可观测宇宙的连续缩放。本社区版延续原作的天体模拟、相机和交互逻辑，增加 WebGL 构建、快捷漫游和可定制的启动页。它不是原站备份，也不代表原作者或 Cocos 官方。
 
