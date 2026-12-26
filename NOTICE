@@ -1,0 +1,16 @@
+Cocosmos Web / 星际漫游 — 非官方社区移植
+
+原作：《掌中宇宙》（Cocosmos）
+原作者：圣子（DuskyHuang） · 参赛团队：星空守望者
+上游：https://gitcode.com/cocos_projects/xkswz
+版本：8cba60886f0edaaf30045d45b4281ea799ea3d07
+许可：Apache License 2.0，见 LICENSE。
+
+本项目贡献者编写 WebGL 构建与资源适配工具、中文启动页、镜头配置、
+快速漫游菜单和合成音频生成器。构建时另行编译 Web UI 合批代码，
+调整纹理与动画加载、启动流程和镜头速度，移除原站备案号与原音频。
+具体文件变更见本地构建生成的 changes.txt。
+
+本仓库不分发上游 HAP 和美术、字库、音频等资源。
+第三方内容不因本项目的许可而重新授权；已知许可与待核实来源见 credits.txt。
+本项目不代表原作者、参赛团队或 Cocos 官方。

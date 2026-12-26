@@ -1,0 +1,25 @@
+{
+  "name": "cocosmos-web",
+  "license": "Apache-2.0",
+  "private": true,
+  "scripts": {
+    "setup": "python3 tools/setup.py",
+    "build": "node tools/engine.cjs && npm run web",
+    "web": "python3 tools/pack.py && npm run page",
+    "page": "python3 tools/page.py",
+    "test": "python3 tools/check.py",
+    "start": "python3 -m http.server 8173 --bind 127.0.0.1 --directory dist"
+  },
+  "dependencies": {
+    "systemjs": "6.15.1"
+  },
+  "devDependencies": {
+    "@babel/plugin-proposal-class-properties": "7.18.6",
+    "@cocos/box2d": "1.0.1",
+    "@cocos/cannon": "1.2.8",
+    "@cocos/ccbuild": "2.2.9",
+    "@cocos/dragonbones-js": "1.0.2",
+    "chalk": "4.1.2",
+    "typescript": "5.6.3"
+  }
+}

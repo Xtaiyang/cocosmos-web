@@ -1,0 +1,49 @@
+《掌中宇宙》· 非官方网页移植 / Unofficial WebGL port
+Based on 掌中宇宙 (Cocosmos), 星空守望者, DuskyHuang 圣子
+https://gitcode.com/cocos_projects/xkswz
+作者自述：https://mp.weixin.qq.com/s/RmKFeaEBpmWWoUg4CgXXFg
+社区移植：https://github.com/Xtaiyang/cocosmos-web
+Source revision 8cba60886f0edaaf30045d45b4281ea799ea3d07
+Apache License 2.0 (Apache-2.0.txt). See changes.txt for port changes.
+This is not the original website, nor is it endorsed by the author or Cocos.
+仅供本地技术验证。以下是公开来源比对线索，不代表已确认全部权属或完成分发授权。
+
+星座插画：南北天图集抽样与 Johan Meuris 为 Stellarium 创作的插画高度吻合。
+上游图集对图案进行了缩放和 RGB 通道合并。参考原图与 Free Art License：
+https://github.com/Stellarium/stellarium/blob/v23.4/CREDITS.md#L332-L336
+https://github.com/Stellarium/stellarium/tree/master/skycultures/modern/illustrations
+https://artlibre.org/licence/lal/en/
+请确认原图版本、改图作者以及改图的许可和单独获取方式。
+
+天体地图：部分太阳、行星与云层贴图与 Solar System Scope / INOVE 高度吻合。
+上游资源有分片、缩放和格式转换。原图及署名许可：
+https://www.solarsystemscope.com/textures/
+https://creativecommons.org/licenses/by/4.0/
+
+科普介绍：部分中文段落与维基百科贡献者编写的下列条目重合。
+中文存在简繁转换与节选。需核对实际版本、编辑历史、相同方式共享及其他来源。
+https://zh.wikipedia.org/wiki/柯伊伯带
+https://zh.wikipedia.org/wiki/婚神星
+https://zh.wikipedia.org/wiki/灶神星
+https://creativecommons.org/licenses/by-sa/4.0/
+
+巡游文字包含毛泽东《七律二首·送瘟神》其一节选。其他诗文、位图字体、
+深空图片、星表、界面和模型等仍需逐项核实。原音轨已全部替换为合成音频。
+
+Cocos Engine 3.8.3: MIT (Cocos-Engine.txt)
+zlib.js: MIT, Copyright (c) 2012 imaya (zlib.js_license.txt)
+SystemJS 6.15.1: MIT (SystemJS.txt)
+default-passive-events 2.0.0: MIT (default-passive-events.txt)
+@dusky/ts-common 1.1.0 and @dusky/ts-def 1.0.5: ISC, author dusky
+
+Permission to use, copy, modify, and/or distribute this software for any
+purpose with or without fee is hereby granted, provided that the above
+copyright notice and this permission notice appear in all copies.
+
+THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES
+WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF
+MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR
+ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES
+WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
+ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF
+OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
