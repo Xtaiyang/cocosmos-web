@@ -1,0 +1,27 @@
+{
+  "ver": "1.7.1",
+  "importer": "effect",
+  "imported": true,
+  "uuid": "cdb5387b-7cd8-47d4-ab6e-06f65bebe7e6",
+  "files": [
+    ".json"
+  ],
+  "subMetas": {},
+  "userData": {
+    "combinations": [
+      {
+        "USE_INSTANCING": [
+          true
+        ],
+        "USE_INSTANCE_UV": [
+          false,
+          true
+        ],
+        "PASS_INSTANCE_UV": [
+          false,
+          true
+        ]
+      }
+    ]
+  }
+}

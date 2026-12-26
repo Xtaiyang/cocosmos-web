@@ -1,0 +1,156 @@
+/**
+ * @shader 天体物理表面着色器（实例化参数）
+ * @author DuskyHuang 圣子
+ * @description 提供PBR、实例化合图、法线贴图等，使用在矮行星、大卫星的星表。
+*/
+
+CCEffect %{
+  techniques:
+  - name: opaque
+    passes:
+    - vert: pbr-solid-vs
+      frag: pbr-solid-fs
+      properties:
+        mainTexture:              { value: grey, target: albedoMap, editor: { displayName: Surface Land Sheet } }
+        mainColor:                { value: [1.0, 1.0, 1.0, 1.0], target: albedo, linear: true, editor: { displayName: Surface Color, type: color } }
+        albedoScale:              { value: [1.0, 1.0, 1.0], target: albedoScaleAndCutoff.xyz, editor: { displayName: Surface Color Scale } }
+        tilingOffset:             { value: [1.0, 1.0, 0.0, 0.0] }
+        normalMap:                { value: normal, editor: { displayName: Mountain Sheet, parent: USE_MOUNTAIN_SHEET } }
+        normalStrength:           { value: 1.0, target: albedoScaleAndCutoff.w, editor: { displayName: Mountain Strength, slide: true, range: [0, 5.0, 0.01] }, parent: USE_MOUNTAIN_SHEET }
+        occlusion:                { value: 0.0, target: pbrParams.x, editor: { slide: true, range: [0, 1.0, 0.01] } }
+        roughness:                { value: 1.0, target: pbrParams.y, editor: { slide: true, range: [0, 1.0, 0.01] } }
+        metallic:                 { value: 0.0, target: pbrParams.z, editor: { slide: true, range: [0, 1.0, 0.01] } }
+        specular:                 { value: 0.5, target: pbrParams.w, editor: { slide: true, range: [0, 1.0, 0.01] } }
+        pbrMap:                   { value: grey }
+        solarPos:                 { value: [0.0, 0.0, 0.0], target: solarParams.xyz, editor: { displayName: Solar World Position, parent: USE_SOLAR_LIGHT }}
+        solarStrength:            { value: 1.0, target: solarParams.w, editor: { displayName: Solar Light Strength, parent: USE_SOLAR_LIGHT }}
+    - &forward-add
+      vert: pbr-solid-vs
+      frag: pbr-solid-fs
+      phase: forward-add
+      propertyIndex: 0
+      embeddedMacros: { CC_FORWARD_ADD: true }
+      depthStencilState:
+        depthFunc: equal
+        depthTest: true
+        depthWrite: false
+      blendState:
+        targets:
+        - blend: true
+          blendSrc: one
+          blendDst: one
+          blendSrcAlpha: zero
+          blendDstAlpha: one
+}%
+
+CCProgram shared-ubos %{
+  uniform Constants {
+    vec4 tilingOffset;
+    vec4 albedo;
+    vec4 albedoScaleAndCutoff;
+    vec4 pbrParams;
+    vec4 solarParams;
+  };
+}%
+
+CCProgram macro-remapping %{
+
+  #pragma define-meta USE_SOLAR_LIGHT
+
+  #if USE_MOUNTAIN_SHEET
+    // #define CC_SURFACES_USE_TANGENT_SPACE 1
+  #endif
+  #define CUSTOM_SOLAR_LIGHT USE_SOLAR_LIGHT
+}%
+
+CCProgram surface-vertex %{
+  #if USE_INSTANCING 
+    #pragma format(RGBA8)
+    in vec4 instanced_uv;
+  #endif
+
+  #define CC_SURFACES_VERTEX_MODIFY_UV
+  void SurfacesVertexModifyUV(inout SurfacesStandardVertexIntermediate In)
+  {
+    In.texCoord = In.texCoord * tilingOffset.xy + tilingOffset.zw;
+    #if USE_INSTANCING
+        In.texCoord = In.texCoord * instanced_uv.xy + instanced_uv.zw;
+    #endif
+  }
+}%
+
+CCProgram surface-fragment %{
+
+  uniform sampler2D albedoMap;
+
+  #if USE_MOUNTAIN_SHEET
+    uniform sampler2D normalMap;
+  #endif
+  #if USE_PBR_MAP
+    uniform sampler2D pbrMap;
+  #endif
+  #define CC_SURFACES_FRAGMENT_MODIFY_BASECOLOR_AND_TRANSPARENCY
+  vec4 SurfacesFragmentModifyBaseColorAndTransparency()
+  {
+    vec4 baseColor = albedo;
+
+    vec4 texColor = texture(albedoMap, v_uv);
+    texColor.rgb = SRGBToLinear(texColor.rgb);
+    baseColor *= texColor;
+
+    baseColor.rgb *= albedoScaleAndCutoff.xyz;
+    return baseColor;
+  }
+  
+  #define CC_SURFACES_FRAGMENT_MODIFY_WORLD_NORMAL
+  vec3 SurfacesFragmentModifyWorldNormal()
+  {
+    vec3 normal = FSInput_worldNormal;
+    #if USE_MOUNTAIN_SHEET
+      vec3 nmmp = texture(normalMap, v_uv).xyz - vec3(0.5);
+      normal = CalculateNormalFromTangentSpace(nmmp, albedoScaleAndCutoff.w, normalize(normal.xyz), normalize(FSInput_worldTangent), FSInput_mirrorNormal);
+    #endif
+
+    return normalize(normal);
+  }
+
+
+  #define CC_SURFACES_FRAGMENT_MODIFY_PBRPARAMS
+  vec4 SurfacesFragmentModifyPBRParams()
+  {
+    vec4 pbr = pbrParams;
+    pbr.x = 1.0;
+    #if USE_PBR_MAP
+      vec4 res = texture(pbrMap, v_uv);
+      pbr.x = mix(1.0, res.r, pbrParams.x);
+      pbr.y *= res.g;
+      pbr.z *= res.b;
+      pbr.w *= res.a;
+    #endif
+
+    return pbr;
+  }
+}%
+
+CCProgram pbr-solid-vs %{
+  precision highp float;
+  #include <macro-remapping>
+  #include <surfaces/effect-macros/common-macros>
+  #include <surfaces/includes/common-vs>
+  #include <shared-ubos>
+  #include <surface-vertex>
+  #include <surfaces/includes/standard-vs>
+  #include <shading-entries/main-functions/render-to-scene/vs>
+}%
+
+CCProgram pbr-solid-fs %{
+  precision highp float;
+  #include <macro-remapping>
+  #include <surfaces/effect-macros/common-macros>
+  #include <surfaces/includes/common-fs>
+  #include <shared-ubos>
+  #include <surface-fragment>
+  #include <lighting-models/includes/standard>
+  #include <surfaces/includes/standard-fs>
+  #include <shading-entries/main-functions/render-to-scene/fs>
+}%

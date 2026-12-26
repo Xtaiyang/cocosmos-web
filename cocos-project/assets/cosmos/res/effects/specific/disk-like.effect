@@ -1,0 +1,67 @@
+/**
+ * @shader 星系盘着色器
+ * @author DuskyHuang 圣子
+ * @description 渲染银河盘面，提供视野方向和距离的消退功能。
+*/
+
+CCEffect %{
+  techniques:
+  - name: opaque
+    passes:
+    - vert: general-vs:vert # cocos builtin header
+      frag: disk-fs:frag
+      properties: &props
+        mainTexture:    { value: white , editor: { displayName: Disk Texture } }
+        mainColor:      { value: [1, 1, 1, 1], editor: { type: color } }
+        attenuation:    { value: [0.3, 1, 80, 100] , editor: { parent: USE_DIST_ATTENUATE } }
+        viewFade:       { value: [0.3, 1] , editor: { parent: USE_VIEWDIR_FADE } }
+      depthStencilState:
+        depthTest: false
+        depthWrite: false
+      rasterizerState:
+        cullMode: none
+      blendState:
+        targets:
+        - blend: true
+          blendSrc: src_color
+          blendDst: one
+          blendSrcAlpha: src_color
+          blendDstAlpha: one
+}%
+
+CCProgram disk-fs %{
+  precision highp float;
+  #include <legacy/output>
+  #include <common/utils>
+
+  in vec2 v_uv;
+  in vec3 v_position;
+  in vec3 v_normal;
+
+  uniform sampler2D mainTexture;
+
+  uniform Constant {
+    vec4 mainColor;
+    vec4 attenuation;
+    vec2 viewFade;
+  };
+
+  vec4 frag () {
+
+    vec4 color = mainColor * texture(mainTexture, v_uv);
+
+    // 启用随视野距离渐隐
+    #if USE_DIST_ATTENUATE
+        attenuate(length(v_position - cc_cameraPos.xyz), attenuation, color.rgb);
+    #endif
+
+    // 使用视角方向角减淡
+    #if USE_VIEWDIR_FADE
+        vec3 vNorm = normalize(cc_cameraPos.xyz - v_position);
+        float vDot = abs(dot(vNorm, v_normal));
+        color.rgb *= mix(viewFade.x, viewFade.y, vDot);
+    #endif
+
+    return color;
+  }
+}%

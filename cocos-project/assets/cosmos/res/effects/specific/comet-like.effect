@@ -1,0 +1,102 @@
+/**
+ * @shader 彗星状着色器
+ * @author DuskyHuang 圣子
+ * @description 渲染彗星和拖尾方向。
+*/
+
+CCEffect %{
+  techniques:
+  - name: opaque
+    passes:
+    - vert: general-vs:vert # cocos builtin header
+      frag: comet-like-fs:frag
+      properties:
+        baseColor:      { value: [0, 0, 0, 0], editor: { displayName: Base Color, type: color } }
+        sharpness:      { value: 2, editor: { slide: true, range: [0, 128, 1], displayName: Sharpness, parent: USE_RIM_LIKE } }
+        comaColor:      { value: [1, 1, 1, 1], editor: { displayName: Coma Color, type: color } }
+        spotScale:      { value: [1, 1], target: spots.xy, editor: { displayName: Spot Scale, parent: USE_SPOTS_NOISE }}
+        spotSpeed:      { value: [0, 0], target: spots.zw, editor: { displayName: Spot Speed, parent: USE_SPOTS_NOISE } }
+        spotStrength:   { value: 1.0, editor: { displayName: Spot Strength, slide: true, range: [0, 1, 0.01], parent: USE_SPOTS_NOISE } }
+        solarPos:       { value: [0.0, 0.0, 0.0], target: solarParams.xyz, editor: { displayName: Solar World Position, parent: USE_SOLAR_LIGHT }}
+        solarStrength:  { value: 1.0, target: solarParams.w, editor: { displayName: Solar Light Strength, parent: USE_SOLAR_LIGHT }}
+        nearStrength:   { value: 1.0,  editor: { slide: true, range: [0, 1, 0.01],  displayName: Near Strength, parent: USE_NEAR_ATTENUATE}}
+      depthStencilState:
+        depthTest: false
+        depthWrite: false
+      rasterizerState:
+        cullMode: none
+      blendState:
+        targets:
+        - blend: true
+          blendSrc: src_color
+          blendDst: one
+          blendSrcAlpha: src_color
+          blendDstAlpha: one
+}%
+
+CCProgram comet-like-fs %{
+  precision highp float;
+  #include <builtin/uniforms/cc-global>
+  #include <builtin/uniforms/cc-local>
+  #include <legacy/output>
+  #include <common/utils>
+
+  in vec2 v_uv;
+  in vec3 v_position;
+  in vec3 v_normal;
+
+  uniform Constant {
+    vec4 baseColor;
+    vec4 comaColor;
+    vec4 spots;
+    vec4 solarParams;
+    float sharpness;
+    float spotStrength;
+    float nearStrength;
+  };
+
+  vec4 frag () {
+
+    vec4 color = baseColor;
+    vec3 coma = comaColor.rgb * comaColor.a;
+
+    // 启用边缘状强度变化
+    #if USE_RIM_LIKE
+        vec3 N = normalize(v_normal);
+        vec3 V = normalize(v_position - cc_cameraPos.xyz);
+        float dVN = dot(N, V);
+        float VN = max(abs(dVN), abs(-dVN));
+        float powVN = pow(VN, sharpness);
+        #if CENTRAL_REVESED
+            color.rgb = mix(color.rgb, coma,  powVN);
+        #else
+            color.rgb = mix(coma, color.rgb,  powVN);
+        #endif
+    #else
+        color.rgb = coma;
+    #endif
+
+    // 启用方向性强度变化
+    #if USE_SOLAR_LIGHT
+        vec3 direction = normalize(solarParams.xyz - v_position); 
+        float face = smoothstep(-0.5, .5, dot(v_normal, direction));
+        color.rgb *= mix(1., face, 1.0 - solarParams.w);
+    #endif
+
+    // 启用程序随机斑纹块
+    #if USE_SPOTS_NOISE
+        vec2 spotScale = spots.xy;
+        vec2 spotSpeed = spots.zw;
+        color.rgb *= mix(noise(spotScale * (v_uv + spotSpeed * cc_time.x)), 1.0, (1.0 - spotStrength));
+    #endif
+
+    // 启用随距离过近渐隐
+    #if USE_NEAR_ATTENUATE
+        float dist = length(v_position - cc_cameraPos.xyz);
+        float strength = smoothstep(0.2, 0.8, dist);
+        color.rgb *= nearStrength * smoothstep(0.2, 0.8, dist);;
+    #endif
+
+    return color;
+  }
+}%

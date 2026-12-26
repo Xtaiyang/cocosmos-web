@@ -1,0 +1,39 @@
+{
+  "ver": "1.7.1",
+  "importer": "effect",
+  "imported": true,
+  "uuid": "295fc7ba-1674-4420-901b-b8c50cc45eb9",
+  "files": [
+    ".json"
+  ],
+  "subMetas": {},
+  "userData": {
+    "combinations": [
+      {
+        "USE_FRAGPOS_AS_LITDIR": [
+          false,
+          true
+        ],
+        "USE_TWOSIDE": [
+          false
+        ],
+        "USE_VERTEX_COLOR": [
+          false
+        ],
+        "USE_SOLAR_LIGHT": [
+          true
+        ],
+        "USE_INSTANCING": [
+          true
+        ],
+        "HDR_TONE_MAPPING_ACES": [
+          false
+        ],
+        "USE_ALBEDO_MAP": [
+          true
+        ]
+      },
+      {}
+    ]
+  }
+}

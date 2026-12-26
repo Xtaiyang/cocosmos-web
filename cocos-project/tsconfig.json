@@ -1,0 +1,44 @@
+{
+    /* Base configuration. Do not edit this field. */
+    "extends": "./temp/tsconfig.cocos.json",
+    /* Add your custom configuration here. */
+    "compilerOptions": {
+        "experimentalDecorators": true,
+        "strict": false,
+        "lib": [
+            "DOM",
+            "ES2020"
+        ],
+        "paths": {
+            "cfw": [
+                "./assets/cfw"
+            ],
+            "const": [
+                "./assets/cosmos/scripts/misc/const.ts"
+            ],
+            "notifications": [
+                "./assets/cosmos/scripts/misc/notifications.ts"
+            ],
+            "algorithms": [
+                "./assets/cosmos/scripts/misc/algorithms.ts"
+            ],
+            "helpers": [
+                "./assets/cosmos/scripts/misc/helpers.ts"
+            ],
+            "proxies": [
+                "./assets/cosmos/scripts/proxies"
+            ],
+            "prefabs": [
+                "./assets/cosmos/res/prefabs"
+            ],
+            "stories": [
+                "./assets/stories"
+            ],
+        },
+        "strictNullChecks": false,
+        "noImplicitAny": false,
+        "isolatedModules": false,
+        "allowSyntheticDefaultImports": true,
+        "skipLibCheck": true
+    }
+}

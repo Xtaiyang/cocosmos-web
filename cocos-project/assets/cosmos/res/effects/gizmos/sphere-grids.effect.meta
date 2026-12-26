@@ -1,0 +1,19 @@
+{
+  "ver": "1.7.1",
+  "importer": "effect",
+  "imported": true,
+  "uuid": "ab47bf19-23a9-49b3-9b4e-31c1488f290b",
+  "files": [
+    ".json"
+  ],
+  "subMetas": {},
+  "userData": {
+    "combinations": [
+      {
+        "HOLLOW": [
+          true
+        ]
+      }
+    ]
+  }
+}

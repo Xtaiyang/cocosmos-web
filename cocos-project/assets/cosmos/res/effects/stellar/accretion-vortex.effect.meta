@@ -1,0 +1,44 @@
+{
+  "ver": "1.7.1",
+  "importer": "effect",
+  "imported": true,
+  "uuid": "2b6cd7d5-8220-437f-b8de-c9b6b664a584",
+  "files": [
+    ".json"
+  ],
+  "subMetas": {},
+  "userData": {
+    "combinations": [
+      {
+        "USE_INSTANCING": [
+          true
+        ],
+        "HAS_SECOND_UV": [
+          false
+        ],
+        "USE_VIEW_FADE": [
+          true
+        ],
+        "USE_FLOW": [
+          true
+        ],
+        "USE_GRAVITATIONL_LENS": [
+          false
+        ],
+        "USE_GRAVITATIONAL_LENS": [
+          true
+        ],
+        "USE_DOWN_LIFT": [
+          false,
+          true
+        ],
+        "USE_VERTEX_SWING": [
+          true
+        ],
+        "USE_NORM_FADE": [
+          true
+        ]
+      }
+    ]
+  }
+}

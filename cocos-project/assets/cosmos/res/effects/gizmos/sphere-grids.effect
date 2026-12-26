@@ -1,0 +1,90 @@
+/**
+ * @shader 球形网格着色器
+ * @author DuskyHuang 圣子
+ * @description 渲染天球、黄道等坐标球并提供参数配置。
+*/
+
+CCEffect %{
+  techniques:
+  - name: opaque
+    passes:
+    - vert: general-vs:vert # cocos builtin header
+      frag: sphere-mesh-fs:frag
+      properties:
+        mainColor:      { value: [1, 1, 1, 1], editor: { type: color } }
+        gridColor:      { value: [1, 1, 1, 1], editor: { type: color } }
+        gridDivision:   { value: [36, 18, 2, 2]  }
+        equatorColor:   { value: [1, 1, 1, 1], editor: { type: color } }
+      depthStencilState:
+        depthTest: false
+        depthWrite: false
+      rasterizerState:
+        cullMode: front
+      blendState:
+        targets:
+        - blend: true
+          blendSrc: one
+          blendDst: one
+          blendSrcAlpha: one
+          blendDstAlpha: one
+}%
+
+CCProgram sphere-mesh-fs %{
+
+  #extension GL_OES_standard_derivatives : enable
+  precision highp float;
+  #include <builtin/uniforms/cc-global>
+  #include <legacy/output>
+  #include <geo-renders/draw-functions>
+
+  in vec2 v_uv;
+  in vec3 v_position;
+
+  uniform Constant {
+    vec4 mainColor;
+    vec4 gridColor;
+    vec4 gridDivision;
+    vec4 equatorColor;
+  };
+
+  float approx(in float x, in float steps){
+     float div = x * steps;
+     return min(x - floor(div) / steps, ceil(div) / steps - x);
+  }
+
+  float hollowEquator(in vec2 st){
+     return smoothstep(0.004, 0.005, approx(st.x, 8.0));
+  }
+
+  float hollowGrids(vec2 st){
+    // 绘制行镂空
+     float mid = abs(st.y - .5) * .5;
+     float row = smoothstep(0.003, 0.004, max(approx(st.x, gridDivision.x), mid));
+    // 绘制列镂空
+     float side = 0.8 - 1.5 * abs(st.y - .5);
+     float col_hor = approx(st.x, 4.0) * side;
+     float col_ver = approx(st.y, gridDivision.y) * .5;
+     float col = smoothstep(0.002, 0.003, max(col_hor, col_ver));
+     return min(row,col);
+  }
+
+  vec4 frag () {   
+    vec4 color = mainColor;
+
+    // 绘制经纬度
+    vec3 gc = drawGrids(v_uv * gridDivision.xy, gridColor) * 1.8;
+    gc += drawGrids(v_uv * gridDivision.xy * gridDivision.zw, gridColor) * 1.5;
+
+    // 绘制赤道轴
+    vec3 ec = equatorColor.rgb * smoothstep(0.001, 0., abs(v_uv.y-0.5)) * equatorColor.a * 2.0;
+
+    // 启用坐标交汇处镂空（为了放刻度文字）
+    #if HOLLOW
+        color.rgb += gc * hollowGrids(v_uv) + ec * hollowEquator(v_uv);
+    #else
+        color.rgb += gc + ec;
+    #endif
+
+    return color;
+  }
+}%

@@ -1,0 +1,28 @@
+{
+  "ver": "1.7.1",
+  "importer": "effect",
+  "imported": true,
+  "uuid": "03a299b4-db49-4dd5-af58-78df1c0ed486",
+  "files": [
+    ".json"
+  ],
+  "subMetas": {},
+  "userData": {
+    "combinations": [
+      {
+        "USE_INSTANCING": [
+          true
+        ],
+        "USE_NODE_WOLRD_SCALE": [
+          true
+        ],
+        "USE_NEAR_MAGNIFY": [
+          true
+        ],
+        "USE_DISTANCE_ATTENUATE": [
+          true
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,118 @@
+/**
+ * @shader （相对论）喷流着色器
+ * @author DuskyHuang 圣子
+*/
+
+CCEffect %{
+  techniques:
+  - name: opaque
+    passes:
+    - vert: jet-vs:vert
+      frag: jet-fs:frag
+      properties:
+        mainTexture:    { value: white, editor: { displayName: Noise Texture } }
+        startColor:     { value: [1, 1, 1, 1], editor: { type: color, displayName: Jet Start Color } }
+        fadeColor:      { value: [1, 1, 1, 1], editor: { type: color, displayName: Jet Fade Color } }
+        attenuation:    { value: [0, 0.15, 0.5, 1], editor: { displayName: Jet Attenuation } }
+        flowSpeed:      { value: [2, 5], target: args.xy, editor: { parent: USE_FLOW } }
+      depthStencilState:
+        depthTest: false
+        depthWrite: false
+      rasterizerState:
+        cullMode: none
+      blendState:
+        targets:
+        - blend: true
+          blendSrc: src_color
+          blendDst: one
+          blendSrcAlpha: src_color
+          blendDstAlpha: one
+}%
+
+CCProgram jet-vs %{
+    precision highp float;
+    #include <legacy/input-standard>
+    #include <builtin/uniforms/cc-global>
+    #include <legacy/local-batch>
+    #include <legacy/input-standard>
+    #include <common/math/transform>
+
+    in vec4 a_color;
+
+    out vec3 v_position;
+    out vec3 v_normal;
+    out vec3 v_tangent;
+    out vec3 v_bitangent;
+    out vec2 v_uv;
+    out vec4 v_color;
+
+    vec4 vert () {
+    StandardVertInput In;
+    CCVertInput(In);
+
+    mat4 matWorld, matWorldIT;
+    CCGetWorldMatrixFull(matWorld, matWorldIT);
+
+    vec4 pos = matWorld * In.position;
+
+    v_position = pos.xyz;
+    v_normal = normalize((matWorldIT * vec4(In.normal, 0.0)).xyz);
+    v_tangent = normalize((matWorld * vec4(In.tangent.xyz, 0.0)).xyz);
+    v_bitangent = cross(v_normal, v_tangent) * In.tangent.w; // note the cross order
+
+    v_uv = a_texCoord;
+    v_color = a_color;
+
+    return cc_matProj * (cc_matView * matWorld) * In.position;
+    }
+}%
+
+
+
+CCProgram jet-fs %{
+  precision highp float;
+  #include <legacy/output>
+  #include <common/utils>
+  #include <common/math/transform>
+
+  in vec2 v_uv;
+  in vec3 v_position;
+  in vec3 v_normal;
+
+  uniform sampler2D mainTexture;
+
+  uniform Constant {
+    vec4 startColor;
+    vec4 fadeColor;
+    vec4 attenuation;
+    vec4 args;
+  };
+
+  vec4 frag () {
+    vec2 uv = v_uv * vec2(2.0, 2.0);
+    #if USE_FLOW
+        uv += args.xy * cc_time.x * 0.01;
+    #endif
+
+    vec4 f = fbm(mainTexture, uv);
+    // f = mix(vec4(1.), f, .9);
+
+    vec4 color = mix(startColor * startColor.a, fadeColor * fadeColor.a, 1.-v_uv.y) * f;
+    attenuate(1.-v_uv.y, attenuation, color);
+
+    float sharpness = 2.0;
+    vec3 N = normalize(v_normal);
+    vec3 V = normalize(v_position - cc_cameraPos.xyz);
+    float dVN = dot(N, V);
+    float VN = max(abs(dVN), abs(-dVN));
+    float powVN = pow(VN, sharpness);
+    vec3 coma = vec3(0.);
+    #if CENTRAL_REVESED
+        color.rgb = mix(color.rgb, coma,  powVN);
+    #else
+        color.rgb = mix(coma, color.rgb,  powVN);
+    #endif
+
+    return color;
+  }
+}%

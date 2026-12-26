@@ -1,0 +1,87 @@
+/**
+ * @shader 渐进文字着色器
+ * @author DuskyHuang 圣子
+*/
+
+CCEffect %{
+  techniques:
+  - passes:
+    - vert: gradient-label-vs:vert
+      frag: gradient-label-fs:frag
+      depthStencilState:
+        depthTest: false
+        depthWrite: false
+      blendState:
+        targets:
+        - blend: true
+          blendSrc: src_alpha
+          blendDst: one_minus_src_alpha
+          blendDstAlpha: one_minus_src_alpha
+      rasterizerState:
+        cullMode: none
+      properties:
+        startColor:     { value: [1.0, 1.0, 1.0, 1.0], editor: { displayName: Start Color, type: color } }
+        endColor:       { value: [1.0, 1.0, 1.0, 1.0], editor: { displayName: End Color, type: color } }
+        alphaThreshold: { value: 0.5 }
+}%
+
+CCProgram gradient-label-vs %{
+  precision highp float;
+  #include <builtin/uniforms/cc-global>
+  in vec3 a_position;
+  in vec2 a_texCoord;
+  in vec4 a_color;
+
+  out vec4 color;
+  out vec2 v_uv;
+
+  vec4 vert () {
+    vec4 pos = vec4(a_position, 1);
+    pos = cc_matViewProj * pos;
+    v_uv = a_texCoord;
+    color = a_color;
+    return pos;
+  }
+}%
+
+CCProgram gradient-label-fs %{
+  precision highp float;
+  #include <builtin/internal/embedded-alpha>
+  #include <builtin/internal/alpha-test>
+
+  in vec4 color;
+
+  uniform Constants {
+    vec4 startColor;
+    vec4 endColor;
+  };
+
+  #if USE_TEXTURE
+    in vec2 v_uv;
+    #pragma builtin(local)
+    layout(set = 2, binding = 12) uniform sampler2D cc_spriteTexture;
+  #endif
+
+  vec4 frag () {
+    vec4 o = vec4(1, 1, 1, 1);
+
+    #if USE_TEXTURE
+      o *= CCSampleWithAlphaSeparated(cc_spriteTexture, v_uv);
+      float pos = v_uv.x;
+      #if USE_VERTICAL
+            pos = v_uv.y;
+      #endif
+      vec4 start = o * startColor;
+      vec4 end = o * endColor;
+      o = mix(start, end, pos);
+    //   o.rgb = mix(o.rgb, mix(startColor.rgb, endColor.rgb, pos), mix(startColor.a, endColor.a, pos));
+      #if IS_GRAY
+        float gray  = 0.2126 * o.r + 0.7152 * o.g + 0.0722 * o.b;
+        o.r = o.g = o.b = gray;
+      #endif
+    #endif
+    o *= color;
+    ALPHA_TEST(o);
+    return o;
+  }
+}%

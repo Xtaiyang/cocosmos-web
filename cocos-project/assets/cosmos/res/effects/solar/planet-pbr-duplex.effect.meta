@@ -1,0 +1,86 @@
+{
+  "ver": "1.7.1",
+  "importer": "effect",
+  "imported": true,
+  "uuid": "c2094726-67a3-4382-96ee-8ea0aecf7948",
+  "files": [
+    ".json"
+  ],
+  "subMetas": {},
+  "userData": {
+    "combinations": [
+      {
+        "USE_SOLAR_LIGHT": [
+          true
+        ],
+        "USE_FRESNEL": [
+          true
+        ],
+        "USE_BACK_EMISSIVE": [
+          true,
+          false
+        ],
+        "USE_INSTANCING": [
+          false
+        ],
+        "USE_ALBEDO_MAP": [
+          true
+        ],
+        "USE_NORMAL_MAP": [
+          true,
+          false
+        ],
+        "HDR_TONE_MAPPING_ACES": [
+          false
+        ],
+        "USE_VERTEX_COLOR": [
+          false
+        ],
+        "USE_TWOSIDE": [
+          false
+        ],
+        "USE_ATMOSPHERE_SCATTER": [
+          true
+        ],
+        "USE_NIGHT_LIGHT": [
+          true,
+          false
+        ],
+        "USE_SURFACE_LAND_MAP": [
+          true
+        ],
+        "USE_MOUNATN_MAP": [
+          true,
+          false
+        ],
+        "USE_DUP_SURFACE_LAND_MAP": [
+          true
+        ],
+        "USE_DUP_MOUNATN_MAP": [
+          true,
+          false
+        ],
+        "USE_DUP_NIGHT_LIGHT_MAP": [
+          true,
+          false
+        ],
+        "USE_SURFACE_WIND_MAP": [
+          false,
+          true
+        ],
+        "USE_NOISE_MAP": [
+          true
+        ],
+        "USE_AUTO_SEA_REFLECTIION": [
+          false,
+          true
+        ],
+        "USE_AUTO_SEA_REFLECTION": [
+          false,
+          true
+        ]
+      },
+      {}
+    ]
+  }
+}

@@ -1,0 +1,101 @@
+/**
+ * @shader 星空背景着色器
+ * @author DuskyHuang 圣子
+ * @description 绘制视界半径、通过渲染纹理模拟引力透镜的扭曲。
+*/
+
+CCEffect %{
+  techniques:
+  - passes:
+    - vert: skyback-vs:vert
+      frag: skyback-fs:frag
+      properties:
+        holeColor:  { value: [0.0, 0.0, 0.0, 1.0], editor: { type: color, displayName: Hole Color } }        
+        position:   { value: [0.0, 0.0, 0.0], target: holes.xyz, editor: { displayName: Center Position } }
+        radius:     { value: 1.0, target: holes.w, editor: { displayName: Event Horizon Radius(UV) } }
+        photonColor:     { value: [1.0, 1.0, 1.0, 1.0], editor: { type: color, displayName: Photon Color } }
+        photonThickness: { value: 0.05, target: args.x, editor: { displayName: Photon Thickness } }
+        cameraHaCos: { value: 0.0, target: args.y, editor: {displayName: Camera Height Angle Cosine } }
+      depthStencilState:
+        depthTest: false
+        depthWrite: false
+      blendState:
+        targets:
+        - blend: true
+          blendSrc: src_alpha
+          blendDst: one_minus_src_alpha
+          blendDstAlpha: one_minus_src_alpha
+      rasterizerState:
+        cullMode: none
+}%
+
+CCProgram skyback-vs %{ 
+    precision highp float;
+    #include <builtin/uniforms/cc-global>
+    in vec3 a_position;
+    in vec2 a_texCoord;
+    out vec2 uv0;
+  
+    vec4 vert () {
+        
+        vec4 pos = vec4(a_position, 1);
+        pos = cc_matViewProj * pos;
+        uv0 = a_texCoord;
+        return pos;
+    }
+}%
+
+CCProgram skyback-fs %{
+    precision highp float;
+    
+    #include <builtin/uniforms/cc-global>
+    #include <common/common-define>
+    #include <common/math/transform>
+
+    #if USE_TEXTURE
+        in vec2 uv0;
+        #pragma builtin(local)
+        layout(set = 2, binding = 12) uniform sampler2D cc_spriteTexture;
+    #endif
+    
+    uniform Constants {
+        vec4 holeColor;
+        vec4 photonColor;
+        vec4 holes;
+        vec4 args;
+    };
+    
+    vec2 uv_01(vec2 uv){ return vec2(uv / 2. + vec2(.5)); }    
+    vec2 uv_11(vec2 uv){ return vec2(uv - vec2(.5)) * 2.; }
+    void uv_2_abs(inout vec2 uv){ uv.x *= cc_matProj[1][1] / cc_matProj[0][0]; }
+    void uv_2_rel(inout vec2 uv){ uv.x /= cc_matProj[1][1] / cc_matProj[0][0]; }
+
+    vec4 frag () {
+
+        vec2 uv = uv_11(uv0);
+        uv_2_abs(uv);
+
+        float ehR = holes.w;
+        float radius = distance(uv, vec2(0.));
+        float theta = atan2(uv.y, uv.x);
+        float expo = 0.333; // 0.5
+        float b = 0.375;    // 0.25
+
+        // gravitational lens effect
+        float x = radius;
+        float thickness = args.x;
+        float cameraHaCos = args.y;
+        if(x <= ehR * 0.5) x = ehR * pow(x/ehR - b, expo);
+        vec2 st = vec2(cos(theta)*x, sin(theta)*x);
+        uv_2_rel(st);
+        vec4 color = texture(cc_spriteTexture, uv_01(st));
+        color = mix(holeColor, color, smoothstep(0.0, 0.005, radius - ehR * b) * holeColor.a);
+        
+        // photon ring
+        float pos = ehR / 2.0 / 1.333;
+        pos = mix(pos, pos * 1.5, smoothstep(0.1,0.00,abs(uv.y)));
+        float ring = smoothstep(0.0, thickness * ehR, abs(radius - pos) * photonColor.a);
+        color = mix(photonColor * abs(cameraHaCos), color, ring);
+        return color;
+  }
+}%

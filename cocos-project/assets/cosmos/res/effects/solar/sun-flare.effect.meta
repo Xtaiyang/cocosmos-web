@@ -1,0 +1,40 @@
+{
+  "ver": "1.7.1",
+  "importer": "effect",
+  "imported": true,
+  "uuid": "b881540a-8137-4f53-89c7-4c6110ccf6fd",
+  "files": [
+    ".json"
+  ],
+  "subMetas": {},
+  "userData": {
+    "combinations": [
+      {
+        "USE_LOCAL": [
+          false
+        ],
+        "USE_FLARE_TEXTURE": [
+          true
+        ],
+        "USE_HALO_TEXTURE": [
+          true
+        ],
+        "SAMPLE_FROM_RT": [
+          false
+        ],
+        "USE_HALO_ROTATE_BY_MOVE": [
+          true
+        ],
+        "USE_ALPHA_TEST": [
+          false
+        ],
+        "USE_SPOTS": [
+          true
+        ],
+        "IS_GRAY": [
+          false
+        ]
+      }
+    ]
+  }
+}
