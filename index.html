@@ -87,17 +87,12 @@
       statusLine.textContent = percent === 100 ? '正在进入宇宙…' : `载入星图  ${percent}%`;
     }
     function enableTravel(scene){
-      const module = name => System.get(`chunks:///_virtual/${name}.ts`);
-      const {cosmos,CosmosProxy} = module('cosmos-proxy');
-      const {visit} = module('visit-proxy');
-      const {ui} = module('ui-proxy');
-      const {UI,View} = module('notifications2');
+      const {cosmos,CosmosProxy,solar,visit,ui,UI,View} = System.get('virtual:///prerequisite-imports/cosmos');
       const cam = scene.getComponentInChildren('cocosmos.relative-camera');
       const settings = scene.getComponentInChildren('cocosmos.setting-menu');
       const panels = scene.getComponentInChildren('cocosmos.layers-mediator').panelLayer;
       cosmos.notify(UI.Labels.STAR_NAME_LEVEL,0);
       const initialAngle = {{heightAngle}};
-      const {solar} = module('solar-proxy');
       const sun = visit.center;
       // Sun.nearest does not include magnification until its first solar tick.
       const panorama = () => Math.max({{zoom}}, CosmosProxy.Scopes.Solar[2] +

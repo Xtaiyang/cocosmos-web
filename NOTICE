@@ -6,9 +6,13 @@ Cocosmos Web / 星际漫游 — 非官方社区移植
 版本：8cba60886f0edaaf30045d45b4281ea799ea3d07
 许可：Apache License 2.0，见 LICENSE。
 
-本项目贡献者编写 WebGL 构建与资源适配工具、中文启动页、镜头配置、
-快速漫游菜单和合成音频生成器。构建时另行编译 Web UI 合批代码，
-调整纹理与动画加载、启动流程和镜头速度，移除原站备案号与原音频。
+本仓库在上述参赛工程的基础上继续开发。cocos-project/assets 中的
+TypeScript、着色器及相应元数据来自原作，原有作者注释予以保留。
+Web 版修改了 env.ts、preload-mediator.ts、cosmos-proxy.ts、
+math.d.ts 和 tsconfig.json，调整网页启动、语言、镜头速度及类型配置。
+本项目贡献者新增 web-env.ts、WebGL 构建与资源适配工具、中文启动页、
+镜头配置、快速漫游菜单和合成音频生成器。网页从本地源码编译应用脚本，
+调整纹理与动画加载，移除原站备案号与原音频。
 具体文件变更见本地构建生成的 changes.txt。
 
 本仓库不分发上游 HAP 和美术、字库、音频等资源。

@@ -1,4 +1,5 @@
 """Offline checks for a built WebGL directory and its customization options."""
+import base64
 import json
 import re
 import subprocess
@@ -17,9 +18,29 @@ class WebPort(unittest.TestCase):
         self.assertEqual(page, render(CONFIG))
         for script in re.findall(r"<script>(.*?)</script>", page, re.S):
             subprocess.run(["node", "--check"], input=script, text=True, check=True)
-        for name in ("src/system.js", "src/named.js", "src/cocos-js/cc.js",
-                     "src/chunks/bundle.js", "assets/main/index.js", "assets/cosmos/index.js"):
+        for name in ("src/system.js", "src/named.js", "src/cocos-js/cc.js"):
             self.assertGreater((DIST / name).stat().st_size, 0)
+
+    def test_local_scripts(self):
+        settings = json.loads((DIST / "src/settings.json").read_bytes())
+        self.assertEqual(settings["scripting"]["scriptPackages"], [])
+        self.assertFalse((DIST / "src/chunks/bundle.js").exists())
+        registered = []
+        for bundle in ("main", "cosmos", "stories", "resources", "internal"):
+            path = DIST / "assets" / bundle / "index.js"
+            subprocess.run(["node", "--check", path], check=True)
+            code = path.read_text(encoding="utf-8")
+            self.assertIn(f'System.register("virtual:///prerequisite-imports/{bundle}"', code)
+            registered.extend(re.findall(r'_RF\.push\(\{\}, "([^"]+)"', code))
+        expected = set()
+        for script in (ROOT / "cocos-project/assets").rglob("*.ts"):
+            if script.name.endswith(".d.ts"):
+                continue
+            meta = script.with_suffix(".ts.meta")
+            uuid = json.loads(meta.read_bytes())["uuid"].replace("-", "")
+            suffix = base64.b64encode(bytes.fromhex(uuid[5:] + "0")).decode()[:18]
+            expected.add(uuid[:5] + suffix)
+        self.assertCountEqual(registered, expected)
 
     def test_customization(self):
         page = render(dict(CONFIG, title="A & B", destinations={"Mars": "<火星>"}))

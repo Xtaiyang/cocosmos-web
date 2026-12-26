@@ -54,8 +54,9 @@ export class CosmosProxy extends Proxy {
         Observable: 11.25
     };
 
-    public static readonly TRANS_SPEED_ZOOM_UP: pow10 = 1;
-    public static readonly TRANS_SPEED_ZOOM_IN: pow10 = 0.5;
+    // Web port: shorten transitions between quick-travel destinations.
+    public static readonly TRANS_SPEED_ZOOM_UP: pow10 = 2;
+    public static readonly TRANS_SPEED_ZOOM_IN: pow10 = 2;
     public static readonly TRANS_SPEED_SCOPE: pow10 = 0.55;
     public static readonly TRANS_HIGHT: num.deg = 27;
     public static readonly ROTATE_SPEED: num.deg = 15;

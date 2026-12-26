@@ -16,12 +16,10 @@ const cosmos = {
   zoomToDur(dest) { target = dest; },
   notify(event, name, type, dest) { if (event === 'visit') target = dest; }
 };
-const modules = {
-  'cosmos-proxy': {cosmos, CosmosProxy: {Scopes: {Solar: [-99, -1.4, -5]}, Bases: {}}},
-  'solar-proxy': {solar: {getMagnified: () => magnification}},
-  'visit-proxy': {visit},
-  'ui-proxy': {ui: {}},
-  notifications2: {UI: {Labels: {}, VISIT: 'visit'}, View: {Transform: {VISIT_OVER: 'done'}}}
+const api = {
+  cosmos, visit, ui: {}, CosmosProxy: {Scopes: {Solar: [-99, -1.4, -5]}, Bases: {}},
+  solar: {getMagnified: () => magnification},
+  UI: {Labels: {}, VISIT: 'visit'}, View: {Transform: {VISIT_OVER: 'done'}}
 };
 const element = {
   querySelector() { return this; },
@@ -31,7 +29,7 @@ const element = {
 };
 const context = {
   document: element, setTimeout() {},
-  System: {get: name => modules[name.split('/').pop().replace('.ts', '')]}
+  System: {get: name => name === 'virtual:///prerequisite-imports/cosmos' && api}
 };
 vm.runInNewContext(script.slice(0, script.indexOf('async function launch')), context);
 context.enableTravel({getComponentInChildren: () => ({

@@ -1,3 +1,4 @@
+// Web port: report progress to the HTML loader and enter the scene automatically.
 import 'default-passive-events';
 import { AssetManager, assetManager, Label, Node, Sprite, SpriteFrame, _decorator } from 'cc';
 import { core, Mediator } from 'cfw';
@@ -45,13 +46,13 @@ export class PreloadMediator extends Mediator {
                         const p = (progress * 100).toFixed(1);
                         this.tipLabel.string = cn ? `宇宙加载中${p}%……` : `Cosmic Loading ${p}%...`;
                         this.logo.setProgress(progress);
+                        (window as Window & { setProgress?: (value: number) => void }).setProgress?.(progress);
                         this._curr = progress;
                     }
                 }, err => {
                     if (err) console.error("[scene load failed]", MAIN_SCENE);
                     else {
-                        this.btnEnter.active = true;
-                        this.tipLabel.node.active = false;
+                        this.clickEnter();
                     }
                 });
             }

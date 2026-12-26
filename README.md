@@ -4,13 +4,15 @@
 
 [作者自述](https://mp.weixin.qq.com/s/RmKFeaEBpmWWoUg4CgXXFg) · [原工程](https://gitcode.com/cocos_projects/xkswz) · [原作演示](https://www.bilibili.com/video/BV1u46uYmEks/) · [许可与致谢](NOTICE)
 
-从土星环附近拉远，穿过太阳系、银河系和本星系群，直到可观测宇宙的边界。这个非官方社区项目希望让更多人能用浏览器体验原作，学习它的多尺度渲染，并定制自己的天文漫游路线。项目以科普和交流为目的，不代表原作者或 Cocos，也不是原站备份。
+本仓库在圣子（DuskyHuang）和星空守望者团队开源的《掌中宇宙》参赛工程基础上继续开发，面向浏览器和天文科普。原作实现了从行星近景到可观测宇宙的连续缩放。本社区版延续原作的天体模拟、相机和交互逻辑，增加 WebGL 构建、快捷漫游和可定制的启动页。它不是原站备份，也不代表原作者或 Cocos 官方。
 
-**本仓库只分发 Web 移植代码和构建工具。** 不包含上游场景包、图像、字库、原声或构建产物。首次构建时从原仓库获取素材用于本地预览；运行不需要 OpenHarmony、DevEco Studio 或 Cocos Creator 编辑器。
+**[直接查看原作源码及本版修改](cocos-project/assets)** · [相机控制](cocos-project/assets/cosmos/scripts/components/relative-camera.ts) · [宇宙尺度](cocos-project/assets/cosmos/scripts/proxies/cosmos-proxy.ts) · [天体实现](cocos-project/assets/cosmos/res/prefabs)
+
+仓库收录了原工程全部 152 个 TypeScript 文件（含 6 个类型声明）、37 个着色器源文件及相应元数据。**网页从这里的 TypeScript 编译项目逻辑，不使用参赛包中的 JavaScript。** 上游场景包、图像、字库和原声未纳入 Git。首次构建需联网获取资源，运行不需要 OpenHarmony、DevEco Studio 或 Cocos Creator 编辑器。
 
 ## 在 Mac 上运行
 
-准备 Git、Node.js（推荐 24 LTS，包含 npm）、Python 3.9+、带 MP3 编码器的 FFmpeg 和支持 WebGL 的浏览器。已装 Homebrew 时，可按需执行 `brew install git node@24 python ffmpeg`，确认 `node -v` 可用。
+准备 Git、Node.js 22+（推荐 24 LTS，包含 npm）、Python 3.9+、带 MP3 编码器的 FFmpeg 和支持 WebGL 的浏览器。已装 Homebrew 时，可按需执行 `brew install git node@24 python ffmpeg`，确认 `node -v` 可用。
 
 在克隆的仓库根目录执行：
 
@@ -25,6 +27,32 @@ npm start
 打开 <http://127.0.0.1:8173/>，不要双击 HTML。按 `Ctrl+C` 停止。首次获取上游需要能访问 GitCode 和 GitHub，建议预留 2 GB 磁盘空间。后续启动只需 `npm start`。
 
 滚轮缩放，拖动旋转。手机按横屏设计，单指旋转，双指缩放。右上角「快速漫游」可以跳转，左下角可查找天体。为便于看清，部分星体显示尺寸有放大，实际倍率以界面为准。
+
+## 修改原作逻辑
+
+在仓库根目录执行 `npm ci --ignore-scripts` 后就能编辑和编译脚本，不必先下载素材。首次完整预览按上节操作。**编辑 `cocos-project/`，不要修改 `.upstream/` 或 `dist/`。**
+
+例如，打开 [cosmos-proxy.ts](cocos-project/assets/cosmos/scripts/proxies/cosmos-proxy.ts)，将 `TRANS_SPEED_ZOOM_UP` 从 `2` 改为 `3.25`，保存后运行：
+
+```sh
+npm run typecheck
+npm run scripts
+```
+
+刷新已启动的预览，从地球切换到土星时镜头会更快拉远。修改 `TRANS_SPEED_ZOOM_IN` 则会影响接近目标的速度。无需重编引擎或重新打包贴图。
+
+| 想改什么 | 源码入口 |
+| --- | --- |
+| 滚轮、触控、旋转 | [relative-camera.ts](cocos-project/assets/cosmos/scripts/components/relative-camera.ts) |
+| 缩放范围、银河系等尺度 | [cosmos-proxy.ts](cocos-project/assets/cosmos/scripts/proxies/cosmos-proxy.ts) |
+| 天体间的镜头切换 | [cosmos-controller.ts](cocos-project/assets/cosmos/scripts/controllers/cosmos-controller.ts) |
+| 太阳系、银河系、大尺度结构 | [cosmos](cocos-project/assets/cosmos/res/prefabs/cosmos) |
+| 星座、星名与时间 | [proxies](cocos-project/assets/cosmos/scripts/proxies) |
+| 原作菜单与信息面板 | [ui](cocos-project/assets/cosmos/res/prefabs/ui) |
+| 巡游逻辑 | [patroller.ts](cocos-project/assets/stories/patrol/patroller.ts) |
+| 原作框架、资源和事件 | [cfw](cocos-project/assets/cfw) |
+
+保留已有脚本旁的 `.ts.meta`：场景通过其中的 UUID 识别组件。新增运行时脚本也需同名元数据与唯一 UUID；新增组件不会自动挂在旧场景上。
 
 ## 定制一次漫游
 
@@ -54,16 +82,17 @@ npm start
 | --- | --- | --- |
 | 启动页、样式、快捷导航 | [index.html](index.html) | `npm run page` |
 | 合成配乐、点击声 | [tools/sound.cjs](tools/sound.cjs) | `npm run web` |
-| 场景打包、镜头速度、UI 合批 | [tools/pack.py](tools/pack.py)、[tools/batch.cjs](tools/batch.cjs) | `npm run web` |
+| 场景资源打包 | [tools/pack.py](tools/pack.py) | `npm run web` |
+| UI 合批 | [batch.ts](cocos-project/assets/cfw/utils/cc/batch.ts) | `npm run scripts` |
 | 引擎模块 | [tools/engine.cjs](tools/engine.cjs) | `npm run build` |
 
 ## 构建边界
 
-`setup` 将固定版本的 [参赛工程](https://gitcode.com/cocos_projects/xkswz/tree/8cba60886f0edaaf30045d45b4281ea799ea3d07) 和 [Cocos Engine 3.8.3](https://github.com/cocos/cocos-engine/tree/3.8.3) 放入 `.upstream/`。`build` 从源码编译 HTML5 引擎，校验仓库所附 HAP 的摘要，取出可移植资源和已编译脚本，另从 TypeScript 重编 UI 合批模块。不会运行 HAP 或加载其原生库。
+`setup` 将固定版本的 [参赛工程](https://gitcode.com/cocos_projects/xkswz/tree/8cba60886f0edaaf30045d45b4281ea799ea3d07) 和 [Cocos Engine 3.8.3](https://github.com/cocos/cocos-engine/tree/3.8.3) 放入 `.upstream/`。`build` 从源码编译 HTML5 引擎，校验参赛 HAP 的摘要，提取场景和资源，跳过其中的 JavaScript、原音频与原生库。
 
-这并非将原始 Creator 工程全部重新导出。除 `batch.ts` 外，在上游直接编辑 TS、场景或贴图不会自动进入网页。深度修改需在移植层接入替换资源或重新导出上游工程。升级上游前先核对脚本匹配、资源标识和许可。
+[脚本构建器](tools/scripts.cjs) 读取本仓库的 TypeScript、模块别名和组件 UUID，用 Babel 与 Rollup 生成 SystemJS 模块。`npm run scripts` 只更新这些模块。`npm test` 运行类型检查，并检查组件注册、启动配置、音频和许可文件。
 
-`npm test` 检查本地构建结果和配置渲染，不替代真机和浏览器交互测试。若出现版本不匹配，请先备份修改，把相应的 `.upstream/` 子目录移走后再执行 `npm run setup`。
+**资源边界**：这不是完整的 Creator 编辑器工程。场景、预制体、材质和着色器仍使用参赛包内导出的资源。仓库中的 `.effect` 和 `.chunk` 供继续开发，修改后需要重新导出相关资源或另接资源转换步骤，`npm run scripts` 不会编译它们。
 
 ## 许可与贡献
 

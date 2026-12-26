@@ -1,3 +1,4 @@
+// Web port: default to Chinese on all browser locales.
 import { game, sys } from "cc";
 import { BUILD } from "cc/env";
 
@@ -8,7 +9,7 @@ export function isCN(): boolean {
     if (sys.isNative) {
         return (sys.language ?? '').toLowerCase() === 'zh-cn';
     } else {
-        return (navigator?.language ?? '').toLowerCase() === 'zh-cn';
+        return true;
     }
 }
 

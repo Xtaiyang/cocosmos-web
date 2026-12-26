@@ -6,6 +6,7 @@ https://gitcode.com/cocos_projects/xkswz
 Source revision 8cba60886f0edaaf30045d45b4281ea799ea3d07
 Apache License 2.0 (Apache-2.0.txt). See changes.txt for port changes.
 This is not the original website, nor is it endorsed by the author or Cocos.
+本社区版在上述原作源码基础上继续开发，具体修改见 NOTICE.txt 与 changes.txt。
 仅供本地技术验证。以下是公开来源比对线索，不代表已确认全部权属或完成分发授权。
 
 星座插画：南北天图集抽样与 Johan Meuris 为 Stellarium 创作的插画高度吻合。

@@ -1,7 +1,8 @@
 const path = require("node:path");
-const engine = path.resolve(__dirname, "../.upstream/cocos-engine");
+const { realpathSync } = require("node:fs");
+const engine = realpathSync(path.resolve(__dirname, "../.upstream/cocos-engine"));
 const { buildEngine } = require("@cocos/ccbuild");
-const { modules } = require("../.upstream/xkswz/cocos-project/settings/v2/packages/engine.json");
+const { modules } = require("../cocos-project/settings/v2/packages/engine.json");
 
 buildEngine({
   engine,
