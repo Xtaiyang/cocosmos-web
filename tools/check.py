@@ -31,6 +31,15 @@ class WebPort(unittest.TestCase):
             with self.subTest(override=override), self.assertRaises(ValueError):
                 render(dict(CONFIG, **override))
 
+    def check_travel(self, zoom):
+        script, = re.findall(r"<script>(.*?)</script>", render(dict(CONFIG, zoom=zoom)), re.S)
+        subprocess.run(["node", "tools/check-travel.cjs", str(zoom)], input=script,
+                       cwd=ROOT, text=True, check=True)
+
+    def test_solar_limit(self):
+        self.check_travel(-9)
+        self.check_travel(-4.48)
+
     def test_resources(self):
         settings = json.loads((DIST / "src/settings.json").read_bytes())
         self.assertEqual(settings["engine"]["platform"], "web-mobile")

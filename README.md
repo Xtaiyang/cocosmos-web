@@ -45,7 +45,7 @@ npm start
 }
 ```
 
-`heightAngle` 是初始仰角（-89 到 89 度），`zoom` 是原工程的对数尺度（-9 到 11.3，越大越远）。初始中心是太阳。目的地按书写顺序排列，右侧可自由命名，左侧可选：
+`heightAngle` 是初始仰角（-89 到 89 度），`zoom` 是原工程的对数尺度（-9 到 11.3，越大越远）。初始中心是太阳。若设置得过近，镜头会停在当前放大倍率下太阳允许的最近位置。目的地按书写顺序排列，右侧可自由命名，左侧可选：
 
 - 天体：`Mercury`、`Venus`、`Earth`、`Mars`、`Jupiter`、`Saturn`、`Uranus`、`Neptune`、`Sun`。
 - 尺度：`Stellar`、`MilkyWay`、`LocalGG`、`VirgoSC`、`Laniakea`、`Observable`。

@@ -97,9 +97,13 @@
       const panels = scene.getComponentInChildren('cocosmos.layers-mediator').panelLayer;
       cosmos.notify(UI.Labels.STAR_NAME_LEVEL,0);
       const initialAngle = {{heightAngle}};
-      const panorama = {{zoom}};
+      const {solar} = module('solar-proxy');
+      const sun = visit.center;
+      // Sun.nearest does not include magnification until its first solar tick.
+      const panorama = () => Math.max({{zoom}}, CosmosProxy.Scopes.Solar[2] +
+        Math.log10(sun.config.diam) + Math.log10(solar.getMagnified('star')));
       cam.heightAngle=initialAngle;
-      cosmos.zoomToDur(panorama,1,null,View.Transform.VISIT_OVER);
+      cosmos.zoomToDur(panorama(),1,null,View.Transform.VISIT_OVER);
       const summary = nav.querySelector('summary');
       const refresh = () => {
         nav.hidden = ui.fullscreen || settings.settingList.activeInHierarchy || panels.children.length>0;
@@ -122,9 +126,9 @@
           cosmos.zoomToDur(level,Math.min(5,Math.abs(level-cosmos.pow10)/3+.5));
         }else if(visit.centerName===dest){
           cam.heightAngle=initialAngle;
-          cosmos.zoomToDur(dest==='Sun'?panorama:visit.center.suggest,2);
+          cosmos.zoomToDur(dest==='Sun'?panorama():visit.center.suggest,2);
         }else{
-          if(dest==='Sun') cosmos.notify(UI.VISIT,dest,'star',panorama);
+          if(dest==='Sun') cosmos.notify(UI.VISIT,dest,'star',panorama());
           else cosmos.notify(UI.VISIT,dest,'planet');
         }
         refresh();
