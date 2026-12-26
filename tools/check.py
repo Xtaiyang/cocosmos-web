@@ -40,6 +40,9 @@ class WebPort(unittest.TestCase):
         self.check_travel(-9)
         self.check_travel(-4.48)
 
+    def test_stationary_start(self):
+        self.check_travel(-4)
+
     def test_resources(self):
         settings = json.loads((DIST / "src/settings.json").read_bytes())
         self.assertEqual(settings["engine"]["platform"], "web-mobile")

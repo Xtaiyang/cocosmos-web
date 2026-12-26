@@ -5,9 +5,14 @@ const zoom = Number(process.argv[2]);
 const sun = {config: {diam: 0.01392}};
 const visit = {center: sun, centerName: 'Sun'};
 let magnification = 10;
-let target, click;
+let target, click, startupStep, completion;
 const cosmos = {
   pow10: -4,
+  zoomToBy(dest, step, rotate, event) {
+    target = dest;
+    startupStep = step;
+    completion = event;
+  },
   zoomToDur(dest) { target = dest; },
   notify(event, name, type, dest) { if (event === 'visit') target = dest; }
 };
@@ -38,6 +43,8 @@ function checkTarget() {
   assert.ok(Math.abs(target - Math.max(zoom, nearest)) < 1e-10);
 }
 checkTarget();
+assert.ok(startupStep > 0);
+assert.equal(completion, 'done');
 for (const centerName of ['Sun', 'Earth']) {
   visit.centerName = centerName;
   if (centerName === 'Earth') visit.center = {};

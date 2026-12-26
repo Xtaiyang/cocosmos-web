@@ -103,7 +103,9 @@
       const panorama = () => Math.max({{zoom}}, CosmosProxy.Scopes.Solar[2] +
         Math.log10(sun.config.diam) + Math.log10(solar.getMagnified('star')));
       cam.heightAngle=initialAngle;
-      cosmos.zoomToDur(panorama(),1,null,View.Transform.VISIT_OVER);
+      const startZoom = panorama();
+      // A zero step skips VISIT_OVER, which reveals the in-scene navigation.
+      cosmos.zoomToBy(startZoom,Math.abs(startZoom-cosmos.pow10) || 1,null,View.Transform.VISIT_OVER);
       const summary = nav.querySelector('summary');
       const refresh = () => {
         nav.hidden = ui.fullscreen || settings.settingList.activeInHierarchy || panels.children.length>0;
