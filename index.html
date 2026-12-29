@@ -82,6 +82,18 @@
     const statusLine = document.querySelector('#status');
     const progressBar = document.querySelector('progress');
     const nav = document.querySelector('#nav');
+    const canvas = document.querySelector('#GameCanvas');
+    // Cocos 3.8.3 drops deltaMode when it converts WheelEvent to EventMouse.
+    canvas.addEventListener('wheel', event => {
+      const mode = event.deltaMode;
+      if (mode === WheelEvent.DOM_DELTA_PIXEL) return;
+      const page = mode === WheelEvent.DOM_DELTA_PAGE;
+      Object.defineProperties(event, {
+        deltaX: {value: event.deltaX * (page ? canvas.clientWidth : 16)},
+        deltaY: {value: event.deltaY * (page ? canvas.clientHeight : 16)},
+        deltaMode: {value: WheelEvent.DOM_DELTA_PIXEL}
+      });
+    }, {capture: true, passive: true});
     let timeout;
     function failure(error){
       console.error(error);
@@ -130,7 +142,7 @@
         const dest=e.target.dataset.dest;
         if(!dest || visit.transforming) return;
         nav.open=false;
-        document.querySelector('canvas').focus();
+        canvas.focus();
         const level=CosmosProxy.Bases[dest];
         if(typeof level==='number'){
           cam.heightAngle=dest==='MilkyWay'?42:16;
@@ -159,7 +171,7 @@
         cover.style.pointerEvents='none';
         setTimeout(()=>cover.remove(),680);
         setTimeout(()=>document.querySelector('#rotate')?.remove(),5200);
-        document.querySelector('canvas').focus();
+        canvas.focus();
         enableTravel(scene);
       });
       cc.game.run();
