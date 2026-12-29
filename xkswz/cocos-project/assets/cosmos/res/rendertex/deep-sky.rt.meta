@@ -1,0 +1,40 @@
+{
+  "ver": "1.2.1",
+  "importer": "render-texture",
+  "imported": true,
+  "uuid": "d7ddb40c-9212-42ed-9683-0454fe12a7aa",
+  "files": [
+    ".json"
+  ],
+  "subMetas": {
+    "f9941": {
+      "importer": "rt-sprite-frame",
+      "uuid": "d7ddb40c-9212-42ed-9683-0454fe12a7aa@f9941",
+      "displayName": "deep-sky",
+      "id": "f9941",
+      "name": "spriteFrame",
+      "userData": {
+        "imageUuidOrDatabaseUri": "d7ddb40c-9212-42ed-9683-0454fe12a7aa",
+        "width": 1334,
+        "height": 750
+      },
+      "ver": "1.0.0",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "width": 1334,
+    "height": 750,
+    "anisotropy": 0,
+    "minfilter": "linear",
+    "magfilter": "linear",
+    "mipfilter": "none",
+    "wrapModeS": "clamp-to-edge",
+    "wrapModeT": "clamp-to-edge",
+    "redirect": "d7ddb40c-9212-42ed-9683-0454fe12a7aa@f9941"
+  }
+}

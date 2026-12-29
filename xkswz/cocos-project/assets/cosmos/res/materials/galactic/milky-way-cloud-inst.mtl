@@ -1,0 +1,79 @@
+{
+  "__type__": "cc.Material",
+  "_name": "",
+  "_objFlags": 0,
+  "__editorExtras__": {},
+  "_native": "",
+  "_effectAsset": {
+    "__uuid__": "8b925712-a0f1-4d58-b953-13046cffc19d",
+    "__expectedType__": "cc.EffectAsset"
+  },
+  "_techIdx": 0,
+  "_defines": [
+    {
+      "USE_INSTANCING": true,
+      "USE_RIM_LIKE": true,
+      "CENTRAL_REVESED": true,
+      "USE_DISTANCE_ATTENUATE": true,
+      "USE_UV_MARGIN_FADE": true
+    }
+  ],
+  "_states": [
+    {
+      "rasterizerState": {
+        "cullMode": 0
+      },
+      "depthStencilState": {
+        "depthTest": false,
+        "depthWrite": false
+      },
+      "blendState": {
+        "targets": [
+          {
+            "blend": true,
+            "blendSrc": 6,
+            "blendDst": 1,
+            "blendSrcAlpha": 6,
+            "blendDstAlpha": 1
+          }
+        ]
+      }
+    }
+  ],
+  "_props": [
+    {
+      "sharpness": 0.7,
+      "cloudColor": {
+        "__type__": "cc.Color",
+        "r": 213,
+        "g": 157,
+        "b": 231,
+        "a": 127
+      },
+      "noiseTexture": {
+        "__uuid__": "9db0b678-74b7-468e-9e76-9a40d796afda@6c48a",
+        "__expectedType__": "cc.Texture2D"
+      },
+      "pixelScale": {
+        "__type__": "cc.Vec2",
+        "x": 5,
+        "y": 3
+      },
+      "spotScale": {
+        "__type__": "cc.Vec2",
+        "x": 0.3,
+        "y": 0.5
+      },
+      "pixelStrength": 0.8,
+      "distAtte": {
+        "__type__": "cc.Vec4",
+        "x": 0.5,
+        "y": 1,
+        "z": 10,
+        "w": 20
+      },
+      "uFadeRange": 0.9,
+      "vFadeRange": 0.1
+    }
+  ]
+}

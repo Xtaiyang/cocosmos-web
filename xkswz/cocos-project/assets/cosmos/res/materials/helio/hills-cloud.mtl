@@ -1,0 +1,74 @@
+{
+  "__type__": "cc.Material",
+  "_name": "",
+  "_objFlags": 0,
+  "__editorExtras__": {},
+  "_native": "",
+  "_effectAsset": {
+    "__uuid__": "0eb6fa6f-c58a-48bc-93d4-eee71995f9f5",
+    "__expectedType__": "cc.EffectAsset"
+  },
+  "_techIdx": 0,
+  "_defines": [
+    {
+      "USE_RIM_LIKE": true,
+      "CENTRAL_REVESED": true,
+      "USE_PIXEL_NOISE": true,
+      "USE_SCALE_ATTENUATE": true
+    }
+  ],
+  "_states": [
+    {
+      "rasterizerState": {
+        "cullMode": 1
+      },
+      "depthStencilState": {},
+      "blendState": {
+        "targets": [
+          {}
+        ]
+      }
+    }
+  ],
+  "_props": [
+    {
+      "cloudColor": {
+        "__type__": "cc.Color",
+        "r": 153,
+        "g": 191,
+        "b": 153,
+        "a": 255
+      },
+      "direction": {
+        "__type__": "cc.Vec3",
+        "x": 0,
+        "y": 0,
+        "z": 1
+      },
+      "dirStrength": 0.8,
+      "pixelStrength": 0.5,
+      "spotScale": {
+        "__type__": "cc.Vec2",
+        "x": 50,
+        "y": 50
+      },
+      "spotStrength": 0.3,
+      "distAtte": {
+        "__type__": "cc.Vec4",
+        "x": 0,
+        "y": 0.2,
+        "z": 80,
+        "w": 100
+      },
+      "scaleAtte": {
+        "__type__": "cc.Vec4",
+        "x": 0.02,
+        "y": 0.2,
+        "z": 2,
+        "w": 5
+      },
+      "uFadeRange": 0.9,
+      "vFadeRange": 0.1
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "ver": "1.7.1",
+  "importer": "effect",
+  "imported": true,
+  "uuid": "83a83038-e3bd-412a-8fca-e0cd0673205e",
+  "files": [
+    ".json"
+  ],
+  "subMetas": {},
+  "userData": {
+    "combinations": [
+      {
+        "USE_FRESNEL": [
+          true
+        ],
+        "USE_NOISE_MAP": [
+          true
+        ],
+        "USE_ALPHA_TEST": [
+          false
+        ],
+        "USE_TEXTURE": [
+          true
+        ]
+      }
+    ]
+  }
+}

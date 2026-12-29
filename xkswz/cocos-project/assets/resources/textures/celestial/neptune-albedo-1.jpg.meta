@@ -1,0 +1,46 @@
+{
+  "ver": "1.0.27",
+  "importer": "image",
+  "imported": true,
+  "uuid": "699ab088-8c50-4707-8b01-1ed84b3a16f7",
+  "files": [
+    ".jpg",
+    ".json"
+  ],
+  "subMetas": {
+    "6c48a": {
+      "importer": "texture",
+      "uuid": "699ab088-8c50-4707-8b01-1ed84b3a16f7@6c48a",
+      "displayName": "neptune-albedo-1",
+      "id": "6c48a",
+      "name": "texture",
+      "userData": {
+        "wrapModeS": "mirrored-repeat",
+        "wrapModeT": "mirrored-repeat",
+        "minfilter": "linear",
+        "magfilter": "linear",
+        "mipfilter": "linear",
+        "anisotropy": 0,
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "699ab088-8c50-4707-8b01-1ed84b3a16f7",
+        "visible": false
+      },
+      "ver": "1.0.22",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "fixAlphaTransparencyArtifacts": false,
+    "hasAlpha": false,
+    "type": "texture",
+    "redirect": "699ab088-8c50-4707-8b01-1ed84b3a16f7@6c48a",
+    "compressSettings": {
+      "useCompressTexture": true,
+      "presetId": "5aMH726f9CT4pn2MKVm9Uu"
+    }
+  }
+}

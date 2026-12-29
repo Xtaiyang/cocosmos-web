@@ -1,0 +1,46 @@
+{
+  "ver": "1.0.27",
+  "importer": "image",
+  "imported": true,
+  "uuid": "0703a09d-02d6-4565-8116-33c0e202b978",
+  "files": [
+    ".jpg",
+    ".json"
+  ],
+  "subMetas": {
+    "6c48a": {
+      "importer": "texture",
+      "uuid": "0703a09d-02d6-4565-8116-33c0e202b978@6c48a",
+      "displayName": "earth-normal-0",
+      "id": "6c48a",
+      "name": "texture",
+      "userData": {
+        "wrapModeS": "mirrored-repeat",
+        "wrapModeT": "mirrored-repeat",
+        "imageUuidOrDatabaseUri": "0703a09d-02d6-4565-8116-33c0e202b978",
+        "isUuid": true,
+        "visible": false,
+        "minfilter": "linear",
+        "magfilter": "linear",
+        "mipfilter": "linear",
+        "anisotropy": 0
+      },
+      "ver": "1.0.22",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "type": "texture",
+    "hasAlpha": false,
+    "fixAlphaTransparencyArtifacts": false,
+    "redirect": "0703a09d-02d6-4565-8116-33c0e202b978@6c48a",
+    "compressSettings": {
+      "useCompressTexture": true,
+      "presetId": "5aMH726f9CT4pn2MKVm9Uu"
+    }
+  }
+}

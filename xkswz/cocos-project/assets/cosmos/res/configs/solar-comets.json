@@ -1,0 +1,410 @@
+{
+    "Halley": {
+        "name": "Halley",
+        "cname": "哈雷彗星",
+        "cid": "1P",
+        "date": "BC466",
+        "type": "types@htc",
+        "disc": "discs@halley",
+        "desc": [
+            "descriptions@c1",
+            3
+        ],
+        "diam": 11e-8,
+        "physical": "p:76.1,z:1986-02-09,b:17.94 AU,x:2061,a:5.5,c:29,n:1986,h:0.2",        
+        "orbiter": {
+            "orbital": {
+                "radius": 26.6288,
+                "lon": -60,
+                "obliquity": 162.3,
+                "eccentricity": 0.967,
+                "period": 27484.5
+            }
+        },
+        "tint": "#61bfff"
+    },
+    "Encke": {
+        "name": "Encke",
+        "cname": "恩克彗星",
+        "cid": "2P",
+        "date": "1786-01-17",
+        "type": "types@etc",
+        "disc": "discs@pm&jfe",
+        "desc": [
+            "descriptions@c2",
+            2
+        ],
+        "diam": 4.8e-8,
+        "physical": "p:3.30,z:2003-12-28,b:2.21 AU,x:2023,a:9.8,c:63,n:1984,h:5.9",
+        "orbiter": {
+            "orbital": {
+                "radius": 3.31364,
+                "lon": -20.567,
+                "obliquity": 11.781,
+                "eccentricity": 0.84832,
+                "period": 1920.557
+            }
+        },
+        "tint": "#e7d964"
+    },
+    "Faye": {
+        "name": "Faye",
+        "cname": "法叶彗星",
+        "cid": "4P",
+        "date": "1843-11-25",
+        "type": "types@jfc",
+        "disc": "discs@faye",
+        "desc": [
+            "descriptions@c3",
+            2
+        ],
+        "diam": 5e-8,
+        "physical": "p:7.523,z:2014-05-29,b:3.8478 AU,a:13,n:2006,h:8",
+        "orbiter": {
+            "orbital": {
+                "radius": 5.7551,
+                "lon": -30,
+                "obliquity": 9.058,
+                "eccentricity": 0.5692,
+                "period": 2749.6
+            }
+        },
+        "tint": "#64e7d0"
+    },
+    "d'Arrest": {
+        "name": "d'Arrest",
+        "cname": "德亚瑞司特彗星",
+        "cid": "6P",
+        "date": "1851-06-28",
+        "type": "types@jfc",
+        "disc": "discs@hld",
+        "desc": [
+            "descriptions@c4",
+            1
+        ],
+        "diam": 6e-8,
+        "physical": "p:6.51,z:2021-09-17,b:3.49 AU,x:2028,a:8.5,c:20,n:1989,h:4.9",
+        "orbiter": {
+            "orbital": {
+                "radius": 5.2300,
+                "lon": -30,
+                "obliquity": 19.48,
+                "eccentricity": 0.6114,
+                "period": 2393.67
+            }
+        },
+        "tint": "#64d6e7"
+    },
+    "Pons-Winnecke": {
+        "name": "Pons-Winnecke",
+        "cname": "庞士-温尼克彗星",
+        "cid": "7P",
+        "date": "1819-06-12",
+        "type": "types@jfc",
+        "disc": "discs@jlp",
+        "desc": [
+            "descriptions@c5",
+            2
+        ],
+        "diam": 7e-8,
+        "physical": "p:6.323,z:2021-05-27,b:3.434 AU,h:5.1",
+        "orbiter": {
+            "orbital": {
+                "radius": 5.13726,
+                "lon": -50,
+                "obliquity": 22.33,
+                "eccentricity": 0.6376,
+                "period": 2307.895
+            }
+        },
+        "tint": "#42cbe9"
+    },
+    "Tuttle": {
+        "name": "Tuttle",
+        "cname": "塔特尔彗星",
+        "cid": "8P",
+        "date": "2006-03-06",
+        "type": "types@jfc",
+        "disc": "discs@hpt",
+        "desc": [
+            "descriptions@c6",
+            2
+        ],
+        "diam": 11e-8,
+        "physical": "p:13.61,z:2021-08-27,b:5.693 AU,x:2034,c:11,n:1992,h:5.5",
+        "orbiter": {
+            "orbital": {
+                "radius": 8.5167,
+                "lon": -100,
+                "obliquity": 54.98,
+                "eccentricity": 0.8198,
+                "period": 4967.65
+            }
+        },
+        "tint": "#42a0e9"
+    },
+    "Tempel-1": {
+        "name": "Tempel-1",
+        "cname": "坦普尔1号彗星",
+        "cid": "9P",
+        "date": "1867-04-03",
+        "type": "types@jfc",
+        "disc": "discs@tempel",
+        "desc": [
+            "descriptions@c7",
+            2
+        ],
+        "diam": 12e-8,
+        "physical": "p:5.578,z:2022-03-04,b:3.12 AU,a:12",
+        "orbiter": {
+            "orbital": {
+                "radius": 4.67,
+                "lon": -110,
+                "obliquity": 10.48,
+                "eccentricity": 0.5102,
+                "period": 2035.97
+            }
+        },
+        "tint": "#7542e9"
+    },
+    "Tempel-2": {
+        "name": "Tempel-2",
+        "cname": "坦普尔2号彗星",
+        "cid": "10P",
+        "date": "1873-07-04",
+        "type": "types@jfc",
+        "disc": "discs@tempel",
+        "desc": [
+            "descriptions@c8",
+            2
+        ],
+        "diam": 15e-8,
+        "physical": "p:5.363,z:2021-03-24,b:3.071 AU",
+        "orbiter": {
+            "orbital": {
+                "radius": 4.594,
+                "lon": -120,
+                "obliquity": 12.03,
+                "eccentricity": 0.5373,
+                "period": 1957.495
+            }
+        },
+        "tint": "#1d38d9"
+    },
+    "Linear": {
+        "name": "Linear",
+        "cname": "林尼尔彗星",
+        "cid": "11P",
+        "date": "1869-11-27",
+        "type": "types@jfc",
+        "disc": "discs@wt&ls&ln",
+        "desc": [
+            "descriptions@c9",
+            2
+        ],
+        "diam": 5e-8,
+        "physical": "p:6.304,z:2020-11-26,b:3.437 AU",
+        "orbiter": {
+            "orbital": {
+                "radius": 5.142,
+                "lon": -80,
+                "obliquity": 13.57,
+                "eccentricity": 0.5462,
+                "period": 2300.96
+            }
+        },
+        "tint": "#1dd9d2"
+    },
+    "Pons-Brook": {
+        "name": "Pons-Brook",
+        "cname": "庞士-布鲁克斯彗星",
+        "diam": 30e-8,
+        "cid": "12P",
+        "date": "1812-07-12",
+        "type": "types@htc",
+        "disc": "discs@jlp&wb",
+        "desc": [
+            "descriptions@c10",
+            2
+        ],
+        "physical": "p:70.92,z:2024-04-21,b:17.199 AU,x:2024,a:5,c:3,n:1954,h:4.5",
+        "orbiter": {
+            "orbital": {
+                "radius": 25.73,
+                "lon": -119,
+                "obliquity": 74.18,
+                "eccentricity": 0.9548,
+                "period": 25860.25
+            }
+        },
+        "tint": "#831dd9"
+    },
+    "Olbers": {
+        "name": "Olbers",
+        "cname": "奥伯斯彗星",
+        "cid": "P13",
+        "date": "1815-03-06",
+        "type": "types@htc",
+        "disc": "discs@olbers",
+        "desc": [
+            "descriptions@c11",
+            2
+        ],
+        "diam": 111e-8,
+        "physical": "p:69.56,z:2024-06-30,b:16.9 AU,x:2024,c:3,n:1956,h:6.5",
+        "orbiter": {
+            "orbital": {
+                "radius": 25.291,
+                "lon": -130,
+                "obliquity": 44.61,
+                "eccentricity": 0.9303,
+                "period": 25374.8
+            }
+        },
+        "tint": "#331dd9"
+    },
+    "Wolf": {
+        "name": "Wolf",
+        "cname": "沃夫彗星",
+        "cid": "14P",
+        "date": "1884-09-17",
+        "type": "types@jfc",
+        "disc": "discs@wolf",
+        "desc": [
+            "descriptions@c12",
+            2
+        ],
+        "diam": 12e-8,
+        "physical": "p:8.773,z:2026-09-19,b:4.07 AU,c:14,n:1992",
+        "orbiter": {
+            "orbital": {
+                "radius": 6.089,
+                "lon": -40,
+                "obliquity": 27.9,
+                "eccentricity": 0.3556,
+                "period": 3203.0223
+            }
+        },
+        "tint": "#1db3d9"
+    },
+    "Finlay": {
+        "name": "Finlay",
+        "cname": "芬利彗星",
+        "cid": "15P",
+        "date": "1886-09-26",
+        "type": "types@jfc",
+        "disc": "discs@finlay",
+        "desc": [
+            "descriptions@c13",
+            3
+        ],
+        "diam": 13e-8,
+        "physical": "p:6.513,z:2021-07-13,b:3.49 AU,x:2027,c:11,n:1988,h:7",
+        "orbiter": {
+            "orbital": {
+                "radius": 5.217,
+                "lon": 80,
+                "obliquity": 6.799,
+                "eccentricity": 0.7202,
+                "period": 2377.245
+            }
+        },
+        "tint": "#1dd97e"
+    },
+    "Brooks": {
+        "name": "Brooks",
+        "cname": "布鲁克斯彗星",
+        "cid": "16P",
+        "date": "1889-07-07",
+        "type": "types@jfc",
+        "disc": "discs@wb",
+        "desc": [
+            "descriptions@c14",
+            2
+        ],
+        "diam": 15e-8,
+        "physical": "p:6.154,z:2021-04-18,b:3.61 AU,x:2027,c:12,n:1987",
+        "orbiter": {
+            "orbital": {
+                "radius": 5.402,
+                "lon": 160,
+                "obliquity": 4.261,
+                "eccentricity": 0.5632,
+                "period": 2246.21
+            }
+        },
+        "tint": "#ffcc5e"
+    },
+    "Holmes": {
+        "name": "Holmes",
+        "cname": "霍姆斯彗星",
+        "cid": "17P",
+        "date": "1892-11-06",
+        "type": "types@jfc",
+        "disc": "discs@holmes",
+        "desc": [
+            "descriptions@c15",
+            2
+        ],
+        "diam": 6e-8,
+        "physical": "p:6.88,z:2028-01-31,b:3.62 AU,n:1993,h:1.8",
+        "orbiter": {
+            "orbital": {
+                "radius": 5.413,
+                "lon": 170,
+                "obliquity": 19.09,
+                "eccentricity": 0.4317,
+                "period": 2514.485
+            }
+        },
+        "tint": "#406fe7"
+    },
+    "Borrelly": {
+        "name": "Borrelly",
+        "cname": "包瑞利彗星",
+        "cid": "19P",
+        "date": "1904-12-28",
+        "type": "types@jfc",
+        "disc": "discs@borrelly",
+        "desc": [
+            "descriptions@c16",
+            1
+        ],
+        "diam": 9e-8,
+        "physical": "p:6.838,z:2015-05-28,b:3.59 AU,x:2028,a:11.9,h:6.8",
+        "orbiter": {
+            "orbital": {
+                "radius": 5.37,
+                "lon": 30,
+                "obliquity": 30.37,
+                "eccentricity": 0.6255,
+                "period": 2495.87
+            }
+        },
+        "tint": "#be40e7"
+    },
+    "Hale-Bopp": {
+        "name": "Hale-Bopp",
+        "cname": "海尔-波普彗星",
+        "cid": "O1",
+        "type": "types@long",
+        "date": "1995-07-23",
+        "disc": "discs@ah&tb",
+        "desc": [
+            "descriptions@c17",
+            3
+        ],
+        "diam": 40e-8,
+        "physical": "p:2456,z:1997-04-01,b:182.05197 AU,x:4387,a:4.0,n:1997,h:-1.4",
+        "orbiter": {
+            "orbital": {
+                "radius": 182,
+                "lon": -65,
+                "obliquity": 89,
+                "eccentricity": 0.995,
+                "period": 896440
+            }
+        },
+        "tint": "#710dce"
+    }
+}

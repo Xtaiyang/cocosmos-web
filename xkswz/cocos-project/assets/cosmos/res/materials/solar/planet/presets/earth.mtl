@@ -1,0 +1,90 @@
+{
+  "__type__": "cc.Material",
+  "_name": "",
+  "_objFlags": 0,
+  "__editorExtras__": {},
+  "_native": "",
+  "_effectAsset": {
+    "__uuid__": "c2094726-67a3-4382-96ee-8ea0aecf7948",
+    "__expectedType__": "cc.EffectAsset"
+  },
+  "_techIdx": 0,
+  "_defines": [
+    {
+      "USE_SOLAR_LIGHT": true,
+      "USE_ATMOSPHERE_SCATTER": true,
+      "USE_DUP_NIGHT_LIGHT_MAP": true,
+      "USE_DUP_MOUNTAIN_MAP": true,
+      "USE_DUP_SURFACE_LAND_MAP": true,
+      "USE_NOISE_MAP": true,
+      "USE_AUTO_SEA_REFLECTION": true
+    },
+    {},
+    {}
+  ],
+  "_states": [
+    {
+      "rasterizerState": {},
+      "depthStencilState": {},
+      "blendState": {
+        "targets": [
+          {}
+        ]
+      }
+    },
+    {
+      "rasterizerState": {},
+      "depthStencilState": {},
+      "blendState": {
+        "targets": [
+          {}
+        ]
+      }
+    },
+    {
+      "rasterizerState": {},
+      "depthStencilState": {},
+      "blendState": {
+        "targets": [
+          {}
+        ]
+      }
+    }
+  ],
+  "_props": [
+    {
+      "mainTexture0": {
+        "__uuid__": "52f16aa0-172f-4741-b728-19013db1c54b@6c48a",
+        "__expectedType__": "cc.Texture2D"
+      },
+      "mainTexture1": {
+        "__uuid__": "74fe42df-28e1-451b-b2b9-7b0835886d9a@6c48a",
+        "__expectedType__": "cc.Texture2D"
+      },
+      "normalMap0": {
+        "__uuid__": "0703a09d-02d6-4565-8116-33c0e202b978@6c48a",
+        "__expectedType__": "cc.Texture2D"
+      },
+      "normalMap1": {
+        "__uuid__": "58ae442a-bf8c-4113-81a9-296dd58dc1a3@6c48a",
+        "__expectedType__": "cc.Texture2D"
+      },
+      "emissiveMap0": {
+        "__uuid__": "378de044-0fa6-4579-956d-89192f8878bc@6c48a",
+        "__expectedType__": "cc.Texture2D"
+      },
+      "emissiveMap1": {
+        "__uuid__": "642e61ee-c8a0-416d-ba69-ef153c60ac87@6c48a",
+        "__expectedType__": "cc.Texture2D"
+      },
+      "noiseMap": {
+        "__uuid__": "8f35a24e-95f5-493b-970d-8efa9e6d0359@6c48a",
+        "__expectedType__": "cc.Texture2D"
+      },
+      "roughness": 1,
+      "metallic": 0
+    },
+    {},
+    {}
+  ]
+}

@@ -1,0 +1,112 @@
+/**
+ * @shader 云雾状着色器（纹理噪音）
+ * @author DuskyHuang 圣子
+ * @description 渲染云雾状物体，提供噪点、斑块、UV浮动等功能和其参数配置。
+*/
+
+CCEffect %{
+  techniques:
+  - name: opaque
+    passes:
+    - vert: general-vs:vert # cocos builtin header
+      frag: cloud-like-fs:frag
+      properties:
+        baseColor:      { value: [0, 0, 0, 0],editor: { displayName: Base Color, type: color } }
+        sharpness:      { value: 2, editor: { slide: true, range: [0, 128, 1], displayName: Sharpness, parent: USE_RIM_LIKE } }
+        cloudColor:     { value: [1, 1, 1, 1], editor: { displayName: Cloud Color, type: color } }
+        direction:      { value: [0, 1, 0], target: directions.xyz, editor: { displayName: Direction Vector, parent: USE_DIRECTIONAL } }
+        dirStrength:    { value: 1, target: directions.w, editor: { slide: true, range: [0, 1, 0.01], displayName: Directional Strength, parent: USE_DIRECTIONAL } }
+        noiseTexture:   { value: grey }
+        pixelScale:     { value: [10, 10], target: scales.xy, displayName: Pixel Scale }
+        spotScale:      { value: [1, 1], target: scales.zw, displayName: Spots Scale }
+        pixelStrength:  { value: 1.0, target: args.x, editor: { displayName: Pixel Strength, slide: true, range: [0, 1, 0.01] } }
+        spotStrength:   { value: 1.0, target: args.y, editor: { displayName: Spot Strength, slide: true, range: [0, 1, 0.01] } }
+        distAtte:       { value: [0.3, 1, 80, 100] , editor: { parent: USE_DISTANCE_ATTENUATE } }
+        uFadeRange:     { value: 0.8, target: args.z, editor: { displayName: U Fade Range, slide: true, range: [0, 1, 0.01], parent: USE_UV_MARGIN_FADE } }
+        vFadeRange:     { value: 0.2, target: args.w, editor: { displayName: V Fade Range, slide: true, range: [0, 1, 0.01], parent: USE_UV_MARGIN_FADE } }
+      depthStencilState:
+        depthTest: false
+        depthWrite: false
+      rasterizerState:
+        cullMode: none
+      blendState:
+        targets:
+        - blend: true
+          blendSrc: src_color
+          blendDst: one
+          blendSrcAlpha: src_color
+          blendDstAlpha: one
+}%
+
+CCProgram cloud-like-fs %{
+  precision highp float;
+  #include <builtin/uniforms/cc-global>
+  #include <builtin/uniforms/cc-local>
+  #include <legacy/output>
+  #include <common/utils>
+
+  in vec2 v_uv;
+  in vec3 v_position;
+  in vec3 v_normal;
+
+  uniform sampler2D noiseTexture;
+
+  uniform Constant {
+    vec4 baseColor;
+    vec4 cloudColor;
+    vec4 directions;
+    vec4 distAtte;
+    vec4 scales;
+    vec4 args;
+    float sharpness;
+  };
+
+  vec4 frag () {
+
+    vec4 color = baseColor;
+    vec3 cloud = cloudColor.rgb * cloudColor.a;
+
+    // 启用边缘状强度变化
+    #if USE_RIM_LIKE
+        vec3 N = normalize(v_normal);
+        vec3 V = normalize(v_position - cc_cameraPos.xyz);
+        float dVN = dot(N, V);
+        float VN = max(abs(dVN), abs(-dVN));
+        float powVN = pow(VN, sharpness);
+        #if CENTRAL_REVESED
+            color.rgb = mix(color.rgb, cloud,  powVN);
+        #else
+            color.rgb = mix(cloud, color.rgb,  powVN);
+        #endif
+    #else
+        color.rgb = cloud;
+    #endif
+
+    // 启用方向性强度变化
+    #if USE_DIRECTIONAL
+        float face = smoothstep(.2, .7, dot(v_normal, directions.xyz));
+        color.rgb *= mix(1., face, directions.w);
+    #endif
+
+    // 启用随视野距离渐隐
+    #if USE_DISTANCE_ATTENUATE
+        attenuate(length(v_position - cc_cameraPos.xyz), distAtte, color.rgb);
+    #endif
+
+    vec2 pixelScale = scales.xy;
+    vec2 spotScale = scales.zw;
+    float pixelStrength = args.x;
+    float spotStrength = args.y;
+    color *= mix(vec4(1.),texture(noiseTexture, v_uv * pixelScale), pixelStrength);
+    color *= mix(vec4(1.),texture(noiseTexture, v_uv * spotScale), spotStrength);
+ 
+    // 启用UV边界淡化混合
+    #if USE_UV_MARGIN_FADE
+        vec2 uvRange = args.zw / 2.;
+        color *= smoothstep(.5001, uvRange.x, abs(v_uv.y - 0.5)) 
+            * smoothstep(.0, uvRange.y, v_uv.x - 0.) * smoothstep(.0, uvRange.y, 1. - v_uv.x);
+    #endif
+
+    return color;
+  }
+}%

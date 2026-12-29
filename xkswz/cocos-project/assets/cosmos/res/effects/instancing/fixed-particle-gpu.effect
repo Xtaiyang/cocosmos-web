@@ -1,0 +1,136 @@
+/**
+ * @shader 修正GPU粒子着色器
+ * @author DuskyHuang 圣子
+ * @description 经测试在3.8.0版本中cocos自带GPU粒子着色器的部分模块在打包发布到一些平台上表现不一致（比如在android平台上颜色和纹理随机变化模块不能用，但在ios和pc上正常）。
+ *              该着色器提供以下统一逻辑：GPU粒子可随世界节点尺寸缩放、在纹理集合内随机、随机交换通道值等，适合做高性能的海量粒子场景。
+*/
+
+CCEffect %{
+  temporaries:
+    b1: &b1
+      targets:
+      - blend: true
+        blendSrc: src_alpha
+        blendDst: one
+        blendSrcAlpha: src_alpha
+        blendDstAlpha: one
+    b2: &b2
+      targets:
+      - blend: true
+        blendSrc: src_alpha
+        blendDst: one_minus_src_alpha
+        blendSrcAlpha: zero
+        blendDstAlpha: one
+        blendAlphaEq: max
+    b3: &b3
+      targets:
+      - blend: true
+        blendSrc: dst_color
+        blendDst: one
+        blendSrcAlpha: zero
+        blendDstAlpha: dst_alpha
+    d1: &d1 { depthTest: true, depthWrite: false }
+    r1: &r1 { cullMode: none }
+    p1: &p1
+      mainTexture:            { value: grey }
+      mainTiling_Offset:      { value: [1, 1, 0, 0] }
+      scaleAtte:              { value: [0, 0.1, 5, 20] , editor: { displayName: Scale Attenuation, parent: USE_SCALE_ATTENUATE } }
+      distAtte:               { value: [0, 1, 50, 100] , editor: { displayName: Distance Attenuation, parent: USE_DISTANCE_ATTENUATE } }
+      fading:                 { value: [0, 0.5, 5, 10] , editor: { displayName: Scale Fading, parent: USE_SCALE_FADE } }
+      u_tile_random:          { value: [1, 1] , editor: { displayName: Tiles, parent: USE_TILE_RANDOM } }
+    p2: &p2
+      <<: *p1
+      tintColor:              { value: [0.5, 0.5, 0.5, 0.5], editor: { type: color } }
+
+  techniques:
+  - name: add
+    passes:
+    - vert: builtin/internal/particle-vs-gpu:gpvs_main
+      frag: tinted-fs:add
+      rasterizerState: *r1
+      depthStencilState: *d1
+      blendState: *b1
+      properties: *p2
+  - name: alpha-blend
+    passes:
+    - vert: builtin/internal/particle-vs-gpu:gpvs_main
+      frag: tinted-fs:add
+      rasterizerState: *r1
+      depthStencilState: *d1
+      blendState: *b2
+      properties: *p2
+  - name: add-multiply
+    passes:
+    - vert: builtin/internal/particle-vs-gpu:gpvs_main
+      frag: tinted-fs:multiply
+      rasterizerState: *r1
+      depthStencilState: *d1
+      blendState: *b3
+      properties: *p2
+}%
+
+CCProgram tinted-fs %{
+
+  precision mediump float;
+  #include <builtin/uniforms/cc-global>
+  #include <builtin/uniforms/cc-local>
+  #include <common/utils>
+  #include <legacy/output>
+
+  in vec2 uv;
+  in vec4 color;
+  in vec3 v_position;
+  #if USE_RGB_RANDOM
+      in float seed_rgb;
+  #endif
+
+  uniform sampler2D mainTexture;
+
+  uniform FragConstants {
+    vec4 tintColor;
+    vec4 scaleAtte;
+    vec4 distAtte;
+    vec4 fading;
+  };
+
+  vec4 add () {
+    vec4 col = 2.0 * color * tintColor * texture(mainTexture, uv);
+
+    // 启用三通道随机交换
+    #if USE_RGB_RANDOM
+        col.rg = mix(col.rg, col.gr, step(4., seed_rgb));
+        col.gb = mix(col.gb, col.bg, step(2., mod(seed_rgb, 4.)));
+        col.rb = mix(col.rb, col.br, step(1., mod(seed_rgb, 2.)));
+    #endif
+
+    // 启用随世界尺寸泛白
+    #if USE_SCALE_FADE
+        float dist = length(v_position);
+        float illu  = 0.2126 * col.r + 0.7152 * col.g + 0.0722 * col.b;
+        vec3 fade = vec3(illu) * 2.;
+        col.rgb = mix(fade, col.rgb, smoothstep(fading.x, fading.y, dist) * smoothstep(fading.w, fading.z, dist));
+    #endif
+
+    // 启用随世界尺寸渐隐
+    #if USE_SCALE_ATTENUATE
+        // float scale = (cc_matWorld[0][0] + cc_matWorld[1][1] + cc_matWorld[2][2]) / 3.0;
+        float sx = length(vec3(cc_matWorld[0][0],cc_matWorld[0][1],cc_matWorld[0][2]));
+        float ws = sx;
+        attenuate(ws, scaleAtte, col.rgb);
+    #endif
+
+    // 启用随视野距离渐隐
+    #if USE_DISTANCE_ATTENUATE
+        attenuate(length(v_position.xyz - cc_cameraPos.xyz), distAtte, col.rgb);
+    #endif
+
+    return CCFragOutput(col);
+  }
+
+  vec4 multiply () {
+    vec4 col;
+    vec4 texColor = texture(mainTexture, uv);
+    col.rgb = tintColor.rgb * texColor.rgb * color.rgb * vec3(2.0);
+    return CCFragOutput(col);
+  }
+}%

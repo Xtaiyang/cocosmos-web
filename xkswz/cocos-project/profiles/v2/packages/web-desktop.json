@@ -1,0 +1,60 @@
+{
+  "__version__": "1.0.1",
+  "builder": {
+    "options": {
+      "web-desktop": {
+        "useWebGPU": true,
+        "resolution": {
+          "designWidth": 1920,
+          "designHeight": 1080
+        },
+        "__version__": "1.0.1",
+        "cullEngineAsmJsModule": false
+      }
+    },
+    "taskOptionsMap": {
+      "1689056635732": {
+        "useWebGPU": true,
+        "resolution": {
+          "designWidth": 1920,
+          "designHeight": 1080
+        },
+        "__version__": "1.0.1",
+        "cullEngineAsmJsModule": false
+      },
+      "1701851056015": {
+        "useWebGPU": true,
+        "resolution": {
+          "designWidth": 1920,
+          "designHeight": 1080
+        },
+        "cullEngineAsmJsModule": false,
+        "__version__": "1.0.1"
+      }
+    },
+    "__version__": "1.3.8",
+    "common": {
+      "name": "Cocosmos | 掌上宇宙",
+      "polyfills": {
+        "asyncFunctions": true
+      },
+      "startScene": "2ab77759-4e49-422d-bb2d-4bb1c9dcadcd",
+      "scenes": [
+        {
+          "url": "db://assets/cosmos/cosmos.scene",
+          "uuid": "f0c8d4f3-2d5e-41c6-97fb-90317cd49e28",
+          "bundle": "db://assets/cosmos"
+        },
+        {
+          "url": "db://assets/preload/preload.scene",
+          "uuid": "2ab77759-4e49-422d-bb2d-4bb1c9dcadcd"
+        }
+      ],
+      "skipCompressTexture": false,
+      "buildPath": "project://build",
+      "outputName": "web-desktop-gpu",
+      "mainBundleCompressionType": "merge_dep",
+      "platform": "web-desktop"
+    }
+  }
+}

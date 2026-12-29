@@ -1,0 +1,208 @@
+{
+    "Ceres": {
+        "name": "Ceres",
+        "cname": "谷神星",
+        "nick": "nicks@d1",
+        "aid": "1",
+        "sheet": 1,
+        "lod": 1,
+        "diam": 9.46e-6,
+        "type": "types@mbas",
+        "date": "1801-01-01",
+        "disc": "discs@piazzi",
+        "desc": [
+            "descriptions@d1",
+            2
+        ],
+        "ksn": 0,
+        "orbiter": {
+            "orbital": {
+                "radius": 4.1401,
+                "lon": 80.3293,
+                "obliquity": 10.593,
+                "eccentricity": 0.0758,
+                "period": 1681.63,
+                "angle": 30
+            },
+            "rotate": {
+                "nra": 294.18,
+                "nd": 66.764,
+                "obliquity": 4,
+                "period": 0.3781
+            }
+        },
+        "surface": {
+            "brightness": 1,
+            "tint": "#EEEEEE",
+            "mountains": {}
+        },
+        "sphere": true,
+        "physical": "s:2.772368×10^6 km2,v:4.3413×10^8 km3,m:9.38392×10^20 kg,d:2.1616 g/cm3,g:0.284 m/s2; 0.029 g,e:0.516 km/s,r:0.090,t:168 K; -105 °C,a:7.6"
+    },
+    "Pluto": {
+        "name": "Pluto",
+        "cname": "冥王星",
+        "aid": "134340",
+        "nick": "nicks@d2",
+        "sheet": 1,
+        "lod": 6,
+        "diam": 2.376e-5,
+        "type": "types@plutinos",
+        "date": "1930-02-18",
+        "disc": "discs@tombaugh",
+        "desc": [
+            "descriptions@d2",
+            3
+        ],
+        "ksn": 5,
+        "orbiter": {
+            "orbital": {
+                "radius": 59.1518,
+                "lon": 110.299,
+                "obliquity": 17.1405,
+                "eccentricity": 0.24905,
+                "period": 90581,
+                "angle": 45
+            },
+            "rotate": {
+                "nra": 132.993,
+                "nd": -6.163,
+                "obliquity": 119.59,
+                "period": 6.3872
+            }
+        },
+        "surface": {
+            "brightness": 1,
+            "tint": "#EEEEEE",
+            "mountains": {}
+        },
+        "satellites": [
+            "Charon"
+        ],
+        "sphere": true,
+        "physical": "s:1.77×10^7 km2,v:7.006×10^9 km3,m:1.303×10^22 kg,d:1.854 g/cm3,g:0.620 m/s2; 0.063 g,e:1.212 km/s,r:0.49~0.66,t:44 K; -229 °C,a:13.65~16.3"
+    },
+    "Haumea": {
+        "name": "Haumea",
+        "cname": "妊神星",
+        "aid": "136108",
+        "nick": "nicks@d3",
+        "sheet": 0,
+        "lod": 1,
+        "diam": 1.436e-5,
+        "type": "types@plutinos",
+        "date": "2004-12-28",
+        "disc": "discs@brown",
+        "desc": [
+            "descriptions@d3",
+            3
+        ],
+        "xyz": [
+            1.4,
+            1.0,
+            0.7
+        ],
+        "orbiter": {
+            "orbital": {
+                "radius": 64.52,
+                "lon": 121.10,
+                "obliquity": 28.22,
+                "eccentricity": 0.195,
+                "period": 103397.2,
+                "angle": 15
+            },
+            "rotate": {
+                "nra": 282.6,
+                "nd": -13.0,
+                "obliquity": 81.2,
+                "period": 0.163
+            }
+        },
+        "surface": {
+            "brightness": 1,
+            "tint": "#EEEEEE",
+            "mountains": {}
+        },
+        "ksn": 2,
+        "sphere": true,
+        "physical": "s:8.14×10^6 km2,v:1.98×10^9 km3,m:4.006×10^21 kg,d:2.018 g/cm3,g:0.24 m/s2; 0.025 g,e:0.71 km/s,r:0.66,t:50 K; -223 °C,a:17.3"
+    },
+    "Makemake": {
+        "name": "Makemake",
+        "cname": "鸟神星",
+        "nick": "nicks@d4",
+        "aid": "136472",
+        "sheet": 0,
+        "lod": 2,
+        "diam": 1.5e-5,
+        "type": "types@kbos",
+        "date": "2005-03-31",
+        "disc": "discs@mb&ct&dr",
+        "desc": [
+            "descriptions@d4",
+            4
+        ],
+        "orbiter": {
+            "orbital": {
+                "radius": 68.503,
+                "lon": 79.382,
+                "obliquity": 29,
+                "eccentricity": 0.159,
+                "period": 112785,
+                "angle": 70
+            },
+            "rotate": {
+                "nra": 79.30,
+                "obliquity": 29,
+                "period": 0.32375
+            }
+        },
+        "surface": {
+            "brightness": 1,
+            "tint": "#EEEEEE",
+            "mountains": {}
+        },
+        "ksn": 1,
+        "sphere": true,
+        "physical": "s:6.42×10^6 km2,v:1.53×10^9 km3,m:3.1×10^21 kg,d:1.7 g/cm3,g:0.57 m/s2; 0.058 g,e:0.91 km/s,r:0.82,t:34 K; -239 °C,a:17.0"
+    },
+    "Eris": {
+        "name": "Eris",
+        "cname": "阋神星",
+        "nick": "nicks@d5",
+        "aid": "136199",
+        "sheet": 0,
+        "lod": 0,
+        "diam": 2.326e-5,
+        "type": "types@sbos",
+        "date": "2005-01-05",
+        "disc": "discs@mb&ct&dr",
+        "desc": [
+            "descriptions@d5",
+            3
+        ],
+        "orbiter": {
+            "orbital": {
+                "radius": 101.23,
+                "lon": 35.869,
+                "obliquity": 44.187,
+                "eccentricity": 0.442,
+                "period": 204035,
+                "angle": 120
+            },
+            "rotate": {
+                "nra": 42.9,
+                "obliquity": 44,
+                "period": 25.9
+            }
+        },
+        "surface": {
+            "brightness": 1,
+            "tint": "#EEEEEE",
+            "mountains": {}
+        },
+        "ksn": 1,
+        "sphere": true,
+        "physical": "s:61.70×10^7 km2,v:6.59×10^9 km3,m:1.67×10^22 kg,d:2.25~2.5 g/cm3,g:0.8 m/s2; 0.0816 g,e:0.91 km/s,r:0.86,t:42.5 K; -230.5 °C,a:18.7"
+    }
+}

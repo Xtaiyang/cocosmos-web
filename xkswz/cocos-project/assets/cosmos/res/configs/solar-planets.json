@@ -1,0 +1,853 @@
+{
+    "Sun": {
+        "name": "Sun",
+        "cname": "太阳",
+        "diam": 0.01392,
+        "date": "bh",
+        "surface": {
+            "tint": "#FFEEAA"
+        },
+        "orbital": {},
+        "lod": 0
+    },
+    "Mercury": {
+        "name": "Mercury",
+        "cname": "水星",
+        "nick": "nicks@p1",
+        "seq": 1,
+        "lod": 1,
+        "diam": 4.878e-5,
+        "date": "bh",
+        "desc": [
+            "descriptions@p1",
+            4
+        ],
+        "orbiter": {
+            "orbital": {
+                "radius": 0.579091,
+                "lon": 48.331,
+                "obliquity": 7.005,
+                "eccentricity": 0.20563,
+                "period": 87.969,
+                "angle": -30
+            },
+            "rotate": {
+                "nra": 281.01,
+                "nd": 61.45,
+                "obliquity": 2.11,
+                "period": 58.646
+            }
+        },
+        "surface": {
+            "land": {
+                "brightness": 2.0,
+                "tint": "#EEEEEE",
+                "mountains": {
+                    "strength": 1.5
+                }
+            },
+            "atmosphere": {
+                "scale": 1.1,
+                "color": "#FFFFFF",
+                "thickness": 0.5
+            },
+            "reflect": {
+                "color": "#FFFFFF",
+                "strength": 1.0
+            }
+        },
+        "magnetics": {
+            "spindle": [
+                1.2,
+                [
+                    32,
+                    32,
+                    32,
+                    255
+                ],
+                [
+                    127,
+                    127,
+                    127,
+                    255
+                ],
+                0.7,
+                48,
+                0.005
+            ]
+        },
+        "ksn": 0,
+        "physical": "s:7.48×10^7 km2,v:6.083×10^10 km3,m:3.3022×10^23 kg,d:5.427 g/cm3,g:3.7 m/s2; 0.38 g,e:4.25 km/s,r:0.068,t:340 K; 67 °C,a:-2.6~5.7",
+        "satellites": []
+    },
+    "Venus": {
+        "name": "Venus",
+        "cname": "金星",
+        "nick": "nicks@p2",
+        "seq": 2,
+        "lod": 2,
+        "diam": 12.1036e-5,
+        "date": "bh",
+        "desc": [
+            "descriptions@p2",
+            3
+        ],
+        "orbiter": {
+            "orbital": {
+                "radius": 1.08208,
+                "lon": 76.678,
+                "obliquity": 3.39458,
+                "eccentricity": 0.0067,
+                "period": 224.701,
+                "angle": 150
+            },
+            "rotate": {
+                "nra": 272.76,
+                "nd": 67.16,
+                "obliquity": 177.36,
+                "period": -243.02
+            }
+        },
+        "surface": {
+            "land": {
+                "brightness": 1.2,
+                "tint": "#FFEE88",
+                "mountains": {
+                    "strength": 1.5
+                }
+            },
+            "atmosphere": {
+                "scale": 1.2,
+                "color": "#FFDD88",
+                "thickness": 1.0,
+                "clouds": {
+                    "color": "#FFDD88",
+                    "strength": 1.0,
+                    "speed": 0.5
+                }
+            },
+            "reflect": {
+                "color": "#FFDD88",
+                "strength": 1.0
+            }
+        },
+        "magnetics": {
+            "spindle": [
+                1.2,
+                [
+                    32,
+                    32,
+                    0,
+                    255
+                ],
+                [
+                    127,
+                    127,
+                    0,
+                    255
+                ],
+                0.7,
+                48,
+                0.003
+            ]
+        },
+        "ksn": 0,
+        "physical": "s:4.60×10^8 km2,v:9.28×10^11 km3,m:4.8676×10^24 kg,d:5.243 g/cm3,g:8.87 m/s2; 0.904 g,e:10.36 km/s,r:0.67,t:737 K; 464 °C,a:-4.9~-3.8",
+        "satellites": []
+    },
+    "Earth": {
+        "name": "Earth",
+        "cname": "地球",
+        "nick": "nicks@p3",
+        "seq": 3,
+        "lod": 3,
+        "diam": 12.742e-5,
+        "date": "bh",
+        "desc": [
+            "descriptions@p3",
+            3
+        ],
+        "orbiter": {
+            "orbital": {
+                "radius": 1.49598023,
+                "lon": -11.26064,
+                "obliquity": 0,
+                "eccentricity": 0.016708,
+                "period": 365.256,
+                "angle": 11.26
+            },
+            "rotate": {
+                "nra": 0,
+                "nd": 0,
+                "obliquity": 23.439,
+                "period": 0.997269
+            }
+        },
+        "surface": {
+            "land": {
+                "brightness": 1.5,
+                "tint": "#00BBFF",
+                "mountains": {
+                    "strength": 3.5
+                }
+            },
+            "atmosphere": {
+                "scale": 1.2,
+                "color": "#0088FF",
+                "thickness": 1.0,
+                "clouds": {
+                    "color": "#FFFFFF",
+                    "strength": 3,
+                    "speed": 0.5
+                }
+            },
+            "reflect": {
+                "color": "#FFFFFF",
+                "strength": 1,
+                "night": {
+                    "strength": 1
+                },
+                "sea": true
+            }
+        },
+        "magnetics": {
+            "closes": {
+                "inner": [
+                    1,
+                    [
+                        0,
+                        0,
+                        95,
+                        255
+                    ],
+                    [
+                        255,
+                        0,
+                        255,
+                        255
+                    ],
+                    1.0,
+                    18,
+                    0.08
+                ],
+                "middle": [
+                    1.2,
+                    [
+                        0,
+                        0,
+                        63,
+                        255
+                    ],
+                    [
+                        191,
+                        0,
+                        255,
+                        255
+                    ],
+                    0.8,
+                    24,
+                    0.04
+                ],
+                "outer": [
+                    1.5,
+                    [
+                        0,
+                        0,
+                        31,
+                        255
+                    ],
+                    [
+                        127,
+                        0,
+                        255,
+                        255
+                    ],
+                    0.6,
+                    32,
+                    0.02
+                ]
+            }
+        },
+        "ksn": 1,
+        "physical": "s:5.10×10^8 km2,v:1.083×10^12 km3,m:5.9724×10^24 kg,d:5.514 g/cm3,g:9.807 m/s2; 1.0 g,e:11.186 km/s,r:0.367,t:288 K; 15 °C",
+        "satellites": [
+            "Moon"
+        ]
+    },
+    "Mars": {
+        "name": "Mars",
+        "cname": "火星",
+        "nick": "nicks@p4",
+        "seq": 4,
+        "lod": 4,
+        "diam": 6.779e-5,
+        "date": "bh",
+        "desc": [
+            "descriptions@p4",
+            4
+        ],
+        "orbiter": {
+            "orbital": {
+                "radius": 2.279366,
+                "lon": 49.578,
+                "obliquity": 1.851,
+                "eccentricity": 0.093412,
+                "period": 686.98,
+                "angle": 90
+            },
+            "rotate": {
+                "nra": 317.681,
+                "nd": 52.886,
+                "obliquity": 25.19,
+                "period": 1.026
+            }
+        },
+        "surface": {
+            "land": {
+                "brightness": 1.2,
+                "tint": "#FF6644",
+                "mountains": {
+                    "strength": 1.5
+                }
+            },
+            "atmosphere": {
+                "scale": 1.1,
+                "color": "#FF0000",
+                "thickness": 1.0,
+                "clouds": {
+                    "color": "#FF8888",
+                    "strength": 2.0,
+                    "speed": 1
+                }
+            },
+            "reflect": {
+                "color": "#FF0000",
+                "strength": 1.0
+            }
+        },
+        "magnetics": {
+            "closes": {
+                "inner": [
+                    0.8,
+                    [
+                        32,
+                        0,
+                        0,
+                        255
+                    ],
+                    [
+                        127,
+                        0,
+                        0,
+                        255
+                    ],
+                    0.5,
+                    48,
+                    0.05
+                ]
+            }
+        },
+        "ksn": 2,
+        "physical": "s:1.441×10^8 km2,v:1.631×10^11 km3,m:6.418×10^23 kg,d:3.9335 g/cm3,g:3.693 m/s2; 0.377 g,e:5.02 km/s,r:0.15,t:210 K; -63 °C,a:-2.0",
+        "satellites": [
+            "Phobos",
+            "Deimos"
+        ]
+    },
+    "Jupiter": {
+        "name": "Jupiter",
+        "cname": "木星",
+        "nick": "nicks@p5",
+        "seq": 5,
+        "lod": 5,
+        "diam": 139.822e-5,
+        "date": "bh",
+        "desc": [
+            "descriptions@p5",
+            5
+        ],
+        "orbiter": {
+            "orbital": {
+                "radius": 7.785472,
+                "lon": 100.49,
+                "obliquity": 1.305,
+                "eccentricity": 0.048775,
+                "period": 4332.59,
+                "angle": 180
+            },
+            "rotate": {
+                "nra": 268.057,
+                "nd": 64.496,
+                "obliquity": 3.13,
+                "period": 0.41354
+            }
+        },
+        "surface": {
+            "land": {
+                "brightness": 1.0,
+                "tint": "#FFDDBB",
+                "wind": true
+            },
+            "reflect": {
+                "color": "#FFFFFF",
+                "strength": 0.5
+            },
+            "atmosphere": {
+                "scale": 1.08,
+                "color": "#FFDDBB",
+                "thickness": 1.0
+            }
+        },
+        "magnetics": {
+            "closes": {
+                "inner": [
+                    1.2,
+                    [
+                        63,
+                        31,
+                        0,
+                        255
+                    ],
+                    [
+                        255,
+                        191,
+                        0,
+                        255
+                    ],
+                    1.0,
+                    24,
+                    0.08
+                ],
+                "middle": [
+                    1.5,
+                    [
+                        63,
+                        31,
+                        0,
+                        255
+                    ],
+                    [
+                        255,
+                        153,
+                        31,
+                        255
+                    ],
+                    0.8,
+                    36,
+                    0.04
+                ],
+                "outer": [
+                    2.0,
+                    [
+                        63,
+                        31,
+                        0,
+                        255
+                    ],
+                    [
+                        255,
+                        127,
+                        63,
+                        255
+                    ],
+                    0.6,
+                    48,
+                    0.02
+                ]
+            },
+            "opens": {
+                "inner": [
+                    2.3,
+                    [
+                        43,
+                        27,
+                        0,
+                        255
+                    ],
+                    [
+                        255,
+                        153,
+                        63,
+                        255
+                    ],
+                    0.5,
+                    48,
+                    -0.012,
+                    0.1
+                ],
+                "outer": [
+                    3.0,
+                    [
+                        43,
+                        27,
+                        0,
+                        255
+                    ],
+                    [
+                        255,
+                        191,
+                        127,
+                        255
+                    ],
+                    0.3,
+                    48,
+                    -0.008,
+                    0.3
+                ]
+            }
+        },
+        "ksn": 95,
+        "physical": "s:6.1419×10^10 km2,v:1.4313×10^15 km3,m:1.8981×10^27 kg,d:1.326 g/cm3,g:24.79 m/s2; 2.528 g,e:59.5 km/s,r:0.503,t:165 K; -108.15 °C,a:-1.6~-2.94",
+        "satellites": [
+            "Io",
+            "Europa",
+            "Ganymede",
+            "Callisto"
+        ]
+    },
+    "Saturn": {
+        "name": "Saturn",
+        "cname": "土星",
+        "nick": "nicks@p6",
+        "seq": 6,
+        "lod": 6,
+        "diam": 120.536e-5,
+        "date": "bh",
+        "desc": [
+            "descriptions@p6",
+            3
+        ],
+        "orbiter": {
+            "orbital": {
+                "radius": 14.33449370,
+                "lon": 113.64,
+                "obliquity": 2.485,
+                "eccentricity": 0.055723,
+                "period": 10759,
+                "angle": 270
+            },
+            "rotate": {
+                "nra": 40.589,
+                "nd": 83.537,
+                "obliquity": 26.73,
+                "period": 0.440
+            }
+        },
+        "surface": {
+            "land": {
+                "brightness": 1.0,
+                "tint": "#FFEEDD"
+            },
+            "ring": true,
+            "reflect": {
+                "color": "#FFFFFF",
+                "strength": 0.4
+            }
+        },
+        "magnetics": {
+            "closes": {
+                "inner": [
+                    1.0,
+                    [
+                        63,
+                        63,
+                        31,
+                        255
+                    ],
+                    [
+                        191,
+                        169,
+                        30,
+                        255
+                    ],
+                    1.0,
+                    24,
+                    0.04
+                ],
+                "middle": [
+                    1.2,
+                    [
+                        53,
+                        53,
+                        29,
+                        255
+                    ],
+                    [
+                        187,
+                        162,
+                        45,
+                        255
+                    ],
+                    0.8,
+                    32,
+                    0.02
+                ],
+                "outer": [
+                    1.5,
+                    [
+                        43,
+                        43,
+                        27,
+                        255
+                    ],
+                    [
+                        172,
+                        151,
+                        55,
+                        255
+                    ],
+                    0.6,
+                    40,
+                    0.01
+                ]
+            },
+            "opens": {
+                "inner": [
+                    1.5,
+                    [
+                        33,
+                        33,
+                        25,
+                        255
+                    ],
+                    [
+                        137,
+                        125,
+                        68,
+                        255
+                    ],
+                    0.5,
+                    40,
+                    -0.005,
+                    0.005
+                ]
+            }
+        },
+        "ksn": 146,
+        "physical": "s:4.27×10^10 km2,v:8.2713×10^14 km3,m:5.6846×10^26 kg,d:0.687 g/cm3,g:8.96 m/s2; 0.914 g,e:35.5 km/s,r:0.342,t:134 K; -139 °C,a:+1.2~-0.24",
+        "satellites": [
+            "Mimas",
+            "Enceladus",
+            "Tethys",
+            "Dione",
+            "Rhea",
+            "Titan",
+            "Hyperion",
+            "Iapetus"
+        ]
+    },
+    "Uranus": {
+        "name": "Uranus",
+        "cname": "天王星",
+        "nick": "nicks@p7",
+        "seq": 7,
+        "lod": 7,
+        "diam": 51.118e-5,
+        "date": "1781-03-13",
+        "disc": "discs@herschel",
+        "desc": [
+            "descriptions@p7",
+            4
+        ],
+        "orbiter": {
+            "orbital": {
+                "radius": 28.76679082,
+                "lon": 73.989821,
+                "obliquity": 0.773,
+                "eccentricity": 0.044406,
+                "period": 30799.095,
+                "angle": 90
+            },
+            "rotate": {
+                "nra": 257.311,
+                "nd": -15.175,
+                "obliquity": 97.77,
+                "period": -0.7183
+            }
+        },
+        "surface": {
+            "land": {
+                "brightness": 1.0,
+                "tint": "#88BBDD"
+            },
+            "ring": true,
+            "reflect": {
+                "color": "#BBFFFF",
+                "strength": 0.3
+            }
+        },
+        "magnetics": {
+            "closes": {
+                "inner": [
+                    1.2,
+                    [
+                        50,
+                        84,
+                        84,
+                        255
+                    ],
+                    [
+                        92,
+                        218,
+                        214,
+                        255
+                    ],
+                    1.0,
+                    24,
+                    0.04
+                ],
+                "middle": [
+                    1.5,
+                    [
+                        40,
+                        74,
+                        74,
+                        255
+                    ],
+                    [
+                        87,
+                        197,
+                        193,
+                        255
+                    ],
+                    0.8,
+                    32,
+                    0.02
+                ],
+                "outer": [
+                    1.8,
+                    [
+                        30,
+                        63,
+                        63,
+                        255
+                    ],
+                    [
+                        82,
+                        148,
+                        146,
+                        255
+                    ],
+                    0.6,
+                    40,
+                    0.01
+                ]
+            }
+        },
+        "ksn": 27,
+        "physical": "s:8.1156×10^9 km2,v:6.833×10^13 km3,m:8.6810×10^25 kg,d:1.290 g/cm3,g:8.69 m/s2; 0.886 g,e:21.3 km/s,r:0.300,t:76 K; -197.2 °C,a:5.9~5.32",
+        "satellites": [
+            "Ariel",
+            "Umbriel",
+            "Titania",
+            "Oberon",
+            "Miranda",
+            "Puck"
+        ]
+    },
+    "Neptune": {
+        "name": "Neptune",
+        "cname": "海王星",
+        "nick": "nicks@p8",
+        "seq": 8,
+        "lod": 8,
+        "diam": 49.528e-5,
+        "date": "1846-09-23",
+        "disc": "discs@lv&ca",
+        "desc": [
+            "descriptions@p8",
+            4
+        ],
+        "orbiter": {
+            "orbital": {
+                "radius": 45.03443661,
+                "lon": 131.794,
+                "obliquity": 1.768,
+                "eccentricity": 0.011214,
+                "period": 60327.624,
+                "angle": 45
+            },
+            "rotate": {
+                "nra": 299.333,
+                "nd": 42.950,
+                "obliquity": 28.32,
+                "period": 0.6
+            }
+        },
+        "surface": {
+            "land": {
+                "brightness": 1.0,
+                "tint": "#2266FF",
+                "wind": true
+            },
+            "reflect": {
+                "color": "#FFFFFF",
+                "strength": 0.2
+            }
+        },
+        "magnetics": {
+            "closes": {
+                "inner": [
+                    1.2,
+                    [
+                        50,
+                        50,
+                        84,
+                        255
+                    ],
+                    [
+                        92,
+                        92,
+                        214,
+                        255
+                    ],
+                    1.0,
+                    24,
+                    0.04
+                ],
+                "middle": [
+                    1.5,
+                    [
+                        40,
+                        40,
+                        74,
+                        255
+                    ],
+                    [
+                        87,
+                        87,
+                        193,
+                        255
+                    ],
+                    0.8,
+                    32,
+                    0.02
+                ],
+                "outer": [
+                    1.8,
+                    [
+                        30,
+                        30,
+                        63,
+                        255
+                    ],
+                    [
+                        82,
+                        82,
+                        146,
+                        255
+                    ],
+                    0.6,
+                    40,
+                    0.01
+                ]
+            }
+        },
+        "ksn": 14,
+        "physical": "s:7.6408×10^9 km2,v:6.254×10^13 km3,m:1.0243×10^26 kg,d:1.638 g/cm3,g:11.15 m/s2; 1.14 g,e:23.5 km/s,r:0.290,t:72 K; -201 °C,a:8.0~7.78",
+        "satellites": [
+            "Triton",
+            "Proteus"
+        ]
+    }
+}

@@ -1,0 +1,80 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "1856e37d-eb71-4c01-8b47-441f84a94c01",
+  "files": [],
+  "subMetas": {
+    "d23cd": {
+      "importer": "gltf-mesh",
+      "uuid": "1856e37d-eb71-4c01-8b47-441f84a94c01@d23cd",
+      "displayName": "",
+      "id": "d23cd",
+      "name": "point4.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 2
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "a5cb2": {
+      "importer": "gltf-scene",
+      "uuid": "1856e37d-eb71-4c01-8b47-441f84a94c01@a5cb2",
+      "displayName": "",
+      "id": "a5cb2",
+      "name": "quad.point4.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true,
+      "matchMeshNames": false
+    },
+    "assetFinder": {
+      "meshes": [
+        "1856e37d-eb71-4c01-8b47-441f84a94c01@d23cd"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [],
+      "scenes": [
+        "1856e37d-eb71-4c01-8b47-441f84a94c01@a5cb2"
+      ]
+    },
+    "promoteSingleRootNode": true,
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    }
+  }
+}

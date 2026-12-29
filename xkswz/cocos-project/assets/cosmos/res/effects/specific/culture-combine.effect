@@ -1,0 +1,141 @@
+/**
+ * @shader 星座文化组合着色器
+ * @author DuskyHuang 圣子
+ * @description 渲染深空星座的神话形象，使用三通道双纹理实例化UV合图。
+ * @description 使用该着色器可以将：512×512×88的纹理大小将降置1024×1024×2。
+ * @description 使用该着色器可以将：88（全天星座数量）个drawcall降到1。
+*/
+
+CCEffect %{
+  techniques:
+  - name: opaque
+    passes:
+    - vert: culture-vert:vert
+      frag: culture-frag:frag
+      properties:
+        northern:       { value: white, editor: { displayName: Northern Constellations Sheet } }
+        southern:       { value: white, editor: { displayName: Southern Constellations Sheet  } }
+        mainColor:      { value: [1, 1, 1, 1], editor: { type: color } }
+        tilingOffset:   { value: [1, 1, 0, 0] }
+        distAtt:        { value: [2, 5.2, 998, 999], editor: { displayName: World Distance Attenuation, parent: USE_WOLRD_DISTANCE_ATTENUATE } }
+      depthStencilState:
+        depthTest: false
+        depthWrite: false
+      rasterizerState:
+        cullMode: none
+      blendState:
+        targets:
+        - blend: true
+          blendSrc: one
+          blendDst: one
+          blendSrcAlpha: one
+          blendDstAlpha: one
+}%
+
+CCProgram culture-vert %{
+  precision mediump float;
+  #include <builtin/uniforms/cc-global>
+  #include <legacy/input>
+  #include <legacy/decode-base>
+  #include <legacy/local-batch>
+  #include <common/utils>
+  #pragma define-meta PASS_INSTANCE_PARAMS
+  #define USE_INSTANCE_PARAMS PASS_INSTANCE_PARAMS
+
+  out vec4 v_position;
+  out vec2 v_uv;
+  #if USE_INSTANCING 
+    #pragma format(RGBA8)
+    in vec4 instanced_uv;
+    #pragma format(RGBA8)
+    in vec4 instanced_channels;
+    out vec4 v_channels;
+    #pragma format(R32F)
+    in float instanced_texid;
+    out float v_texid;
+  #endif
+  
+  uniform builtin {
+    vec4 tilingOffset;
+  };
+
+  vec4 vert() {
+   
+    vec4 pos;
+    CCVertInput(pos);
+
+    mat4 matWorld;
+    CCGetWorldMatrix(matWorld);
+
+    pos = matWorld * pos;
+    v_position = pos;
+
+    v_uv = a_texCoord.xy * tilingOffset.xy + tilingOffset.zw;
+
+    // 启用实例化纹理UV
+    #if USE_INSTANCING 
+        #if USE_INSTANCE_PARAMS
+            v_uv = a_texCoord.xy * instanced_uv.xy + instanced_uv.zw;
+            v_channels = instanced_channels;
+            v_texid = instanced_texid;
+        #endif
+    #endif
+
+    return cc_matViewProj * pos;
+  }
+}%
+
+CCProgram culture-frag %{
+  precision highp float;
+  #include <builtin/uniforms/cc-global>
+  #include <legacy/output>
+  #include <common/utils>
+  #pragma define-meta PASS_INSTANCE_PARAMS
+  #define USE_INSTANCE_PARAMS PASS_INSTANCE_PARAMS
+
+  in vec4 v_position;
+  in vec2 v_uv;
+  #if USE_INSTANCING
+    in vec4 v_channels;
+    in float v_texid;
+  #endif  
+
+  uniform sampler2D northern;
+  uniform sampler2D southern;
+
+  uniform Constant {
+    vec4 mainColor;
+    vec4 distAtt;
+  };
+
+  vec4 frag () {
+   
+    vec4 col = vec4(0.);
+
+    // 启用实例化纹理UV、图集和通道选择
+    #if USE_INSTANCING
+        #if USE_INSTANCE_PARAMS  
+            if(v_texid < 1.0){
+                col = mainColor * texture(northern, v_uv);
+            }else{
+                col = mainColor * texture(southern, v_uv);
+            }
+            // vec4 north = texture(northern, v_uv);d
+            // vec4 sorth = texture(southern, v_uv);
+            // col = mainColor * mix(north, sorth, step(1.0, v_texid));
+            
+            col.rgb = vec3(col.r * v_channels.r + col.g * v_channels.g + col.b * v_channels.b) * 2.0;
+            col.rgb *= v_channels.a;
+        #else
+            col = mainColor * texture(southern, v_uv);
+        #endif
+    #endif
+
+    // 启用距离消退（过远和过近处的天体变暗淡）
+    #if USE_WOLRD_DISTANCE_ATTENUATE
+        attenuate(length(v_position.xyz), distAtt, col.rgb);
+    #endif
+    
+    return col;
+  }
+}%

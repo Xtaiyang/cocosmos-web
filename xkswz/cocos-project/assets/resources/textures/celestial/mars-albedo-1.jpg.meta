@@ -1,0 +1,46 @@
+{
+  "ver": "1.0.27",
+  "importer": "image",
+  "imported": true,
+  "uuid": "bb495b91-2c18-4ccc-a2e5-947ed9009901",
+  "files": [
+    ".jpg",
+    ".json"
+  ],
+  "subMetas": {
+    "6c48a": {
+      "importer": "texture",
+      "uuid": "bb495b91-2c18-4ccc-a2e5-947ed9009901@6c48a",
+      "displayName": "mars-albedo-1",
+      "id": "6c48a",
+      "name": "texture",
+      "userData": {
+        "wrapModeS": "mirrored-repeat",
+        "wrapModeT": "mirrored-repeat",
+        "minfilter": "linear",
+        "magfilter": "linear",
+        "mipfilter": "linear",
+        "anisotropy": 0,
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "bb495b91-2c18-4ccc-a2e5-947ed9009901",
+        "visible": false
+      },
+      "ver": "1.0.22",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "fixAlphaTransparencyArtifacts": false,
+    "hasAlpha": false,
+    "type": "texture",
+    "redirect": "bb495b91-2c18-4ccc-a2e5-947ed9009901@6c48a",
+    "compressSettings": {
+      "useCompressTexture": true,
+      "presetId": "5aMH726f9CT4pn2MKVm9Uu"
+    }
+  }
+}

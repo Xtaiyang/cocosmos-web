@@ -1,0 +1,530 @@
+{
+    "Gaia-BH1": {
+        "name": "Gaia-BH1",
+        "cname": "盖亚BH1",
+        "cst": "Oph",
+        "ab": "&GBH1",
+        "diam": 0.00059,
+        "swz": 29.5,
+        "csr": 0.00689,
+        "mag": 13.77,
+        "dist": 1560,
+        "ra": "17h 28m 41.09s",
+        "dec": "-00° 34′ 51.93″",
+        "date":"2022",
+        "spec": "BH+G",
+        "mul": "binary: Main-Seq-Star+BH&联星系统: 主序星+黑洞",
+        "evl": "evl@sbh",
+        "physical": "o:23.03±2.63 km/s,m:19.44×10^30 kg; 9.78M,k:1.85×10^30 kg; 0.93M,b:1.40 AU,l:1.06L,g:4.55±0.16 cm/s2,t:5850 K,i:3.5 km/s",
+        "orbiter": {
+            "orbital": {
+                "eccentricity": 0.45,
+                "period": 185.63,
+                "lon":"497.8°",
+                "obliquity":"126.6°"
+            }
+        },
+        "disk": {
+            "colors": ["#FFF474","#FF000080"],
+            "att": [0, 0.15, 0.5, 1],
+            "bri": 1.0,
+            "cst": 0.5,
+            "dens": [1, 1],
+            "flow": [4, 10]
+        },
+        "star": {
+            "diam": 23.6,
+            "color": "#FFDFAF,#FFBF3F,#FFDF7F",
+            "noisy": "1.0,1,0.9,0.3",
+            "halo": "#FFDF2F,0.75,1,0.5",
+            "prom": "#FFDF7F,1.2",
+            "corona": "#FF8F0F,1"
+        },
+        "jet": {
+            "colors": ["FFC480", "FF0000" ],
+            "flow": [2, 5],
+            "scale": [1, 1]
+        },
+        "vortex": {
+            "colors": ["FF3D00", "FFD600"],
+            "att": [0, 0.2, 0.75,1],
+            "bri": 0.4,
+            "cst": 1,
+            "speed": 0.05
+        },
+        "desc": ["descriptions@bk1",2]
+    },
+    "Gaia-BH3": {
+        "name": "Gaia-BH3",
+        "cname": "Gaia-BH3",
+        "cst": "Aql",
+        "ab": "&GBH3",
+        "diam": 0.001946,
+        "swz": 97.3,
+        "csr": 0.03434,
+        "dist": 1840,
+        "ra": "19h 39m 18.72s",
+        "dec": "+14° 55′ 54.2″",
+        "date":"2024",
+        "spec": "BH+G",
+        "mul": "binary: Giant-Star+BH&联星系统: 巨星+黑洞",
+        "evl": "evl@sbh",
+        "physical": "o:-333.2 km/s,m:65.01×10^30 kg; 32.7M,k:3.6778×10^30 kg; 0.76M,b:16.17±0.27 AU,g:2.929 cm/s2,t:5212±80 K",
+        "orbiter": {
+            "orbital": {
+                "eccentricity": 0.7291,
+                "period": 4253,
+                "lon":"136.236°",
+                "obliquity":"110.58°"
+            }
+        },
+        "disk": {
+            "colors": ["#DDEEFF","#33DDFF80"],
+            "att": [0, 0.15, 0.5, 1],
+            "bri": 1.3,
+            "cst": 1.0,
+            "dens": [2, 2],
+            "flow": [2, 5]
+        },
+        "star": {
+            "diam": 35.29,
+            "color": "#FFFFFF,#CFDFFF,#FFFFFF",
+            "noisy": "0.3,0.5,0.5,1.2",
+            "halo": "#DFDFFF,0.75,1,1",
+            "prom": "#FFFFFF,1",
+            "corona": "#CFDFFF,1"
+        },
+        "jet": {
+            "colors": ["FFFFFF", "00EEFF" ],
+            "flow": [2,10],
+            "scale": [1, 2]
+        },
+        "vortex": {
+            "colors": ["8888FF", "DDEEFF"],
+            "att": [0, 0.2, 0.75,1],
+            "bri": 0.3,
+            "cst": 1,
+            "speed": 0.05
+        },
+        "desc": ["descriptions@bk2",3]
+    },
+    "Gaia-BH2": {
+        "name": "Gaia-BH2",
+        "cname": "Gaia-BH2",
+        "cst": "Cen",
+        "ab": "&GBH2",
+        "diam": 0.000372,
+        "swz": 18.6,
+        "csr": 0.054,
+        "mag": 12.711,
+        "dist": 3800,
+        "ra": "13h 50m 16.728s",
+        "dec": "-59° 14′ 20.42″",
+        "date":"2023",
+        "spec": "BH+Kiii",
+        "mul": "binary: Red-Giant-Star+BH&联星系统: 红巨星+黑洞",
+        "evl": "evl@sbh",
+        "orbiter": {
+            "orbital": {
+                "eccentricity": 0.5176,
+                "period": 1276.7,
+                "lon":"266.9°",
+                "obliquity":"34.87°"
+            }
+        },
+        "physical": "o:-5.04 km/s,m:17.773×10^30 kg; 8.94M,k:2.127×10^30 kg; 1.07M,b:4.96±0.08 AU,g:2.71 cm/s2,t:4604±87 K,l:24.6±1.6L,i:1.5 km/s",
+        "disk": {
+            "colors": ["#FF3300","#FF880080"],
+            "att": [0, 0.3, 0.4, 1],
+            "bri": 0.8,
+            "cst": 1.5,
+            "dens": [2, 2],
+            "flow": [1, 4]
+        },
+        "star": {
+            "diam": 290.6,
+            "color": "#FF3F00,#3F1F00,#FF9F7F",
+            "noisy": "0.3,1,1,0.2",
+            "halo": "#FF3F00,0.75,1,0.5",
+            "prom": "#FF0000,1.7",
+            "corona": "#FF7F3F,2"
+        },
+        "jet": {
+            "colors": ["FF3300", "FF3300" ],
+            "flow": [2,10],
+            "scale": [1, 2]
+        },
+        "vortex": {
+            "colors": ["FF8833", "FF8888"],
+            "att": [0, 0.2, 0.75,1],
+            "bri": 0.2,
+            "cst": 1.2,
+            "speed": 0.05
+        },
+        "desc": ["descriptions@bk3",2]
+    },
+    "A0620-00": {
+        "name": "A0620-00",
+        "cname": "A0620-00",
+        "cst": "Mon",
+        "ab": "&A06",
+        "diam": 0.000392,
+        "swz": 19.6,
+        "csr": 0.00735,
+        "mag": 11.2,
+        "dist": 4700,      
+        "ra": "06h 22m 44.503s",
+        "dec": "-00° 20′ 44.72″",
+        "date":"1986",
+        "spec": "BH+K2V",
+        "mul": "binary: Main-Seq-Star+BH&联星系统: 主序星+黑洞",
+        "evl": "evl@xrt",
+        "orbiter": {
+            "orbital": {
+                "period": 0.323,
+                "obliquity":"50.9"
+            }
+        },
+        "physical": "o:-5±12 km/s,m:11.6497×10^30 kg; 5.86M,k:0.67592×10^30 kg; 0.34M,l:0.44L,g:5.0cm/s2,t:5000K,i:83.8±1.9 km/s",
+        "disk": {
+            "colors": ["#FFDF7F","#FFFF7F"],
+            "att": [0, 0.15, 0.5, 1],
+            "bri": 0.7,
+            "cst": 1.2,
+            "dens": [2, 2],
+            "flow": [2, 5]
+        },
+        "star": {
+            "diam": 37.5,
+            "color": "#FFFFFF,#FFFF7F,#FFFFFF",
+            "noisy": "0.9,2,0.7,0.8",
+            "halo": "#FFFFDF,0.8,1,0.5",
+            "prom": "#FFEFFF,0.8",
+            "corona": "#FFEFDF,1"
+        },
+        "jet": {
+            "colors": ["FFFF7F", "FFFFFF" ],
+            "flow": [2,10],
+            "scale": [1, 1]
+        },
+        "vortex": {
+            "colors": ["FFFF7F", "FFFF3F"],
+            "att": [0, 0.2, 0.75,1],
+            "bri": 0.5,
+            "cst": 1,
+            "speed": 0.05
+        },
+        "desc": ["descriptions@bk4",2]
+    },
+    "O2011B0462": {
+        "name": "OGLE-2011-BLG-0462",
+        "cname": "OGLE-2011-BLG-0462",
+        "cst": "Sgr",
+        "ab": "&OGL",
+        "diam": 0.00042,
+        "swz": 11.1,
+        "dist": 5150,
+        "ra": "17h 51m 40.2082s",
+        "dec": "-29° 53′ 26.50″",
+        "date":"2022",
+        "disk": {
+            "colors": ["#FFDFAF","#FFFFFF80"],
+            "att": [0, 0.15, 0.5, 1],
+            "bri": 1.2,
+            "cst": 0.5,
+            "dens": [1, 1],
+            "flow": [4, 10]
+        },
+        "jet": {
+            "colors": ["FFDFAF", "FF0000" ],
+            "flow": [2, 5],
+            "scale": [3, 2]
+        },
+        "physical": "m:11.9876×10^30 kg; 6.03M",
+        "desc": ["descriptions@bk5",2]
+    },
+    "J1118+480": {
+        "name": "XTE J1118+480",
+        "cname": "XTE J1118+480",
+        "cst": "UMa",
+        "ab": "&XTE",
+        "diam": 0.000292,
+        "swz": 19.6,
+        "csr": 0.00735,
+        "mag": 12.25,
+        "dist": 5720,
+        "ra": "11h 18m 11s",
+        "dec": "48° 02′ 13″",
+        "date":"2000",
+        "spec": "BH+B",
+        "mul": "binary: Main-Seq-Star+BH&联星系统: 主序星+黑洞",
+        "evl": "evl@sbh",
+        "orbiter": {
+            "orbital": {
+                "eccentricity": 0.022,
+                "period": 0.5,
+                "obliquity":"74°"
+            }
+        },
+        "disk": {
+            "colors": ["#BFEFFF","#0F3FFF80"],
+            "att": [0, 0.15, 0.5, 1],
+            "bri": 0.8,
+            "cst": 1.2,
+            "dens": [2, 2],
+            "flow": [2, 5]
+        },
+        "star": {
+            "diam": 27.5,
+            "color": "#BFEFFF,#0F3FFF,#BFEFFF",
+            "noisy": "0.7,1,0.9,0.5",
+            "halo": "#3F7FFF,0.8,2,0.5",
+            "prom": "#7F9FFF,1.7",
+            "corona": "#3F7FFF,2"
+        },
+        "jet": {
+            "colors": ["3F8FFF", "BFFFFF" ],
+            "flow": [2,10],
+            "scale": [1, 2]
+        },
+        "vortex": {
+            "colors": ["0F3FFF", "BFEFFF"],
+            "att": [0, 0.2, 0.75,1],
+            "bri": 0.5,
+            "cst": 1,
+            "speed": 0.05
+        },
+        "physical": "m:14.39312×10^30 kg; 7.24M,k:0.3976×10^30 kg; 0.2M",
+        "desc": ["descriptions@bk6",2]
+    },
+    "Cyg-X1": {
+        "name": "Cygnus X-1",
+        "cname": "天鹅座X-1",
+        "cst": "Cyg",
+        "ab": "&X1",
+        "diam": 0.001234,
+        "swz": 61.7,
+        "csr": 0.146097,
+        "mag": 8.95,
+        "abs":-6.5,
+        "dist": 7300,
+        "ra": "19h 58m 21.6756s",
+        "dec": "+35° 12′ 05.775″",
+        "date":"1971 04~05",
+        "lon": "44.6°",
+        "spec": "BH+O9.7Iab",
+        "mul": "binary: B-Star+BH&联星系统: 超巨星+黑洞",
+        "orbiter": {
+            "orbital": {
+                "period": 5.6
+            }
+        },
+        "disk": {
+            "colors": ["#FFFF33","#FF888880"],
+            "att": [0, 0.15, 0.5, 1],
+            "bri": 2.0,
+            "cst": 1.0,
+            "dens": [2, 2],
+            "flow": [4, 10]
+        },
+        "star": {
+            "diam": 236.786,
+            "color": "#FFDF4F,#FF6F2F,#FFFF8F",
+            "noisy": "0.5,1,0.5,0.3",
+            "halo": "#FFDF7F,0.75,1,1",
+            "prom": "#FFFFDF,0.8",
+            "corona": "#FFFF8F,1"
+        },
+        "jet": {
+            "colors": ["FFFF80", "FF8800" ],
+            "flow": [2, 5],
+            "scale": [1, 1]
+        },
+        "vortex": {
+            "colors": ["FF6F2F", "FFDF4F"],
+            "att": [0, 0.2, 0.75,1],
+            "bri": 0.4,
+            "cst": 1,
+            "speed": 0.05
+        },
+        "physical": "o:-2.70±3.2 km/s,m:42.1456×10^30 kg; 21.2M,k:39.76~79.52×10^30 kg; 20~40M,g:3.31 cm/s2,l:3~4×10^5L,t:31000 K,i:16 km/s",
+        "desc": ["descriptions@bk7",4]
+    },
+    "Cyg-V404": {
+        "name": "V404 Cygni",
+        "cname": "V404 Cygni",
+        "cst": "",
+        "ab": "&",
+        "diam": 0,
+        "swz": 0,
+        "csr": 0,
+        "mag": 0,
+        "abs": 0,
+        "dist": 7800,
+        "ra": "20h 24m 03.83",
+        "dec": "+33° 52′ 02.2″[14",
+        "date":"1989-05-22",
+        "spec": "",
+        "evl": "",
+        "mul": "binary: -Star+BH&联星系统: 星+黑洞",
+        "desc": ["descriptions@bk8",2]
+    },
+    "GRO-J0422+32": {
+        "name": "GRO J0422+32",
+        "cname": "GRO J0422+32",
+        "cst": "",
+        "ab": "&",
+        "diam": 0,
+        "swz": 0,
+        "csr": 0,
+        "mag": 0,
+        "abs": 0,
+        "dist": 8100,
+        "ra": "04h 21m 42.723s",
+        "dec": "+32° 54′ 26.94″",
+        "date":"1992-08-05",
+        "spec": "",
+        "evl": "",
+        "mul": "binary: -Star+BH&联星系统: 星+黑洞",
+        "desc": ["descriptions@bk9",2]
+    },
+    "GS-2000+25": {
+        "name": "GS 2000+25",
+        "cname": "GS 2000+25",
+        "cst": "",
+        "ab": "&",
+        "diam": 0,
+        "swz": 0,
+        "csr": 0,
+        "mag": 0,
+        "abs": 0,
+        "dist": 8800,
+        "ra": "20h 02m 50s",
+        "dec": "+25° 14′ 11″",
+        "date":"1988",
+        "spec": "",
+        "evl": "",        
+        "mul": "binary: -Star+BH&联星系统: 星+黑洞",
+        "orbiter": {
+            "orbital": {
+                "eccentricity": 0,
+                "period": 0,
+                "lon":"",
+                "obliquity":""
+            }
+        },
+        "physical": "",
+        "desc": ["descriptions@bk10",2]
+    },
+    "Cyg-X3": {
+        "name": "Cygnus X-3",
+        "cname": "Cygnus X-3",
+        "cst": "",
+        "ab": "&",
+        "diam": 0,
+        "swz": 0,
+        "csr": 0,
+        "mag": 0,
+        "abs": 0,
+        "dist": 11100,
+        "ra": "20h 32m 25.766s",
+        "dec": "+40° 57′ 28.26″",
+        "date":"1967",
+        "spec": "",
+        "evl": "",
+        "mul": "binary: -Star+BH&联星系统: 星+黑洞",
+        "orbiter": {
+            "orbital": {
+                "eccentricity": 0,
+                "period": 0,
+                "lon":"",
+                "obliquity":""
+            }
+        },
+        "physical": "",
+        "desc": ["descriptions@bk11",2]
+    },
+    "GRO-J1655-40": {
+        "name": "GRO J1655-40",
+        "cname": "GRO J1655-40",
+        "cst": "",
+        "ab": "&",
+        "diam": 0,
+        "swz": 0,
+        "csr": 0,
+        "mag": 0,
+        "abs": 0,
+        "dist": 11900,
+        "ra": "16h 54m 00.137s",
+        "dec": "-39° 50′ 44.90″",
+        "date":"1994",
+        "spec": "",
+        "evl": "",
+        "mul": "binary: -Star+BH&联星系统: 星+黑洞",
+        "orbiter": {
+            "orbital": {
+                "eccentricity": 0,
+                "period": 0,
+                "lon":"",
+                "obliquity":""
+            }
+        },
+        "physical": "",
+        "desc": ["descriptions@bk12",2]
+    },
+    "Sgr-A": {
+        "name": "Sagittarius A*",
+        "cname": "Sagittarius A*",
+        "cst": "",
+        "ab": "&",
+        "diam": 0,
+        "swz": 0,
+        "csr": 0,
+        "mag": 0,
+        "abs": 0,
+        "dist": 25600,
+        "ra": "17h 45m 40.0409s",
+        "dec": "-29° 0′ 28.118″",
+        "date":"1974",
+        "spec": "",
+        "evl": "",
+        "orbiter": {
+            "orbital": {
+                "eccentricity": 0,
+                "period": 0,
+                "lon":"",
+                "obliquity":""
+            }
+        },
+        "physical": "",
+        "desc": ["descriptions@bk13",2]
+    },
+    "IL-Lupi": {
+        "name": "4U 1543-475",
+        "cname": "4U 1543-475",
+        "cst": "",
+        "ab": "&",
+        "diam": 0,
+        "swz": 0,
+        "csr": 0,
+        "mag": 0,
+        "abs": 0,
+        "dist": 29700,
+        "ra": "15h 47m 08.277s",
+        "dec": "-47° 40′ 10.28″",
+        "date":"1971",
+        "spec": "",
+        "evl": "",
+        "mul": "binary: -Star+BH&联星系统: 星+黑洞",
+        "orbiter": {
+            "orbital": {
+                "eccentricity": 0,
+                "period": 0,
+                "lon":"",
+                "obliquity":""
+            }
+        },
+        "physical": "",
+        "desc": ["descriptions@bk14",2]
+    }
+}

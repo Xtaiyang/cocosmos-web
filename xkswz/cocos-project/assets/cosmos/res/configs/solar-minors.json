@@ -1,0 +1,557 @@
+{
+    "Pallas": {
+        "name": "Pallas",
+        "cname": "智神星",
+        "nick": "nicks@m1",
+        "aid": 2,
+        "sheet": 2,
+        "lod": 15,
+        "diam": 5.82e-6,
+        "type": "types@mbas",
+        "date": "1802-03-28",
+        "disc": "discs@olbers",
+        "desc": [
+            "descriptions@m1",
+            2
+        ],
+        "ksn": 0,
+        "orbiter": {
+            "orbital": {
+                "radius": 4.1469,
+                "lon": 173.134,
+                "obliquity": 34.838,
+                "eccentricity": 0.231,
+                "period": 1686.044
+            },
+            "rotate": {
+                "nra": 0,
+                "obliquity": 78,
+                "period": 0.32555
+            }
+        },
+        "surface": {
+            "brightness": 1,
+            "mountains": {}
+        },
+        "xyz": [
+            1.1,
+            1.0,
+            0.9
+        ],
+        "sphere": false,
+        "physical": "s:8.3×10^5 km2,v:582×556×500 km3,m:2.004×10^20 kg,d:2.92 g/cm3,g:0.21 m/s2; 0.022 g,e:324 m/s,r:0.155,t:164 K; -109 °C,a:4.13"
+    },
+    "Juno": {
+        "name": "Juno",
+        "cname": "婚神星",
+        "nick": "nicks@m2",
+        "aid": 3,
+        "sheet": 2,
+        "lod": 12,
+        "diam": 2.33e-6,
+        "type": "types@mbas",
+        "date": "1804-09-01",
+        "disc": "discs@harding",
+        "desc": [
+            "descriptions@m2",
+            2
+        ],
+        "ksn": 0,
+        "orbiter": {
+            "orbital": {
+                "radius": 3.997,
+                "lon": 169.96,
+                "obliquity": 12.968,
+                "eccentricity": 0.2559,
+                "period": 1595.4
+            },
+            "rotate": {
+                "nra": 0,
+                "obliquity": 0,
+                "period": 0.3004
+            }
+        },
+        "surface": {
+            "brightness": 1,
+            "mountains": {}
+        },
+        "xyz": [
+            1.2,
+            1.0,
+            0.8
+        ],
+        "sphere": false,
+        "physical": "s:1.7×10^5 km2,v:320×267×200 km3,m:2.7×10^19 kg,d:3.15 g/cm3,g:0.12 m/s2; 0.012 g,e:0.18 km/s,r:0.202,t:163 K; -110 °C,a:7.41~1.55"
+    },
+    "Vesta": {
+        "name": "Vesta",
+        "cname": "灶神星",
+        "nick": "nicks@m3",
+        "aid": 4,
+        "sheet": 2,
+        "lod": 24,
+        "diam": 5.25e-6,
+        "type": "types@mbas",
+        "date": "1807-03-29",
+        "disc": "discs@olbers",
+        "desc": [
+            "descriptions@m3",
+            2
+        ],
+        "ksn": 0,
+        "orbiter": {
+            "orbital": {
+                "radius": 3.5332,
+                "lon": 103.8,
+                "obliquity": 7.140,
+                "eccentricity": 0.08874,
+                "period": 1325.75
+            },
+            "rotate": {
+                "nra": 0,
+                "obliquity": 0,
+                "period": 0.2226
+            }
+        },
+        "surface": {
+            "brightness": 1,
+            "mountains": {}
+        },
+        "xyz": [
+            1.1,
+            1.05,
+            0.85
+        ],
+        "sphere": false,
+        "physical": "s:8.66×10^5 km2,v:572×557×446 km3,m:2.59×10^20 kg,d:3.456 g/cm3,g:0.25 m/s2; 0.025 g,e:0.36 km/s,r:0.423,t:75 K; -198 °C,a:3.20"
+    },
+    "Varuna": {
+        "name": "Varuna",
+        "cname": "小行星20000",
+        "nick": "nicks@m4",
+        "aid": 20000,
+        "sheet": 2,
+        "lod": 23,
+        "diam": 1.060e-5,
+        "type": "types@kbos",
+        "date": "2004-07-14",
+        "disc": "discs@psw",
+        "desc": [
+            "descriptions@m4",
+            2
+        ],
+        "ksn": 0,
+        "orbiter": {
+            "orbital": {
+                "radius": 64.52,
+                "lon": 97.296,
+                "obliquity": 17.2,
+                "eccentricity": 0.051,
+                "period": 103440.6
+            },
+            "rotate": {
+                "nra": 0,
+                "obliquity": 0,
+                "period": 0.13216
+            }
+        },
+        "surface": {
+            "brightness": 1,
+            "mountains": {}
+        },
+        "xyz": [
+            0.9,
+            1.0,
+            1.1
+        ],
+        "sphere": true,
+        "physical": "s:1.3×10^6 km2,v:1.5x10^8 km3,m:3.7×10^20 kg,d:0.992 g/cm3,g:0.15 m/s2;0.016 g,e:0.39 km/s,r:0.037,t:42 K;-231 °C,a:19.9"
+    },
+    "Ixion": {
+        "name": "Ixion",
+        "cname": "小行星28978",
+        "nick": "nicks@m5",
+        "aid": 28978,
+        "sheet": 2,
+        "lod": 11,
+        "diam": 8e-6,
+        "type": "types@plutinos",
+        "date": "2017-09-04",
+        "disc": "discs@des",
+        "desc": [
+            "descriptions@m5",
+            2
+        ],
+        "xyz": [
+            1.05,
+            1.0,
+            0.9
+        ],
+        "ksn": 0,
+        "orbiter": {
+            "orbital": {
+                "radius": 59.337,
+                "lon": 70.996,
+                "obliquity": 19.587,
+                "eccentricity": 0.2418,
+                "period": 91240
+            },
+            "rotate": {
+                "nra": 0,
+                "obliquity": 0,
+                "period": 0.516
+            }
+        },
+        "surface": {
+            "brightness": 1,
+            "mountains": {}
+        },
+        "sphere": true,
+        "physical": "s:1.6×10^6 km2,v:757x710x685 km3,r:0.108,t:64 K;-209 °C,a:19.8"
+    },
+    "Quaoar": {
+        "name": "Quaoar",
+        "cname": "创神星",
+        "nick": "nicks@m6",
+        "aid": 50000,
+        "sheet": 2,
+        "lod": 19,
+        "diam": 1.188e-5,
+        "type": "types@kbos",
+        "date": "2018-03-23",
+        "disc": "discs@trujillo&brown",
+        "desc": [
+            "descriptions@m6",
+            2
+        ],
+        "ksn": 1,
+        "surface": {
+            "brightness": 1,
+            "mountains": {}
+        },
+        "orbiter": {
+            "orbital": {
+                "radius": 65.249,
+                "lon": 188.78,
+                "obliquity": 7.9870,
+                "eccentricity": 0.0376,
+                "period": 105214
+            },
+            "rotate": {
+                "nra": 0,
+                "obliquity": 0,
+                "period": 0.73661
+            }
+        },
+        "sphere": true,
+        "physical": "s:3.83×10^6 km2,v:7.16×10^8 km3,m:1.4×10^21 kg,d:1.68 g/cm3,g:0.26 m/s2;0.027 g,e:0.54 km/s,r:0.109,t:44 K;-229 °C,a:19.3"
+    },
+    "Orcus": {
+        "name": "Orcus",
+        "cname": "亡神星",
+        "nick": "nicks@m7",
+        "aid": 90482,
+        "sheet": 2,
+        "lod": 14,
+        "diam": 9.46e-6,
+        "type": "types@plutinos",
+        "date": "1951-11-10",
+        "disc": "discs@mb&ct&dr",
+        "desc": [
+            "descriptions@m7",
+            2
+        ],
+        "ksn": 1,
+        "orbiter": {
+            "orbital": {
+                "radius": 58.97,
+                "lon": 268.586,
+                "obliquity": 20.55233,
+                "eccentricity": 0.22552,
+                "period": 90396.4
+            },
+            "rotate": {
+                "nra": 0,
+                "obliquity": 0,
+                "period": 1
+            }
+        },
+        "surface": {
+            "brightness": 1,
+            "mountains": {}
+        },
+        "sphere": true,
+        "physical": "s:2.8×10^6 km2,v:4.43×10^8 km3,m:7.5×10^20 kg,d:1.5 g/cm3,g:0.2 m/s2;0.02 g,e:0.44 km/s,r:19.75,t:45 K;-228 °C,a:19.1"
+    },
+    "Chariklo": {
+        "name": "Chariklo",
+        "cname": "女凯龙星",
+        "nick": "nicks@m8",
+        "aid": 10199,
+        "sheet": 2,
+        "lod": 2,
+        "diam": 2.5e-6,
+        "type": "types@centaur",
+        "date": "2017-09-04",
+        "disc": "discs@psw",
+        "desc": [
+            "descriptions@m8",
+            2
+        ],
+        "ksn": 1,
+        "orbiter": {
+            "orbital": {
+                "radius": 23.669,
+                "lon": 300.42,
+                "obliquity": 23.382,
+                "eccentricity": 0.1721,
+                "period": 22987
+            },
+            "rotate": {
+                "nra": 0,
+                "obliquity": 0,
+                "period": 0.2918
+            }
+        },
+        "surface": {
+            "brightness": 1,
+            "mountains": {}
+        },
+        "xyz": [
+            0.8,
+            0.95,
+            1.0
+        ],
+        "sphere": true,
+        "physical": "s:1.8×10^5 km2,v:225x238x248 km3,r:0.045,a:18.3"
+    },
+    "Hygiea": {
+        "name": "Hygiea",
+        "cname": "健神星",
+        "nick": "nicks@m9",
+        "aid": 10,
+        "sheet": 2,
+        "lod": 8,
+        "diam": 4.50e-6,
+        "type": "types@centaur",
+        "date": "2019-04-27",
+        "disc": "discs@gasparis",
+        "desc": [
+            "descriptions@m9",
+            2
+        ],
+        "ksn": 0,
+        "xyz": [
+            1.1,
+            1.0,
+            0.95
+        ],
+        "orbiter": {
+            "orbital": {
+                "radius": 4.699,
+                "lon": 283.2,
+                "obliquity": 3.83,
+                "eccentricity": 0.1125,
+                "period": 2033.8
+            },
+            "rotate": {
+                "nra": 0,
+                "obliquity": 0,
+                "period": 1.15
+            }
+        },
+        "surface": {
+            "brightness": 1,
+            "mountains": {}
+        },
+        "sphere": true,
+        "physical": "s:6.5×10^5 km2,v:450×430×424 km3,m:8.32×10^19 kg,d:1.94 g/cm3,r:0.0717,t:164 K;-109 °C,a:9.0~11.97"
+    },
+    "Salacia": {
+        "name": "Salacia",
+        "cname": "漾神星",
+        "nick": "nicks@m10",
+        "sheet": 2,
+        "aid": 120347,
+        "lod": 20,
+        "diam": 9.05e-6,
+        "type": "types@kbos",
+        "date": "2004-09-22",
+        "disc": "discs@hr&mb&kb",
+        "desc": [
+            "descriptions@m10",
+            2
+        ],
+        "ksn": 1,
+        "orbiter": {
+            "orbital": {
+                "radius": 63.11,
+                "lon": 280.1885,
+                "obliquity": 23.939,
+                "eccentricity": 0.10312,
+                "period": 100091
+            },
+            "rotate": {
+                "nra": 0,
+                "obliquity": 0,
+                "period": 0.25375
+            }
+        },
+        "surface": {
+            "brightness": 1,
+            "mountains": {}
+        },
+        "sphere": true,
+        "physical": "s:2.3×10^6 km2,v:846x854x866 km3,m:4.922×10^20 kg,d:1.5 g/cm3,r:0.044,a:20.7"
+    },
+    "Huya": {
+        "name": "Huya",
+        "cname": "雨神星",
+        "nick": "nicks@m11",
+        "aid": 38628,
+        "sheet": 2,
+        "lod": 7,
+        "diam": 4.80e-6,
+        "type": "types@plutinos",
+        "date": "2000-03-10",
+        "disc": "discs@ferrin",
+        "desc": [
+            "descriptions@m11",
+            2
+        ],
+        "xyz": [
+            1.1,
+            1.0,
+            0.9
+        ],
+        "ksn": 0,
+        "orbiter": {
+            "orbital": {
+                "radius": 59.4839,
+                "lon": 169.296,
+                "obliquity": 15.46,
+                "eccentricity": 0.282,
+                "period": 91579.13
+            },
+            "rotate": {
+                "nra": 0,
+                "obliquity": 0,
+                "period": 0.280
+            }
+        },
+        "surface": {
+            "brightness": 1,
+            "mountains": {}
+        },
+        "sphere": true,
+        "physical": "s:4.75×10^5 km2,v:411x406x458 km3,m:5.01×10^19 kg,d:1.43 g/cm3,e:0.23 km/s,r:0.079,a:19.8"
+    },
+    "Albion": {
+        "name": "Albion",
+        "cname": "小行星15760",
+        "nick": "nicks@m12",
+        "aid": 15760,
+        "sheet": 2,
+        "lod": 0,
+        "diam": 8.9e-7,
+        "type": "types@kbos",
+        "date": "1992-08-30",
+        "disc": "discs@jt&jl",
+        "desc": [
+            "descriptions@m12",
+            2
+        ],
+        "ksn": 0,
+        "orbiter": {
+            "orbital": {
+                "radius": 65.38,
+                "lon": 359.44,
+                "obliquity": 2.1877,
+                "eccentricity": 0.0655,
+                "period": 105531
+            },
+            "rotate": {
+                "period": 0.280
+            }
+        },
+        "surface": {
+            "brightness": 1,
+            "mountains": {}
+        },
+        "xyz": [
+            1.2,
+            1.0,
+            0.8
+        ],
+        "sphere": false,
+        "physical": "s:2.5×10^4 km2,v:4.2×10^5 km3,r:0.2,a:23.4"
+    },
+    "Gonggong": {
+        "name": "Gonggong",
+        "cname": "共工星",
+        "nick": "nicks@m13",
+        "aid": 225088,
+        "sheet": -99,
+        "diam": 1.500e-5,
+        "type": "types@sbos",
+        "date": "2007-07-17",
+        "disc": "discs@mb&ct&dr",
+        "desc": [
+            "descriptions@m13",
+            2
+        ],
+        "ksn": 1,
+        "orbiter": {
+            "orbital": {
+                "radius": 100.5,
+                "lon": 336.86,
+                "obliquity": 30.7,
+                "eccentricity": 0.50,
+                "period": 201245.4
+            },
+            "rotate": {
+                "period": 1
+            }
+        },
+        "surface": {
+            "brightness": 1,
+            "mountains": {}
+        },
+        "sphere": true,
+        "physical": "s:4.75×10^6 km2,v:9.74×10^8 km3,m:1.75×10^21 kg,d:1.74 g/cm3,g:0.31 m/s2;0.032 g,e:0.62 km/s,r:0.185,a:21.3"
+    },
+    "Sedna": {
+        "name": "Sedna",
+        "cname": "赛德娜",
+        "nick": "nicks@m14",
+        "aid": 90377,
+        "sheet": -99,
+        "diam": 9.95e-6,
+        "type": "types@sbos",
+        "date": "1990-09-26",
+        "disc": "discs@mb&ct&dr",
+        "desc": [
+            "descriptions@m14",
+            2
+        ],
+        "ksn": 0,
+        "orbiter": {
+            "orbital": {
+                "radius": 775.78,
+                "lon": 144.514,
+                "obliquity": 11.934,
+                "eccentricity": 0.855,
+                "period": 4404480
+            },
+            "rotate": {
+                "period": 0.42
+            }
+        },
+        "surface": {
+            "brightness": 1,
+            "mountains": {}
+        },
+        "sphere": true,
+        "physical": "s:3.11×10^6 km2,v:5.14×10^8 km3,m:1×10^21 kg,d:2.0 g/cm3,g:0.4975 m/s2;0.0507 g,e:0.4975 km/s,r:0.32,t:12 K; -261 °C,a:21.1"
+    }
+}

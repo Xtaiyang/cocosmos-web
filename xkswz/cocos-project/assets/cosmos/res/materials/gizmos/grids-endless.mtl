@@ -1,0 +1,59 @@
+{
+  "__type__": "cc.Material",
+  "_name": "",
+  "_objFlags": 0,
+  "__editorExtras__": {},
+  "_native": "",
+  "_effectAsset": {
+    "__uuid__": "135ffdaf-bb4a-4ecc-9859-7be8ec31a6f6",
+    "__expectedType__": "cc.EffectAsset"
+  },
+  "_techIdx": 0,
+  "_defines": [
+    {
+      "USE_CIRCLE_GRADIENT_NOT_LINE": true
+    }
+  ],
+  "_states": [
+    {
+      "rasterizerState": {},
+      "depthStencilState": {
+        "depthTest": true
+      },
+      "blendState": {
+        "targets": [
+          {}
+        ]
+      }
+    }
+  ],
+  "_props": [
+    {
+      "mainColor": {
+        "__type__": "cc.Color",
+        "r": 2,
+        "g": 0,
+        "b": 0,
+        "a": 0
+      },
+      "gridColor": {
+        "__type__": "cc.Color",
+        "r": 0,
+        "g": 255,
+        "b": 255,
+        "a": 191
+      },
+      "circColor": {
+        "__type__": "cc.Color",
+        "r": 255,
+        "g": 255,
+        "b": 0,
+        "a": 111
+      },
+      "division": 100,
+      "size": 20,
+      "pow10": 0,
+      "circStrength": 0.4
+    }
+  ]
+}

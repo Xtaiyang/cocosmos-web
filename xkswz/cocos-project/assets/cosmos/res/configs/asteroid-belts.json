@@ -1,0 +1,64 @@
+{
+    "Main Belt": {
+        "name": "Main Belt",
+        "cname": "主小行星带",
+        "num": 1500,
+        "ranges": {
+            "diam": [
+                2e-8,
+                3e-8
+            ],
+            "dist": [
+                3.24632,
+                5.44544
+            ],
+            "scale": [
+                1.0,
+                1.4
+            ],
+            "angular": [
+                -1,
+                1
+            ]
+        },
+        "max": "celestial@ceres",
+        "total": "≈500000",
+        "weight": "3.0×10^21kg",
+        "distances": "2.2-3.2AU, 3.3-4.8×10^8km",
+        "desc": [
+            "descriptions@mb",
+            5
+        ]
+    },
+    "Kuiper Belt": {
+        "name": "Kuiper Belt",
+        "cname": "柯伊伯带",
+        "num": 2000,
+        "ranges": {
+            "diam": [
+                20e-8,
+                30e-8
+            ],
+            "dist": [
+                44.88,
+                82.28
+            ],
+            "scale": [
+                0.8,
+                1.2
+            ],
+            "angular": [
+                -1,
+                1
+            ]
+        },
+        "max": "celestial@eris",
+        "weight": "2.4~4.8x10^22kg",
+        "total": ">10000000",
+        "distances": "30-50AU, 44.9-74.8×10^8km",
+        "desc": [
+            "descriptions@kb",
+            5
+        ]
+    }
+}

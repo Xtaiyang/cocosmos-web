@@ -1,0 +1,79 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "fe4d1d11-5b2d-4bda-ba63-b302b5b54acc",
+  "files": [],
+  "subMetas": {
+    "6c3f6": {
+      "importer": "gltf-mesh",
+      "uuid": "fe4d1d11-5b2d-4bda-ba63-b302b5b54acc@6c3f6",
+      "displayName": "",
+      "id": "6c3f6",
+      "name": "acanthosphere.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 108
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "0fffa": {
+      "importer": "gltf-scene",
+      "uuid": "fe4d1d11-5b2d-4bda-ba63-b302b5b54acc@0fffa",
+      "displayName": "",
+      "id": "0fffa",
+      "name": "sphere.acantho.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "fe4d1d11-5b2d-4bda-ba63-b302b5b54acc@6c3f6"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [],
+      "scenes": [
+        "fe4d1d11-5b2d-4bda-ba63-b302b5b54acc@0fffa"
+      ]
+    },
+    "promoteSingleRootNode": true
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "__type__": "cc.Material",
+  "_name": "",
+  "_objFlags": 0,
+  "__editorExtras__": {},
+  "_native": "",
+  "_effectAsset": {
+    "__uuid__": "2b6cd7d5-8220-437f-b8de-c9b6b664a584",
+    "__expectedType__": "cc.EffectAsset"
+  },
+  "_techIdx": 0,
+  "_defines": [
+    {
+      "USE_VERTEX_SWING": true,
+      "USE_FLOW": true,
+      "USE_VIEW_FADE": true,
+      "USE_NORM_FADE": true
+    }
+  ],
+  "_states": [
+    {
+      "rasterizerState": {},
+      "depthStencilState": {
+        "depthTest": true
+      },
+      "blendState": {
+        "targets": [
+          {}
+        ]
+      }
+    }
+  ],
+  "_props": [
+    {
+      "mainTexture": {
+        "__uuid__": "15df77d7-39c2-4ad8-9d55-ab59cc48309f@6c48a",
+        "__expectedType__": "cc.Texture2D"
+      },
+      "swingTexture": {
+        "__uuid__": "8f35a24e-95f5-493b-970d-8efa9e6d0359@6c48a",
+        "__expectedType__": "cc.Texture2D"
+      },
+      "swingSpeed": 0.03,
+      "startColor": {
+        "__type__": "cc.Color",
+        "r": 255,
+        "g": 61,
+        "b": 0,
+        "a": 255
+      },
+      "fadeColor": {
+        "__type__": "cc.Color",
+        "r": 255,
+        "g": 214,
+        "b": 0,
+        "a": 255
+      },
+      "attenuation": {
+        "__type__": "cc.Vec4",
+        "x": 0,
+        "y": 0.2,
+        "z": 0.75,
+        "w": 1
+      },
+      "flowSpeed": 0.05,
+      "fade": {
+        "__type__": "cc.Vec2",
+        "x": 0,
+        "y": 0.2
+      },
+      "colorFactor": 0.4,
+      "contrFactor": 1,
+      "densityTangent": 2,
+      "densityRadical": 4
+    }
+  ]
+}

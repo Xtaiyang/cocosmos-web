@@ -1,0 +1,78 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "b4e3bc51-f9e0-46f1-934a-7a79861c0950",
+  "files": [],
+  "subMetas": {
+    "c399a": {
+      "importer": "gltf-mesh",
+      "uuid": "b4e3bc51-f9e0-46f1-934a-7a79861c0950@c399a",
+      "displayName": "",
+      "id": "c399a",
+      "name": "magnetic-close.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 1664
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7ffbf": {
+      "importer": "gltf-scene",
+      "uuid": "b4e3bc51-f9e0-46f1-934a-7a79861c0950@7ffbf",
+      "displayName": "",
+      "id": "7ffbf",
+      "name": "magnetic-close.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "b4e3bc51-f9e0-46f1-934a-7a79861c0950@c399a"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [],
+      "scenes": [
+        "b4e3bc51-f9e0-46f1-934a-7a79861c0950@7ffbf"
+      ]
+    }
+  }
+}

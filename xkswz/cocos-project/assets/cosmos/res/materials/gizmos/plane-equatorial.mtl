@@ -1,0 +1,58 @@
+{
+  "__type__": "cc.Material",
+  "_name": "",
+  "_objFlags": 0,
+  "__editorExtras__": {},
+  "_native": "",
+  "_effectAsset": {
+    "__uuid__": "22d2307e-d991-4390-9a1c-9247aa462255",
+    "__expectedType__": "cc.EffectAsset"
+  },
+  "_techIdx": 0,
+  "_defines": [
+    {
+      "USE_RADICAL_ROLLING": true,
+      "USE_CHANNEL_SEPARATE": true,
+      "USE_BREATHING": true
+    }
+  ],
+  "_states": [
+    {
+      "rasterizerState": {},
+      "depthStencilState": {
+        "depthTest": true
+      },
+      "blendState": {
+        "targets": [
+          {}
+        ]
+      }
+    }
+  ],
+  "_props": [
+    {
+      "mainColor": {
+        "__type__": "cc.Color",
+        "r": 255,
+        "g": 31,
+        "b": 31,
+        "a": 255
+      },
+      "channels": {
+        "__type__": "cc.Vec3",
+        "x": 0,
+        "y": 0,
+        "z": 1
+      },
+      "radius": 1024,
+      "steps": {
+        "__type__": "cc.Vec4",
+        "x": 400,
+        "y": 540,
+        "z": 842,
+        "w": 897
+      },
+      "breathSpeed": 2.5
+    }
+  ]
+}

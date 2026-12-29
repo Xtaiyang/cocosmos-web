@@ -1,0 +1,148 @@
+/**
+ * @shader 精确化恒星着色器
+ * @author DuskyHuang 圣子
+ * @description 渲染海量精确恒星粒子，提供每个粒子（恒星）以精确颜色（参见赫罗图-恒星色温图）、大气色散等功能。
+*/
+
+CCEffect %{
+  techniques:
+  - name: opaque
+    passes:
+    - vert: star-precise-vert:vert
+      frag: star-precise-frag:frag
+      properties: &props
+        mainTexture:    { value: white }
+        mainColor:      { value: [1, 1, 1, 1], editor: { type: color } }
+        tilingOffset:   { value: [1, 1, 0, 0] }
+        distAtte:       { value: [0, 1, 50, 100], editor: { displayName: Distance Attenuation, parent: USE_DISTANCE_ATTENUATE } }
+        magnification:  { value: [5, 5], editor: { parent: USE_NEAR_MAGNIFY }}
+      depthStencilState:
+        depthTest: false
+        depthWrite: false
+      rasterizerState:
+        cullMode: none
+      blendState:
+        targets:
+        - blend: true
+          blendSrc: src_alpha
+          blendDst: one
+          blendSrcAlpha: src_alpha
+          blendDstAlpha: one
+}%
+
+CCProgram star-precise-vert %{
+  precision mediump float;
+  #include <builtin/internal/particle-common>
+  #include <builtin/uniforms/cc-global>
+  #include <legacy/input>
+  #include <legacy/decode-base>
+  #include <legacy/local-batch>
+  #include <common/utils>
+
+  out vec4 v_position;
+  #if USE_INSTANCING 
+    #pragma format(RGBA8)
+    in vec4 instanced_color;
+    out vec4 instancedColor;
+    out float isTarget;
+  #endif
+  
+  uniform builtin {
+    vec4 tilingOffset;
+    vec2 magnification;
+  };
+
+  vec4 vert() {
+   
+    vec4 pos;
+    CCVertInput(pos);
+
+    mat4 matWorld;
+    CCGetWorldMatrix(matWorld);
+
+    pos = matWorld * pos;
+    v_position = pos;
+    vec2 vfs = a_texCoord.xy - 0.5;
+
+    float size = 1.0;
+
+    // 启用世界节点缩放（使用相对变换）
+    #if USE_NODE_WOLRD_SCALE
+        scalize(size, matWorld);
+    #endif
+
+    // 启用随逼近距离缩放（近处的星辰将被强调）WGSL: 'from' is a reserved keyword
+    #if USE_NEAR_MAGNIFY
+        float fromWhere = magnification.x;
+        float maximum = magnification.y;
+        float dist = length(v_position.xyz);
+        float ratio = smoothstep(1e-6, fromWhere, dist);
+        size *= mix(maximum, 1.0, ratio*ratio);
+    #endif
+
+    
+    // 启用实例化颜色（每个恒星根据类型各有颜色）
+    #if USE_INSTANCING
+        instancedColor = vec4(instanced_color.rgb, 1.0);
+        isTarget = instanced_color.a;
+    #endif
+
+    size = min(size, 0.10);
+
+    computeVertPos(pos, vfs, quaternionFromEuler(vec3(0.)), vec3(size,size,0.), cc_matViewInv);
+    pos = cc_matViewProj * pos;
+    uv = a_texCoord.xy * tilingOffset.xy + tilingOffset.zw;
+
+    return pos;
+  }
+}%
+
+CCProgram star-precise-frag %{
+  precision highp float;
+  #include <builtin/uniforms/cc-global>
+  #include <legacy/output>
+  #include <common/utils>
+
+  in vec4 v_position;
+  #if USE_INSTANCING
+    in vec4 instancedColor;
+    in float isTarget;
+  #endif
+  in vec2 uv;
+
+  uniform sampler2D mainTexture;
+
+  uniform Constant {
+    vec4 mainColor;
+    vec4 distAtte;
+  };
+
+  vec4 frag () {
+
+    vec4 col = mainColor * texture(mainTexture, uv);
+    float dist = length(v_position.xyz);
+    #if USE_INSTANCING
+        if (isTarget > 0.5 && dist < 0.01) discard;
+    #endif
+    
+    float tint = 1.;
+
+    // 启用大气散射（越远处的星光颜色越发白）
+    #if USE_ATMOSPHERE_SCATTER
+        tint = mix(1.,0.,smoothstep(2.,20.,dist));
+    #endif
+
+    // 启用实例化颜色（每个恒星根据赫罗图类型各有颜色）
+    #if USE_INSTANCING  
+        col *= mix(vec4(1.),instancedColor,tint);
+    #endif
+
+    // 启用距离消退（过远和过近处的星辰变暗淡）
+    // 为了让恒星在夜幕背景中永不消失，暂不启用此项
+    #if USE_DISTANCE_ATTENUATE
+        attenuate(length(v_position.xyz - cc_cameraPos.xyz), distAtte, col.rgb);
+    #endif
+    
+    return col;
+  }
+}%

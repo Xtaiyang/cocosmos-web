@@ -1,0 +1,56 @@
+{
+  "__type__": "cc.Material",
+  "_name": "",
+  "_objFlags": 0,
+  "__editorExtras__": {},
+  "_native": "",
+  "_effectAsset": {
+    "__uuid__": "32401d10-9aad-45af-aa68-cba71e59f640",
+    "__expectedType__": "cc.EffectAsset"
+  },
+  "_techIdx": 0,
+  "_defines": [
+    {
+      "USE_DISTANCE_ATTENUATE": true
+    }
+  ],
+  "_states": [
+    {
+      "rasterizerState": {},
+      "depthStencilState": {},
+      "blendState": {
+        "targets": [
+          {
+            "blendSrc": 6,
+            "blendSrcAlpha": 6
+          }
+        ]
+      }
+    }
+  ],
+  "_props": [
+    {
+      "mainColor": {
+        "__type__": "cc.Color",
+        "r": 191,
+        "g": 191,
+        "b": 0,
+        "a": 255
+      },
+      "scaleAtte": {
+        "__type__": "cc.Vec4",
+        "x": 0.02,
+        "y": 0.2,
+        "z": 1,
+        "w": 5
+      },
+      "distAtte": {
+        "__type__": "cc.Vec4",
+        "x": 0,
+        "y": 0.1,
+        "z": 5,
+        "w": 10
+      }
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "ver": "1.7.1",
+  "importer": "effect",
+  "imported": true,
+  "uuid": "148c0159-1945-4ad2-91cd-53c5a8a1a78d",
+  "files": [
+    ".json"
+  ],
+  "subMetas": {},
+  "userData": {
+    "combinations": [
+      {
+        "USE_INSTANCING": [
+          true
+        ],
+        "USE_WOLRD_DISTANCE_ATTENUATE": [
+          true
+        ],
+        "PASS_INSTANCE_PARAMS": [
+          true
+        ],
+        "USE_INSTANCE_PARAMS": [
+          true
+        ]
+      }
+    ]
+  }
+}

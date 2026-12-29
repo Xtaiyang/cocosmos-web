@@ -1,0 +1,3232 @@
+{
+    "": {
+        "en": "",
+        "cn": ""
+    },
+    "coords": {
+        "cel-eq": {
+            "en": "Celestial Equator",
+            "cn": "天赤道"
+        },
+        "cel-n": {
+            "en": "North Celestial Pole",
+            "cn": "北天极"
+        },
+        "cel-s": {
+            "en": "South Celestial Pole",
+            "cn": "南天极"
+        },
+        "sun-eq": {
+            "en": "Ecliptic Equator ",
+            "cn": "黄道"
+        },
+        "sun-n": {
+            "en": "North Ecliptic Pole",
+            "cn": "北黄极"
+        },
+        "sun-s": {
+            "en": "South Ecliptic Pole",
+            "cn": "南黄极"
+        },
+        "mlk-eq": {
+            "en": "Galactic Equator",
+            "cn": "银道"
+        },
+        "mlk-n": {
+            "en": "North Galactic Pole",
+            "cn": "北银极"
+        },
+        "mlk-s": {
+            "en": "South Galactic Pole",
+            "cn": "南银极"
+        },
+        "hor-eq": {
+            "en": "Horizon",
+            "cn": "地平线"
+        },
+        "hor-n": {
+            "en": "Zenith",
+            "cn": "天顶"
+        },
+        "hor-s": {
+            "en": "Nadir",
+            "cn": "天底"
+        }
+    },
+    "celestial": {
+        "sun": {
+            "en": "Sun",
+            "cn": "太阳"
+        },
+        "mercury": {
+            "en": "Mercury",
+            "cn": "水星"
+        },
+        "venus": {
+            "en": "Venus",
+            "cn": "金星"
+        },
+        "earth": {
+            "en": "Earth",
+            "cn": "地球"
+        },
+        "mars": {
+            "en": "Mars",
+            "cn": "火星"
+        },
+        "jupiter": {
+            "en": "Jupiter",
+            "cn": "木星"
+        },
+        "saturn": {
+            "en": "Saturn",
+            "cn": "土星"
+        },
+        "uranus": {
+            "en": "Uranus",
+            "cn": "天王星"
+        },
+        "neptune": {
+            "en": "Neptune",
+            "cn": "海王星"
+        },
+        "pluto": {
+            "en": "Pluto",
+            "cn": "冥王星"
+        },
+        "ceres": {
+            "en": "Ceres",
+            "cn": "谷神星"
+        },
+        "eris": {
+            "en": "Eris",
+            "cn": "阋神星"
+        },
+        "haumea": {
+            "en": "Haumea",
+            "cn": "妊神星"
+        },
+        "makemake": {
+            "en": "Makemake",
+            "cn": "鸟神星"
+        },
+        "phobos": {
+            "en": "Phobos",
+            "cn": "火卫一"
+        },
+        "deimos": {
+            "en": "Deimos",
+            "cn": "火卫二"
+        },
+        "moon": {
+            "en": "Moon",
+            "cn": "月球"
+        },
+        "io": {
+            "en": "Io",
+            "cn": "木卫一"
+        },
+        "europa": {
+            "en": "Europa",
+            "cn": "木卫二"
+        },
+        "ganymede": {
+            "en": "Ganymede",
+            "cn": "木卫三"
+        },
+        "callisto": {
+            "en": "Callisto",
+            "cn": "木卫四"
+        },
+        "mimas": {
+            "en": "Mimas",
+            "cn": "土卫一"
+        },
+        "enceladus": {
+            "en": "Enceladus",
+            "cn": "土卫二"
+        },
+        "tethys": {
+            "en": "Tethys",
+            "cn": "土卫三"
+        },
+        "dione": {
+            "en": "Dione",
+            "cn": "土卫四"
+        },
+        "rhea": {
+            "en": "Rhea",
+            "cn": "土卫五"
+        },
+        "titan": {
+            "en": "Titan",
+            "cn": "土卫六"
+        },
+        "hyperion": {
+            "en": "Hyperion",
+            "cn": "土卫七"
+        },
+        "iapetus": {
+            "en": "Iapetus",
+            "cn": "土卫八"
+        },
+        "ariel": {
+            "en": "Ariel",
+            "cn": "天卫一"
+        },
+        "umbriel": {
+            "en": "Umbriel",
+            "cn": "天卫二"
+        },
+        "titania": {
+            "en": "Titania",
+            "cn": "天卫三"
+        },
+        "oberon": {
+            "en": "Oberon",
+            "cn": "天卫四"
+        },
+        "miranda": {
+            "en": "Miranda",
+            "cn": "天卫五"
+        },
+        "puck": {
+            "en": "Puck",
+            "cn": "天卫十五"
+        },
+        "triton": {
+            "en": "Triton",
+            "cn": "海卫一"
+        },
+        "proteus": {
+            "en": "Proteus",
+            "cn": "海卫八"
+        },
+        "charon": {
+            "en": "Charon",
+            "cn": "冥卫一"
+        },
+        "main belt": {
+            "en": "Main Belt",
+            "cn": "主小行星带"
+        },
+        "kuiper belt": {
+            "en": "Kuiper Belt",
+            "cn": "柯伊伯带"
+        },
+        "halley": {
+            "en": "Halley",
+            "cn": "哈雷彗星"
+        },
+        "encke": {
+            "en": "Encke",
+            "cn": "恩克彗星"
+        },
+        "faye": {
+            "en": "Faye",
+            "cn": "法叶彗星"
+        },
+        "d'arrest": {
+            "en": "d'Arrest",
+            "cn": "德亚瑞司特彗星"
+        },
+        "pons-winnecke": {
+            "en": "Pons-Winnecke",
+            "cn": "庞士-温尼克彗星"
+        },
+        "tuttle": {
+            "en": "Tuttle",
+            "cn": "塔特尔彗星"
+        },
+        "tempel-1": {
+            "en": "Tempel-1",
+            "cn": "坦普尔1号彗星"
+        },
+        "tempel-2": {
+            "en": "Tempel-2",
+            "cn": "坦普尔2号彗星"
+        },
+        "linear": {
+            "en": "Linear",
+            "cn": "林尼尔彗星"
+        },
+        "pons-brook": {
+            "en": "Pons-Brook",
+            "cn": "庞士-布鲁克斯彗星"
+        },
+        "olbers": {
+            "en": "Olbers",
+            "cn": "奥伯斯彗星"
+        },
+        "wolf": {
+            "en": "Wolf",
+            "cn": "沃夫彗星"
+        },
+        "finlay": {
+            "en": "Finlay",
+            "cn": "芬利彗星"
+        },
+        "brooks": {
+            "en": "Brooks",
+            "cn": "布鲁克斯彗星"
+        },
+        "holmes": {
+            "en": "Holmes",
+            "cn": "霍姆斯彗星"
+        },
+        "borrelly": {
+            "en": "Borrelly",
+            "cn": "包瑞利彗星"
+        },
+        "hale-bopp": {
+            "en": "Hale-Bopp",
+            "cn": "海尔-波普彗星"
+        },
+        "pallas": {
+            "en": "Pallas",
+            "cn": "智神星"
+        },
+        "juno": {
+            "en": "Juno",
+            "cn": "婚神星"
+        },
+        "vesta": {
+            "en": "Vesta",
+            "cn": "灶神星"
+        },
+        "varuna": {
+            "en": "Varuna",
+            "cn": "小行星20000"
+        },
+        "ixion": {
+            "en": "Ixion",
+            "cn": "小行星28978"
+        },
+        "quaoar": {
+            "en": "Quaoar",
+            "cn": "创神星"
+        },
+        "orcus": {
+            "en": "Orcus",
+            "cn": "亡神星"
+        },
+        "chariklo": {
+            "en": "Chariklo",
+            "cn": "女凯龙星"
+        },
+        "hygiea": {
+            "en": "Hygiea",
+            "cn": "健神星"
+        },
+        "salacia": {
+            "en": "Salacia",
+            "cn": "漾神星"
+        },
+        "huya": {
+            "en": "Huya",
+            "cn": "雨神星"
+        },
+        "albion": {
+            "en": "Albion",
+            "cn": "小行星15760"
+        },
+        "gonggong": {
+            "en": "Gonggong",
+            "cn": "共工星"
+        },
+        "sedna": {
+            "en": "Sedna",
+            "cn": "赛德娜"
+        },
+        "sirius": {
+            "en": "Sirius",
+            "cn": "天狼星"
+        },
+        "canopus": {
+            "en": "Canopus",
+            "cn": "老人星"
+        },
+        "rigil kentaurus": {
+            "en": "Rigil Kentaurus",
+            "cn": "南门二"
+        },
+        "arcturus": {
+            "en": "Arcturus",
+            "cn": "大角星"
+        },
+        "vega": {
+            "en": "Vega",
+            "cn": "织女星"
+        },
+        "capella": {
+            "en": "Capella",
+            "cn": "五车二"
+        },
+        "rigel": {
+            "en": "Rigel",
+            "cn": "参宿七"
+        },
+        "procyon": {
+            "en": "Procyon",
+            "cn": "南河三"
+        },
+        "achernar": {
+            "en": "Achernar",
+            "cn": "水委一"
+        },
+        "betelgeuse": {
+            "en": "betelgeuse",
+            "cn": "参宿四"
+        },
+        "hadar": {
+            "en": "Hadar",
+            "cn": "马腹一"
+        },
+        "altair": {
+            "en": "Altair",
+            "cn": "河鼓二(牛郎星)"
+        },
+        "acrux": {
+            "en": "Acrux",
+            "cn": "十字架二"
+        },
+        "aldebaran": {
+            "en": "Aldebaran",
+            "cn": "毕宿五"
+        },
+        "antares": {
+            "en": "Antares",
+            "cn": "心宿二"
+        },
+        "spica": {
+            "en": "Spica",
+            "cn": "角宿一"
+        },
+        "pollux": {
+            "en": "Pollux",
+            "cn": "北河三"
+        },
+        "fomalhaut": {
+            "en": "Fomalhaut",
+            "cn": "北落师门"
+        },
+        "deneb": {
+            "en": "Deneb",
+            "cn": "天津四"
+        },
+        "mimosa": {
+            "en": "Mimosa",
+            "cn": "十字架三"
+        },
+        "regulus": {
+            "en": "Regulus",
+            "cn": "轩辕十四"
+        },
+        "adhara": {
+            "en": "Adhara",
+            "cn": "弧矢七"
+        },
+        "castor": {
+            "en": "Castor",
+            "cn": "北河二"
+        },
+        "shaula": {
+            "en": "Shaula",
+            "cn": "尾宿八"
+        },
+        "gacrux": {
+            "en": "Gacrux",
+            "cn": "十字架一"
+        },
+        "bellatrix": {
+            "en": "Bellatrix",
+            "cn": "参宿五"
+        },
+        "elnath": {
+            "en": "Elnath",
+            "cn": "五车五"
+        },
+        "miaplacidus": {
+            "en": "Miaplacidus",
+            "cn": "南船五"
+        },
+        "alnilam": {
+            "en": "Alnilam",
+            "cn": "参宿二"
+        },
+        "alnair": {
+            "en": "Alnair",
+            "cn": "鹤一"
+        },
+        "gaia-bh1": {
+            "en": "Gaia BH1",
+            "cn": "盖亚 BH1"
+        },
+        "gaia-bh3": {
+            "en": "Gaia BH3",
+            "cn": "盖亚 BH3"
+        },
+        "gaia-bh2": {
+            "en": "Gaia BH2",
+            "cn": "盖亚 BH2"
+        },
+        "a0620-00": {
+            "en": "A0620-00",
+            "cn": "A0620-00"
+        },
+        "o2011b0462": {
+            "en": "O2011B0462",
+            "cn": "O2011B0462"
+        },
+        "j1118+480": {
+            "en": "J1118+480",
+            "cn": "J1118+480"
+        },
+        "cyg-x1": {
+            "en": "Cygnus X-1",
+            "cn": "天鹅座 X-1"
+        },
+        "cyg-v404": {
+            "en": "Cyg-V404",
+            "cn": "天鹅座 V404"
+        },
+        "gro-j0422+32": {
+            "en": "GRO-J0422+32",
+            "cn": "GRO-J0422+32"
+        },
+        "gs-2000+25": {
+            "en": "GS-2000+25",
+            "cn": "GS-2000+25"
+        },
+        "cyg-x3": {
+            "en": "Cygnus X-3",
+            "cn": "天鹅座 X-3"
+        },
+        "gro-j1655-40": {
+            "en": "GRO-J1655-40",
+            "cn": "GRO-J1655-40"
+        },
+        "sgr-a": {
+            "en": "Sgr-A*",
+            "cn": "Sgr-A*"
+        },
+        "il-lupi": {
+            "en": "IL-Lupi",
+            "cn": "IL-Lupi"
+        }
+    },
+    "categories": {
+        "sun": {
+            "en": "Sun",
+            "cn": "太阳"
+        },
+        "planets": {
+            "en": "Planets",
+            "cn": "行星"
+        },
+        "dwarf planets": {
+            "en": "Dwarf Planets",
+            "cn": "矮行星"
+        },
+        "minor planets": {
+            "en": "Minor Planets",
+            "cn": "小行星"
+        },
+        "asteroid belts": {
+            "en": "Asteroid Belts",
+            "cn": "小行星带"
+        },
+        "belts": {
+            "en": "Asteroid Belts",
+            "cn": "小行星带"
+        },
+        "comets": {
+            "en": "Comets",
+            "cn": "彗星"
+        },
+        "star": {
+            "en": "fixed star",
+            "cn": "恒星"
+        },
+        "planet": {
+            "en": "planet",
+            "cn": "行星"
+        },
+        "dwarf": {
+            "en": "dwarf planet",
+            "cn": "矮行星"
+        },
+        "minor": {
+            "en": "minor planet",
+            "cn": "小行星"
+        },
+        "satellite": {
+            "en": "satellite",
+            "cn": "卫星"
+        },
+        "comet": {
+            "en": "comet",
+            "cn": "彗星"
+        },
+        "artificial": {
+            "en": "artificial",
+            "cn": "人造物"
+        },
+        "constellation": {
+            "en": "constellation",
+            "cn": "星座"
+        },
+        "nebula": {
+            "en": "nebula",
+            "cn": "星云"
+        },
+        "cluster": {
+            "en": "cluster",
+            "cn": "星团"
+        },
+        "galaxy": {
+            "en": "extra-galaxy",
+            "cn": "河外星系"
+        },
+        "blackhole": {
+            "en": "blackhole",
+            "cn": "黑洞"
+        }
+    },
+    "hidden": {
+        "en": "hidden",
+        "cn": "已隐藏"
+    },
+    "diameter": {
+        "en": "diameter",
+        "cn": "直径"
+    },
+    "actual": {
+        "en": "actual size",
+        "cn": "真实比例"
+    },
+    "panels": {
+        "ah": {
+            "en": "Auto Hover",
+            "cn": "自动旋绕"
+        },
+        "ap": {
+            "en": "Auto Pitch",
+            "cn": "自动俯仰"
+        },
+        "la": {
+            "en": "Lowest Angle",
+            "cn": "最低角度"
+        },
+        "ha": {
+            "en": "Highest Angle",
+            "cn": "最高角度"
+        },
+        "az": {
+            "en": "Auto Zoom",
+            "cn": "自动推拉"
+        },
+        "abs": {
+            "en": "Display Lens Absolute Velocity (Theoretical)",
+            "cn": "显示镜头绝对速度（理论值）"
+        },
+        "esc": {
+            "en": "Display Current Escape Velocity",
+            "cn": "显示当前逃逸速度"
+        },
+        "civ": {
+            "en": "Display Kardashev Scale (Civilization Level)",
+            "cn": "显示卡尔达肖夫指数（文明等级）"
+        },
+        "lock": {
+            "en": "Lock Camera",
+            "cn": "锁定镜头"
+        }
+    },
+    "bars": {
+        "lens-v": {
+            "en": "Lens Absolute Velocity: ",
+            "cn": "镜头绝对速度："
+        },
+        "esc-v": {
+            "en": "Current Escape Velocity: ",
+            "cn": "当前逃逸速度："
+        },
+        "cv-1": {
+            "en": "First Cosmic Velocity (Orbital)",
+            "cn": "第一宇宙速度（轨道速度）"
+        },
+        "cv-2": {
+            "en": "Second Cosmic Velocity (Departure)",
+            "cn": "第二宇宙速度（脱离速度）"
+        },
+        "cv-3": {
+            "en": "Third Cosmic Velocity (Escape)",
+            "cn": "第三宇宙速度（逃逸速度）"
+        },
+        "cv-4": {
+            "en": "Fourth Cosmic Velocity",
+            "cn": "第四宇宙速度"
+        },
+        "cv-5": {
+            "en": "Fifth Cosmic Velocity",
+            "cn": "第五宇宙速度"
+        },
+        "cv-6": {
+            "en": "Sixth Cosmic Velocity",
+            "cn": "第六宇宙速度"
+        },
+        "cv-7": {
+            "en": "Seventh Cosmic Velocity",
+            "cn": "第七宇宙速度"
+        }
+    },
+    "nicks": {
+        "p1": {
+            "en": "Mercury(Roman)\nHermes(Greek)",
+            "cn": "墨丘利（罗马）\n赫耳墨斯（希腊）"
+        },
+        "p2": {
+            "en": "Venus(Roman)\nAphrodite(Greek)",
+            "cn": "维纳斯（罗马）\n阿佛洛狄忒（希腊）"
+        },
+        "p3": {
+            "en": "Terra(Roman)\nGaia(Greek)",
+            "cn": "泰拉（罗马）\n盖亚（希腊）"
+        },
+        "p4": {
+            "en": "Mars(Roman)\nAres(Greek)",
+            "cn": "马尔斯（罗马）\n阿瑞斯（希腊）"
+        },
+        "p5": {
+            "en": "Jupiter(Roman)\nZeus(Greek)",
+            "cn": "朱庇特（罗马）\n宙斯（希腊）"
+        },
+        "p6": {
+            "en": "Saturn(Roman)\nCronus(Greek)",
+            "cn": "萨图恩（罗马）\n克洛诺斯（希腊）"
+        },
+        "p7": {
+            "en": "Caelus(Roman)\nUranus(Greek)",
+            "cn": "凯路斯（罗马）\n乌拉诺斯（希腊）"
+        },
+        "p8": {
+            "en": "Neptune(Roman),\nPoseidon(Greek)",
+            "cn": "尼普顿（罗马）\n波赛冬（希腊）"
+        },
+        "s3-1": {
+            "en": "Diana(Roman)\nSelene(Greek)",
+            "cn": "戴安娜（罗马）\n塞勒涅（希腊）"
+        },
+        "s4-1": {
+            "en": "Pavor(Roman)\nPhobos(Greek)",
+            "cn": "帕佛尔（罗马）\n福波斯（希腊）"
+        },
+        "s4-2": {
+            "en": "Formido(Roman)\nDeimos(Greek)",
+            "cn": "佛米多（罗马）\n得摩斯（希腊）"
+        },
+        "s5-1": {
+            "en": "Io",
+            "cn": "艾奥"
+        },
+        "s5-2": {
+            "en": "Europa",
+            "cn": "欧罗巴"
+        },
+        "s5-3": {
+            "en": "Ganymede",
+            "cn": "盖尼米得"
+        },
+        "s5-4": {
+            "en": "Callisto",
+            "cn": "卡里斯托"
+        },
+        "s6-1": {
+            "en": "Mimas",
+            "cn": "弥玛斯"
+        },
+        "s6-2": {
+            "en": "Enceladus",
+            "cn": "恩克拉多斯"
+        },
+        "s6-3": {
+            "en": "Tethys",
+            "cn": "特堤斯"
+        },
+        "s6-4": {
+            "en": "Dione",
+            "cn": "狄俄涅"
+        },
+        "s6-5": {
+            "en": "Rhea",
+            "cn": "瑞亚"
+        },
+        "s6-6": {
+            "en": "Titan",
+            "cn": "泰坦"
+        },
+        "s6-7": {
+            "en": "Hyperion",
+            "cn": "海柏利昂"
+        },
+        "s6-8": {
+            "en": "Iapetus",
+            "cn": "伊阿珀托斯"
+        },
+        "s7-1": {
+            "en": "Ariel",
+            "cn": "艾瑞尔"
+        },
+        "s7-2": {
+            "en": "Umbriel",
+            "cn": "乌姆柏里厄尔"
+        },
+        "s7-3": {
+            "en": "Titania",
+            "cn": "提坦尼亚"
+        },
+        "s7-4": {
+            "en": "Oberon",
+            "cn": "奥伯隆"
+        },
+        "s7-5": {
+            "en": "Miranda",
+            "cn": "米兰达"
+        },
+        "s7-15": {
+            "en": "Puck",
+            "cn": "帕克"
+        },
+        "s8-1": {
+            "en": "Triton",
+            "cn": "特里同"
+        },
+        "s8-8": {
+            "en": "Proteus",
+            "cn": "普罗透斯"
+        },
+        "s9-1": {
+            "en": "Charon",
+            "cn": "卡戎"
+        },
+        "d1": {
+            "en": "Ceres(Roman)\nDemeter(Greek)",
+            "cn": "刻瑞斯（罗马）\n得墨忒耳（希腊）"
+        },
+        "d2": {
+            "en": "Pluto(Roman)\nHades(Greek)",
+            "cn": "普路托（罗马）\n哈迪斯（希腊）"
+        },
+        "d3": {
+            "en": "Haumea",
+            "cn": "哈乌美亚"
+        },
+        "d4": {
+            "en": "Make-make",
+            "cn": "马奇马奇"
+        },
+        "d5": {
+            "en": "Discordia(Roman)\nEris(Greek)",
+            "cn": "狄斯科耳狄亚（罗马）\n厄里斯（希腊）"
+        },
+        "m1": {
+            "en": "Athena(Roman)\nPallas(Greek)",
+            "cn": "雅典娜（罗马）\n帕拉斯（希腊）"
+        },
+        "m2": {
+            "en": "Juno(Roman)\nHera(Greek)",
+            "cn": "朱诺（罗马）\n赫拉（希腊）"
+        },
+        "m3": {
+            "en": "Vesta",
+            "cn": "维斯塔"
+        },
+        "m4": {
+            "en": "Varuna",
+            "cn": "伐楼拿"
+        },
+        "m5": {
+            "en": "Ixion(Greek)",
+            "cn": "伊克西翁（希腊）"
+        },
+        "m6": {
+            "en": "Quaoar(Americas)",
+            "cn": "夸欧尔（美洲）"
+        },
+        "m7": {
+            "en": "Orcus(Roman)",
+            "cn": "奥迦斯（罗马）"
+        },
+        "m8": {
+            "en": "Chariclo(Greek)",
+            "cn": "查理洛（希腊）"
+        },
+        "m9": {
+            "en": "Salus(Roman)\nHygieia(Greek)",
+            "cn": "萨卢斯（罗马）\n许癸厄亚（希腊）"
+        },
+        "m10": {
+            "en": "Salacia(Roman)\nAmphitrite(Greek)",
+            "cn": "萨拉喀亚（罗马）\n安菲特里忒（希腊）"
+        },
+        "m11": {
+            "en": "Huya(Wayuu)",
+            "cn": "雨神（瓦尤）"
+        },
+        "m12": {
+            "en": "Albion",
+            "cn": "阿尔比恩"
+        },
+        "m13": {
+            "en": "Gonggong(Chinese)",
+            "cn": "共工（中国）"
+        },
+        "m14": {
+            "en": "Sedna(Geek)",
+            "cn": "赛德娜（希腊）"
+        }
+    },
+    "descriptions": {
+        "p1_0": {
+            "en": "Mercury is the smallest and closest to the sun of the eight major planets in the solar system.",
+            "cn": "水星是太阳系的八大行星中最小和最靠近太阳的行星。"
+        },
+        "p1_1": {
+            "en": "As seen from Earth, it conjuncts with Earth approximately every 116 days, its speed of revolution far surpasses other planets. Mercury's rapid movement led it to be named after Mercury (the swift-flying messenger god) in Roman mythology. In China, the ancients observed its deep gray color, black in the \"Five Elements\" belongs to water, hence the name Mercury.",
+            "cn": "从地球上看，它大约116天左右与地球会合一次，公转速度远远超过其他星球。水星的快速运动使它在罗马神话中被称为墨丘利（快速飞行的信使神）。在中国，古人观其呈深灰色，黑色于“五行”属水，故命名为水星。"
+        },
+        "p1_2": {
+            "en": "Due to its extremely thin atmosphere, it cannot effectively retain heat, and the temperature difference between day and night on the surface of Mercury is the largest among the planets in the solar system. Mercury's axial tilt is the smallest of all the planets in the solar system, yet it has the largest orbital eccentricity (the distance at the aphelion is approximately 1.5 times that at the perihelion).",
+            "cn": "由于大气层极为稀薄，无法有效保存热量，水星表面昼夜温差极大，为太阳系行星之最。水星的轴倾斜在太阳系所有行星中为最小，却拥有最大的轨道偏心率（远日点的距离大约是在近日点的1.5倍）。"
+        },
+        "p1_3": {
+            "en": "The surface of Mercury is filled with craters of various sizes, and it looks similar to the moon, indicating that its geology has been inactive for billions of years. It has no seasonal changes, and it is the only planet that resonates with the sun's orbit.",
+            "cn": "水星表面充满了大大小小的坑穴，外观看起来与月球相似，显示出它的地质在数十亿年来都处于非活动状态，其无四季变化，它也是唯一与太阳轨道共振的行星。"
+        },
+        "p2_0": {
+            "en": "Venus is the second closest to the sun among the eight major planets in the solar system and has no satellites. In ancient China, it was known as Taibai, Morning Star, or DaXiao. It was called Qiming when it appeared in the east in the morning, and Changgeng when it appeared in the west at sunset. The ancients observed it as white, and in the \"Five Elements\", it belongs to metal, hence the name Venus.",
+            "cn": "金星在太阳系的八大行星中距离太阳第二近，无卫星，在中国古代称为太白、明星或大嚣，早晨出现在东方称启明，日落出现在西方称长庚。古人观其为白色，于“五行”属金，故命名为金星。"
+        },
+        "p2_1": {
+            "en": "Venus is the second brightest natural object in the night sky after the moon, with an apparent magnitude of up to -4.7, bright enough to cast shadows. Venus is a terrestrial planet, and because its size, mass, volume, and distance to the sun are all similar to Earth, it is often referred to as Earth's sister planet. However, it has the thickest atmosphere of the four terrestrial planets (over 96% of which is carbon dioxide), the surface atmospheric pressure is 92 times that of Earth, and the average temperature is as high as 735K (462 °C), making it the hottest planet in the solar system, even hotter than Mercury, which is closest to the sun.",
+            "cn": "金星在夜空中是亮度次于月球的第二亮的天然天体，视星等可达-4.7等，足以照射出影子。金星是一颗类地行星，因为它的大小、质量、体积与到太阳的距离均与地球相似，所以经常被称为地球的姊妹星。然而，它拥有四颗类地行星中最浓厚的大气层（其中超过96%为二氧化碳），表面大气压力是地球的92倍，平均温度高达735K（462 °C），是太阳系中最热的行星，甚至超过最靠近太阳的水星。"
+        },
+        "p2_2": {
+            "en": "Venus is covered by a layer of highly reflective, opaque sulfuric acid clouds, blocking visible light that might reach the surface from space. It may have had oceans in the past and looked very similar to Earth, but they all evaporated and dissipated as the runaway greenhouse effect caused temperatures to rise.",
+            "cn": "金星被一层高反射、不透明的硫酸云覆盖着，阻挡了来自太空中可能抵达表面的可见光。它在过去可能拥有海洋，且外观与地球极为相似，但是随着失控的温室效应导致温度上升而全部蒸发散失。"
+        },
+        "p3_0": {
+            "en": "Earth is the third planet from the sun in the known solar system, and its average distance from the sun is called 1 astronomical unit (149597870.7km). It is the home of humans and currently the only celestial body known to harbor life in the universe.",
+            "cn": "地球是太阳系中已知由内及外的第三颗行星，其与太阳的平均距离称为1个天文单位（149597870.7km）,是人类的家园，也是目前宇宙中唯一已知存在生命的天体。"
+        },
+        "p3_1": {
+            "en": "Earth simultaneously performs rotation and revolution, which respectively result in the alternation of day and night and the change of seasons. It rotates once in a solar day and revolves once in a solar year. The plane of rotation is called the equatorial plane, the plane of revolution is called the ecliptic plane, and the angle between the two is called the ecliptic-equatorial angle. Earth has only one natural satellite, the moon, which is tidally locked by Earth's gravity, always showing the same face to Earth. The plane of its orbit around Earth is called the lunar plane.",
+            "cn": "地球同时进行着自转和公转运动，分别产生了昼夜及四季的变化更替，一太阳日自转一周，一太阳年公转一周。自转轨道面称为赤道面，公转轨道面称为黄道面，两者夹角称为黄赤交角。地球仅有一颗自然卫星月球，其被地球引力束缚潮汐锁定，永远只有同一面朝向地球，其绕行地球的公转的轨道面称为白道面。"
+        },
+        "p3_2": {
+            "en": "The surface of the Earth is covered by water (oceans, lakes, rivers) over 71% of its area, and the rest is continents and islands composed of land plates, with ice caps in Antarctica and ice in the Arctic. The main body includes the lithosphere, mantle, molten outer core of metal, and solid inner core of metal, with a geomagnetic field generated by the outer core. It is surrounded by a layer of gas, called the atmosphere, mainly composed of nitrogen, oxygen, carbon dioxide, and argon.",
+            "cn": "地球表面有71%的面积被水覆盖（海洋、湖泊、河流），其余是陆地板块组成的大洲和岛屿，南极的冰盖及北极存有冰。主体包括岩石圈、地幔、熔融态金属的外地核以及固态金属的内地核，拥有由外地核产生的地磁场。外部被气体包围，称为大气层，主要成分为氮、氧、二氧化碳、氩。"
+        },
+        "p3_3": {
+            "en": "Earth was born about 4.54 billion years ago, began to form oceans 4.2 billion years ago, and life appeared in the oceans 3.5 billion years ago, then gradually ventured onto the surface and into the atmosphere, and diversified into various species. According to statistics, there are about 1.2-1.4 million living species today, of which 1.2 million species have been recorded and confirmed to be alive. Currently, there are about 8.05 billion people on Earth, divided into about 200 countries and regions, connected through diplomacy, tourism, trade, media, or war.",
+            "cn": "地球诞生于约45.4亿年前，42亿年前开始形成海洋，并在35亿年前的海洋中出现生命，之后逐步涉足地表和大气，并分化为各类种群。据统计，现今存活的物种大约有1,200-1,400万个，其中有记录证实存活的物种120万个。目前，地球上有约80.5 亿人口，分成了约200个国家和地区，借由外交、旅游、贸易、传媒或战争相互联系。"
+        },
+        "p4_0": {
+            "en": "Mars is the fourth planet from the Sun, one of the four terrestrial planets, and the second smallest planet in the solar system, second only to Mercury. In the West, Mars is called Mars, the god of war in Roman mythology. In ancient Chinese, it was called Yinghuo because it glows like fire, and its position and brightness often change, making it elusive.",
+            "cn": "火星是距离太阳第四近的行星，为四颗类地行星之一，也是太阳系中仅次于水星的第二小行星。西方称火星为玛尔斯，是罗马神话中的战神，古汉语中则因为它荧荧如火，位置、亮度时常变动让人无法捉摸而称之为荧惑。"
+        },
+        "p4_1": {
+            "en": "The diameter of Mars is about half that of Earth, and its axial tilt and rotation period are similar to Earth's, but its orbital period around the Sun is nearly twice as long as Earth's. From Earth, Mars is visible to the naked eye, with a brightness of up to -2.91 magnitude, only dimmer than Venus, the Moon, Jupiter, and the Sun.",
+            "cn": "火星的直径约为地球的一半，自转轴倾角、自转周期则与地球相当，但绕太阳公转周期接近地球两倍。在地球上，火星肉眼可见，亮度可达-2.91等，只比金星、月球、木星和太阳暗。"
+        },
+        "p4_2": {
+            "en": "The atmosphere of Mars is primarily carbon dioxide, thin and cold. Its surface features remind people of valleys, deserts, and polar ice caps on Earth. Its southern hemisphere is an old, crater-filled highland, while the northern hemisphere is a younger plain. Mars has two natural satellites: Phobos and Deimos, which are irregular in shape and may be captured asteroids.",
+            "cn": "火星大气以二氧化碳为主，既稀薄又寒冷，其表面特征让人联想起地球上的山谷、沙漠和极地冰盖。其南半球是古老、充满陨石坑的高地，北半球则是较年轻的平原。火星有两个天然卫星：火卫一和火卫二，形状不规则，可能是捕获的小行星。"
+        },
+        "p4_3": {
+            "en": "Mars has been explored by dozens of unmanned spacecraft: On November 28, 1964, Mariner 4, launched by NASA, was the first spacecraft to visit Mars, coming closest to the planet on July 15, 1965. It was followed by the Soviet Union's Mars 3, the European Space Agency's Mars Express, the Indian Space Research Organisation's Mars Orbiter Mission, the UAE's Hope Probe, and China's Tianwen-1. Because Mars is in the habitable zone of the solar system and there is more evidence that Mars once had an environment similar to Earth's, as well as abundant resources, Mars has become a focus of research for various countries. Both the United States and China have plans to send manned missions to Mars and establish bases there in the long term.",
+            "cn": "火星已被数10艘无人航天器探索过：1964年11月28日，由NASA发射的水手4号是第一个访问火星的航天器，于1965年7月15日最接近该行星，其后有苏联的火星3号、欧洲空间局的火星快车号、印度空间研究组织的火星轨道探测器、阿联酋的希望号与及中国的天问一号。由于火星位于太阳系的宜居带，同时有更多证据证明火星曾拥有类似地球的环境，与及丰富的资源，故此火星成为各国研究的重点，其中美国及中国已有载人登陆火星的计划，长远在火星建立基地。"
+        },
+        "p5_0": {
+            "en": "Jupiter is the fifth planet from the Sun and the largest planet in the solar system. The Romans named this planet after their king of the gods, while ancient China called it the \"Sui Star\" (as it takes about 12 years to orbit the celestial sphere, matching the Chinese zodiac cycle). Due to its greenish color, which corresponds to the \"wood\" element in the \"Five Elements\" theory, it is also named Jupiter.",
+            "cn": "木星是距离太阳第五近的行星，也是太阳系中体积最大的行星，罗马人以他们的神王称这颗行星，古代中国则称其为岁星（绕行天球一周约为12年与地支相同之故），因其呈青色同“五行”属木，又命名为木星。"
+        },
+        "p5_1": {
+            "en": "Jupiter's mass is one-thousandth of the Sun's, but it is 2.5 times the total mass of all other planets. As seen from Earth, its apparent magnitude can reach -2.94, which is bright enough to cast shadows, making it the third brightest celestial body in the night sky on average, after the Moon and Venus.",
+            "cn": "木星的质量是太阳的千分之一，但却是其他行星质量总和的2.5倍。从地球看，它的视星等可以达到-2.94等，已经可以照出阴影，并使它成为继月球和金星之后夜空平均第三亮的天体。"
+        },
+        "p5_2": {
+            "en": "Jupiter is a gas giant with no clearly defined solid surface. Due to its rapid rotation, Jupiter appears oblate. The outer atmosphere forms different zones and belts according to latitude, with turbulence and storms at their boundaries. The Great Red Spot on its surface is a persistent anticyclonic storm larger than Earth, which has been continuously rotating since it was observed by telescopes in the 17th century.",
+            "cn": "木星是气态巨行星，没有可以明确界定的固体表面。由于快速地自转，木星的外观呈现扁球体。外面的大气层依纬度成不同的区与带，在彼此的交界处有湍流和风暴作用着，其表面的大红斑是一个比地球还大的一个持久性反气旋风暴，从17世纪被望远镜观测到后一直持续旋转至今。"
+        },
+        "p5_3": {
+            "en": "Jupiter is surrounded by a faint ring system and a super powerful magnetosphere, including the four Galilean moons discovered in 1610 and 95 moons discovered as of February 2023. Among them, Ganymede, the third moon of Jupiter, is the largest moon in the solar system, even larger in diameter than the planet Mercury.",
+            "cn": "环绕着木星的还有微弱的行星环和超级强大的磁层，包括4颗1610年发现的伽利略卫星和至2023年2月已经发现了的95颗卫星。其中，木卫三是太阳系中最大的卫星，其直径甚至大于行星中的水星。"
+        },
+        "p5_4": {
+            "en": "Several unmanned spacecraft have been sent to explore Jupiter, including early flyby missions like Pioneer and Voyager, and later ones like Galileo. The only operational probe currently in Jupiter's orbit is Juno.",
+            "cn": "迄今已有数艘无人太空船前往木星探勘，其中包含早期飞掠任务的先锋号和旅行者号、后期的伽利略号等，目前木星轨道上唯一运作中的探测器是朱诺号。"
+        },
+        "p6_0": {
+            "en": "Saturn is the sixth planet from the Sun in terms of distance, and its size is second only to Jupiter. It, along with Jupiter, belongs to the category of gas giants. In Roman mythology, the name Saturn comes from Saturnus, the god of agriculture. In Greek mythology, it corresponds to Cronus (a Titan, and the father of Zeus). In ancient China, it was also called the \"Zhen Star\" or \"Tian Star\". Observing its earthy yellow color, which corresponds to the \"earth\" element in the \"Five Elements\" theory, it was named Saturn.",
+            "cn": "土星至太阳距离由近到远位于第六、体积则仅次于木星，它与木星同属于气体（类木）巨行星。在罗马神话中土星的名称来自于农业之神萨图尔努斯（拉丁文：Saturnus），希腊神话中为克洛诺斯（泰坦族，宙斯的父亲）。古代中国亦称之为镇星、填星，因古人观察其呈土黄色，于“五行”属土，而命名为土星。"
+        },
+        "p6_1": {
+            "en": "Saturn is primarily composed of hydrogen, with a small amount of helium and trace elements. Its core consists of rock and ice, surrounded by several layers of metallic hydrogen and gas. Its outermost atmosphere usually appears bland, but its wind speeds can reach up to 1,800 kilometers per hour, and its magnetic field strength lies between that of Earth and the stronger Jupiter.",
+            "cn": "土星主要由氢和少量的氦与微痕元素组成，内部的核心包括岩石和冰，外围由数层金属氢和气体包覆着，其最外层的大气在外观上看通常是平淡的，但其风速高达1,800公里/时，磁场强度介于地球和更强的木星之间。"
+        },
+        "p6_2": {
+            "en": "Saturn has a prominent ring system, primarily composed of ice particles, with fewer rock fragments and dust. Saturn has 146 confirmed moons, most of which are very small in size. Among them, Titan (Saturn's sixth moon) is the largest in the Saturn system and the second largest in the solar system, even larger than the planet Mercury. Moreover, Titan is the only moon with a significant atmosphere.",
+            "cn": "土星有一个显著的行星环系统，主要的成分是冰的微粒和较少数的岩石残骸以及尘土。土星已经确认的卫星有146颗，但绝大多数体积很小，其中，土卫六（泰坦）是土星系统中最大和太阳系中第二大的卫星，比行星中的水星还要大，并且土卫六还是唯一拥有明显大气层的卫星。"
+        },
+        "p7_0": {
+            "en": "Uranus is the seventh planet from the Sun and is a blue planet. It ranks third in size and fourth in mass in the solar system. Its name comes from Uranus, the god of the sky in ancient Greek mythology (the father of Cronus and the grandfather of Zeus). In Western culture, Uranus is the only planet named after a Greek deity (the others are named after Roman deities).",
+            "cn": "天王星是距离太阳第七近的青色行星，其体积在太阳系中排名第三、质量排名第四。它的命名来自古希腊神话的天空之神乌拉诺斯（克洛诺斯的父亲、宙斯的祖父）。在西方文化中，天王星是唯一以希腊神祇命名的行星（其他都依照罗马神祇命名）。"
+        },
+        "p7_1": {
+            "en": "Compared to the five planets known in ancient times, Uranus was not recognized as a planet due to its dimness and slow orbital speed. It was not until March 13, 1781, that Sir William Herschel announced the discovery of Uranus, thereby expanding the known boundaries of the solar system in modern history for the first time.",
+            "cn": "与在古代就为人们所知的五颗行星相比，天王星由于较为黯淡以及缓慢的绕行速度而未被认定为是一颗行星。直到1781年3月13日，威廉·赫歇耳爵士宣布发现天王星，从而太阳系在现代史上首度扩展已知的界限。"
+        },
+        "p7_2": {
+            "en": "Uranus and Neptune both belong to the category of \"ice giants\", with their internal and atmospheric compositions differing from the larger \"gas giants\", Jupiter and Saturn. The main components of its atmosphere are hydrogen and helium, but it also contains a higher proportion of \"ices\" formed by water, ammonia, and methane. Uranus has the coldest atmosphere of any planet in the solar system, with a minimum temperature of only 49K (-224°C).",
+            "cn": "天王星和海王星同属于“冰巨行星”，其内部和大气构成不同于更巨大的“气体巨星”木星和土星。它的大气的主要成分是氢和氦，还包含较高比例的由水、氨、甲烷等结成的“冰”。天王星是太阳系内大气层最冷的行星，最低温度只有49K（-224℃）。"
+        },
+        "p7_3": {
+            "en": "Like other giant planets, Uranus also has a ring system, magnetosphere, and many moons. However, its ring system is very unique among the planets because its rotation axis is tilted to one side, almost lying on the orbital plane of the Sun, so its poles also lie in the equatorial positions of other planets. From Earth, the rings of Uranus look like rings around a target, and its moons look like hands around a clock.",
+            "cn": "如同其它的巨行星一样，天王星也有环系统、磁层和许多卫星，但它的环系统在行星中非常独特，因为它的自转轴斜向一边，几乎就躺在公转太阳的轨道平面上，因而其南北极也躺在其他行星的赤道位置上。从地球看，天王星的环像是环绕着标靶的圆环，它的卫星则像环绕着钟的指针。"
+        },
+        "p8_0": {
+            "en": "Neptune is the furthest planet from the Sun among the eight planets in the solar system, ranking fourth in size and third in mass. It is named after Neptune (Latin: Neptunus) in Roman mythology. As Neptune was the god of the sea, the planet is translated as \"Neptune\" in Chinese.",
+            "cn": "海王星在太阳系八大行星中距离太阳最远，体积排第四，质量排第三，以罗马神话中的尼普顿（拉丁文：Neptunus）命名，因为尼普顿是海神王，所以中文译为海王星。"
+        },
+        "p8_1": {
+            "en": "As an ice giant, Neptune's atmosphere is primarily composed of hydrogen and helium, with trace amounts of methane. Its density is higher than that of Uranus, which is very similar. The methane in its atmosphere is partly why its surface appears blue.",
+            "cn": "作为一个冰巨行星，海王星的大气层以氢和氦为主，还有微量的甲烷，其密度比极为类似的天王星密度更高。其大气层中的甲烷，是使其表面呈现蓝色的部分原因。"
+        },
+        "p8_2": {
+            "en": "Neptune has the strongest winds in the solar system, with measured wind speeds reaching up to 2,100 kilometers per hour. The temperature at the top of the Great Dark Spot in its southern hemisphere is 55K (-218°C). Being the furthest from the Sun, it is, on average, one of the coldest regions in the solar system.",
+            "cn": "海王星有着太阳系最强烈的风，测量到的风速高达每小时2,100千米。其南半球的大暗斑云顶的温度是55K（-218℃），因为距离太阳最远，就平均而言是太阳系中最冷的地区之一。"
+        },
+        "p8_3": {
+            "en": "Neptune was discovered on September 23, 1846, and is the only planet found through mathematical prediction rather than planned observation (astronomers inferred the existence and possible location of Neptune from the perturbations in Uranus's orbit). To date, only Voyager 2 has flown past Neptune, on August 25, 1989. On July 12, 2022, the James Webb Space Telescope photographed Neptune again, capturing the faint rings of Neptune clearly for the first time in over 30 years.",
+            "cn": "海王星发现于1846年9月23日，是唯一通过数学预测而非有计划的观测发现的行星（天文学家利用天王星轨道的摄动推测出海王星的存在与可能的位置）。迄今仅有旅行者2号曾在1989年8月25日飞掠过海王星。2022年7月12日，詹姆斯韦伯望远镜再次对海王星进行了拍摄，30多年来首次清晰地拍摄到海王星存在微弱的星环。"
+        },
+        "s3-1_0": {
+            "en": "Earth's moon, colloquially known as the Moon, is the only natural satellite of Earth. Its diameter is roughly a quarter of the Earth's, and its mass is about 1/81 of Earth's. The Moon is the fifth largest satellite in the solar system and has the second highest density of any moon in the solar system, second only to Io of Jupiter.",
+            "cn": "地卫一即月球，俗称月亮，是地球唯一的天然卫星，直径约等于地球的1/4，质量约为地球的1/81。月球是太阳系中第五大的卫星，也是太阳系内密度第二高的卫星（仅次于木卫一）。"
+        },
+        "s3-1_1": {
+            "en": "It is generally believed to have formed about 4.5 billion years ago, shortly after the emergence of Earth. There are several hypotheses regarding its origin, but none can fully and flawlessly explain it. The most widely accepted is the Great Impact theory. The Moon is also the first extraterrestrial body humans have ever landed on. Its rotation is synchronized with its revolution (tidally locked), therefore it always presents the same face towards Earth.",
+            "cn": "一般认为它形成于约45亿年前，即地球出现后的不久，有关它的起源有几种假说，但没有一种能完全合理地作毫无破绽的解释，其中最被普遍认可的是大碰撞说。月球也是第一个人类曾经登陆过的地外星球，它的自转与公转同步（潮汐锁定），因此以同一面朝向地球。"
+        },
+        "s4-1_0": {
+            "en": "Phobos, with an average radius of 11.1 kilometers, is the larger and closer of the two natural satellites of Mars. Its name, Phobos, is derived from a son of the Roman god of war, Mars. Phobos is an irregularly shaped small celestial body, whose orbit is about 9400 kilometers from the center of Mars, closer to its parent planet than any other known satellite in the solar system.",
+            "cn": "火卫一平均半径为11.1公里，是火星的两颗自然卫星中，距离火星较近且较大的一颗。其名称福波斯为罗马神话战神马尔斯之子。火卫一是一个形状不规则的小天体，轨道距火星中心约9400公里，到其母星的距离比太阳系其他已知行星的卫星都要近。"
+        },
+        "s4-1_1": {
+            "en": "Phobos is one of the least reflective bodies in the solar system and has a large impact crater called Stickney Crater. Because its orbit is very close to Mars, Phobos rotates faster than Mars' self-rotation. Therefore, viewed from the surface of Mars, Phobos rises in the west, crosses the sky in 4 hours 15 minutes or less, and sets in the east.",
+            "cn": "火卫一是太阳系中反射率最低的天体之一，有一个巨大的撞击坑，叫斯蒂克尼撞击坑。由于轨道离火星很近，火卫一的转动快于火星的自转。因此，从火星表面看，火卫一从西边升起，在4小时15分钟或更短的时间内划过天空，在东边落山"
+        },
+        "s4-2_0": {
+            "en": "Deimos is the smallest moon of Mars with an irregular shape and an average radius of 6.2 kilometers. It is 23,460 kilometers away from Mars and orbits Mars every 30.3 hours at a speed of 1.35 kilometers per second. Deimos is named after the personification of fear in Greek mythology.",
+            "cn": "火卫二是火星最小的一颗卫星，形状不规则，平均半径为6.2千米，与火星的距离是23,460千米，并以30.3小时的周期环绕火星，轨道速度为每秒1.35公里。火卫二被命名为得摩斯，是希腊神话中表示恐惧的形像。"
+        },
+        "s5-1_0": {
+            "en": "Io is the innermost moon of Jupiter and the fourth largest moon in the solar system. Its name comes from Io, one of the lovers of Zeus, the king of the gods, who was a priestess of Hera. Io is the most volcanically active body in the solar system, and its surface is filled with sulfur and sulfides, forming spots of various colors. Volcanic activity gives Io a very thin atmosphere mainly composed of sulfur dioxide.",
+            "cn": "木卫一是木星的最内侧的卫星，也是太阳系第四大卫星。名字来自众神之王宙斯的恋人之一：艾奥，她是希拉的女祭司。艾奥是太阳系中最活跃的火山体，它的表面充满了硫和硫化物，形成了多种颜色的斑点。火山活动使得Io拥有极薄的大气层，主要由二氧化硫构成。"
+        },
+        "s5-2_0": {
+            "en": "Europa, Jupiter's smallest Galilean moon, is named after a beautiful Phoenician princess in Greek mythology. Its surface is covered with ice and it is considered one of the most likely places within the solar system to harbor life. Beneath its icy surface, a vast ocean is believed to exist, potentially twice the volume of all Earth's oceans combined. The cracks and fault lines visible on its surface are likely caused by tidal forces.",
+            "cn": "木卫二是木星的四颗伽利略卫星中最小的一颗，被命名为欧罗巴（是希腊神话中的美丽腓尼基公主），表面覆盖着冰，被认为是太阳系中最有可能存在生命的地方之一。其下可能隐藏着一个巨大的海洋，这个海洋的体积可能是地球所有海洋的两倍。其表面的裂缝和断层线可能是由潮汐力造成的"
+        },
+        "s5-3_0": {
+            "en": "Ganymede is the seventh moon from Jupiter in terms of proximity and the third of the Galilean moons. It maintains a 1:2:4 orbital resonance with Io and Europa. Named after Ganymede, the cupbearer of the gods and the lover of Zeus in Greek mythology, it is the largest moon in the solar system, with a diameter even larger than that of Mercury, but with only about half of Mercury's mass. Ganymede is the only moon with its own magnetic field and its surface is composed of ice and rock. Its internal structure may include a vast ocean, containing more water than Earth.",
+            "cn": "木卫三在木星的卫星中按距离从近到远排第七，在伽利略卫星中排第三，它与木卫二及木卫一保持着1:2:4的轨道共振关系，以希腊神话中神的斟酒者、宙斯的爱人盖尼米德命名。他也是太阳系中最大的卫星，其直径甚至大于水星，而质量约只为水星的一半。它是唯一拥有自己磁场的卫星，表面有冰和岩石。其的内部结构可能包括一个大海洋，含有更多的水比地球。"
+        },
+        "s5-4_0": {
+            "en": "Callisto is Jupiter's second-largest moon and the third-largest moon in the solar system, named after one of Zeus's lovers, Callisto, in Greek mythology. Unlike the three inner Galilean moons (Io, Europa, and Ganymede) which are in orbital resonance, Callisto does not exhibit a significant tidal heating effect.",
+            "cn": "木卫四是木星的第二大卫星，也是太阳系中第三大的卫星，命名来自希腊神话中宙斯的爱人之一卡里斯托。木卫四并不像内层的三颗伽利略卫星（木卫一、二和三）那般处于轨道共振状态，所以并不存在明显的潮汐热效应。"
+        },
+        "s5-4_1": {
+            "en": "Its surface is one of the oldest and most cratered in the solar system, largely composed of ice and rock. Its interior may be partially differentiated, but not to the extent of other Jovian moons with clear-cut rocky cores and icy mantles.",
+            "cn": "其表面是太阳系中最古老和最坑洼的地表之一，几乎完全由冰和岩石构成，内部可能是部分分层的，但不像其他的木星卫星那样具有明显的岩石核心和冰壳。"
+        },
+        "s6-1_0": {
+            "en": "Mimas, also known as \"Saturn I\", is a moon of Saturn, discovered by William Herschel in 1789, named after Mimas, the son of Gaia in Greek mythology. With an average diameter of only 396 kilometers, Mimas is the smallest body in the known solar system to have achieved hydrostatic equilibrium.",
+            "cn": "土卫一又称为“弥玛斯”，是土星的一颗卫星，1789年由威廉·赫歇尔发现，它以希腊神话中的盖亚之子Mimas命名。土卫一的平均直径仅有396公里，是已知的太阳系中最小的达到流体静力平衡的天体。"
+        },
+        "s6-2_0": {
+            "en": "Enceladus, also known as \"Saturn II\", is the sixth-largest moon of Saturn, discovered by William Herschel in 1789 and named after the Titan Enceladus in Greek mythology.",
+            "cn": "土卫二又称为“恩克拉多斯”，是土星的第六大卫星，于1789年为威廉·赫歇尔所发现，以希腊神话中的泰坦巨人恩克拉多斯命名。"
+        },
+        "s6-2_1": {
+            "en": "Before the Voyager missions probed Saturn in the 1980s, Enceladus was known only as an icy moon. Voyager showed that Enceladus has a diameter of about 500 kilometers and its surface reflects almost 100% of the sunlight. Voyager 2 also revealed that, despite its small size, the surface of the moon exhibits both ancient impact craters and younger, tectonically twisted terrain caused by geological activity - some of these geological features may be as young as 100 million years old.",
+            "cn": "在旅行者号于1980年代探测土星之前，人们只知道土卫二是一个被冰覆盖的卫星。旅行者号显示土卫二直径约为500公里，而且其表面几乎能反射百分之百的阳光。旅行者2号则发现：尽管该卫星体积不大，但是在其表面既存在古老的撞击坑构造，又存在较为年轻的、地质活动所造成的扭曲地形构造——其中一些地区的地质年代甚至只有1亿年。"
+        },
+        "s6-3_0": {
+            "en": "Tethys, also known as \"Saturn III\", is a moon of Saturn. It was discovered by Italian scientist Giovanni Domenico Cassini on March 21, 1684, and named after Tethys, a Titan in Greek mythology.",
+            "cn": "土卫三又称为“特堤斯”（Tethys），是一颗土星的卫星，由意大利科学家乔瓦尼·多梅尼科·卡西尼在1684年3月21日发现，并根据希腊神话泰坦的特堤斯来命名。"
+        },
+        "s6-3_1": {
+            "en": "Made of ice, similar to Saturn's satellites V and IV, Tethys has a density of 0.97g/cm3. Its surface has been severely impacted by celestial bodies and has many ice fractures. Tethys is one of the bodies with the highest albedos in the solar system, with a reflectance as high as 1.229. Tethys also boasts two different types of terrains, one consisting of many pockmarks, and the other composed of dark volcanic zones.",
+            "cn": "土卫三由冰所构成，类似土卫五与土卫四，其密度为0.97g/cm3。其表面受到天体严重的撞击，并拥有许多冰裂缝。土卫三是太阳系反射率最高的天体之一，反射率高达到1.229。土卫三还拥有着2种不同的地形，其中一种是由许多坑洞所构成的，而另一种地形则是黑暗的火山带所组成的。"
+        },
+        "s6-3_2": {
+            "en": "The second major feature of Tethys is the enormous Ithaca Chasma, which is 100 kilometers wide and 3 to 5 kilometers deep. It stretches 2,000 kilometers long, which is about 3/4 of the circumference of Tethys.",
+            "cn": "土卫三的第2个主要特征是巨大的伊萨卡峡谷（Ithaca Chasma），它宽100公里，深3至5公里。它延伸了2,000公里长，大约是土卫三圆周长的3/4。"
+        },
+        "s6-4_0": {
+            "en": "Dione, also known as Saturn IV, is a moon orbiting Saturn. It was discovered in 1684 by Giovanni Domenico Cassini and named after the Titaness in Greek mythology. The International Astronomical Union suggests that, like Saturn II and Saturn VI, Dione may also have a subsurface ocean.",
+            "cn": "土卫四又称为“狄俄涅”，是环绕土星运行的一颗卫星，它在1684年由乔瓦尼·多梅尼科·卡西尼发现，并以希腊神话中的泰坦巨人命名。国际天文协会将它按照如同土卫二和土卫六，土卫四内部也可能存在一层地下海洋。"
+        },
+        "s6-4_1": {
+            "en": "Primarily composed of ice, Dione is the third densest among Saturn's moons (Saturn II and Saturn VI rank first and second), implying that its interior must contain a substantial amount of silicate rock. The front of Dione has many impact craters and is relatively bright, while its back is completely different. The back side is darker, with bright, fine stripes covering the impact craters, which are speculated to be cliffs of ice.",
+            "cn": "土卫四主要由冰组成，不过它是土星卫星中密度第三高的（土卫二和土卫六居第一和第二位），因此它的内部必须含有相当多的硅酸盐岩石。土卫四的正面有比较多的撞击坑，而且比较亮，而它的反面则完全不同，这一面比较暗，明亮的、细小的条纹遮盖了上面的撞击坑，这些条纹估计是冰的悬崖。"
+        },
+        "s6-5_0": {
+            "en": "Rhea, also known as Saturn V, is the second-largest moon orbiting Saturn and the ninth-largest moon in the solar system. It was discovered in 1672 by the French astronomer Giovanni Domenico Cassini and named after Rhea, one of the twelve Titans and the mother of the gods in Greek mythology.",
+            "cn": "土卫五又称为“瑞亚”，是环绕土星运行的第二大卫星，并为太阳系中第九大的卫星。它由法国天文学家乔瓦尼·多梅尼科·卡西尼于1672年所发现，并以希腊神话中十二泰坦巨神之一瑞亚（众神之母）命名。"
+        },
+        "s6-5_1": {
+            "en": "Rhea shares some characteristics with Dione, suggesting they may have similar compositions and histories. The temperature in Rhea's sunlit areas is about 99 Kelvin (-174 degrees Celsius), while the temperature in shaded areas ranges between -200 and -220 degrees Celsius.",
+            "cn": "土卫五的特征有些类似土卫四，这显示它们可能有类似组成与历史。土卫五受到日照地区的温度为开氏99度（摄氏-174度），而阴影地区的温度则介于摄氏-200度与摄氏-220度之间。"
+        },
+        "s6-5_2": {
+            "en": "Rhea's surface has distinct craters and bright, subtle features. Its surface can be divided into two different geographical areas based on crater density. The first area includes craters with diameters greater than 40 kilometers, while the second area is the opposite and is located in polar and equatorial regions. This also indicates that large-scale reorganization events occurred during Rhea's formation process.",
+            "cn": "土卫五的表面有明显的坑洞与明亮的细微特征。它的表面根据坑洞密度可以被分成2个不同的地理区域，第一个地区包括直径在40公里以上的坑洞，而第二个地区则相反，并位在极区与赤道地区。这也显示在土卫五形成的过程中曾经发生大规模的重组事件。"
+        },
+        "s6-6_0": {
+            "en": "Titan, also known as Saturn VI, is the largest moon orbiting Saturn and the second-largest moon in the solar system (only smaller than Jupiter's largest moon, Ganymede), with a volume even larger than the planet Mercury.",
+            "cn": "土卫六又称为“泰坦”（Titan），是环绕土星的卫星中最大的一个，也是太阳系第二大的卫星（仅次于木星最大的卫星木卫三），体积甚至比行星水星还大。"
+        },
+        "s6-6_1": {
+            "en": "It was discovered on March 25, 1655, by Dutch physicist, astronomer, and mathematician Christiaan Huygens, and was named after the Titans in Greek mythology (the collective name for Saturn and his siblings). It was the first moon discovered in the solar system after Jupiter's Galilean moons. As it was the first moon in the solar system discovered to have a thick atmosphere, there is high suspicion of the existence of life, with scientists speculating that the methane in the atmosphere could be a basis for life. Titan can be seen as a time machine, helping us understand the initial conditions of Earth and unravel the mystery of how Earth's life was born (although its mass is not as large as Mercury's).",
+            "cn": "荷兰物理学家、天文学家和数学家克里斯蒂安·惠更斯在1655年3月25日发现它，后以希腊神话中的泰坦巨人命名（萨图恩和他的兄弟姊妹们的统称），也是在太阳系内继木星伽利略卫星后发现的第一颗卫星。由于它是太阳系第一颗被发现拥有浓厚大气层的卫星，因此被高度怀疑有生命体的存在，科学家也推测大气中的甲烷可能是生命体的基础。土卫六可以被视为一个时光机器，有助我们了解地球最初期的情况，揭开地球生物如何诞生之谜。（虽然质量没有水星大）。"
+        },
+        "s6-6_2": {
+            "en": "Observations made by the Cassini spacecraft in 2004 indicate that Titan is a \"super rotator,\" like Venus, with its atmospheric rotation speed far exceeding that of its surface.",
+            "cn": "卡西尼号在2004年对其进行的观测表明，土卫六是一个“超级旋转体”，就像金星一样，其大气层旋转速度远快于表面。"
+        },
+        "s6-7_0": {
+            "en": "Hyperion, also known as Saturn VII, is a small moon orbiting Saturn.",
+            "cn": "土卫七又称为海柏利昂，是环绕土星运行的一颗小卫星。"
+        },
+        "s6-7_1": {
+            "en": "In 1848, American astronomer George Bond and Britain's William Lassell independently discovered Hyperion, which is 1,482,000 kilometers from Saturn. It appears like a fragment of a larger body, with a surface that is mysteriously sponge-like. It is currently the largest non-spherical celestial body discovered in the solar system, and one of the celestial bodies in the solar system with an irregular rotation. It orbits Saturn every 21.3 days.",
+            "cn": "1848年美国天文学家乔治·邦德和英国的威廉·拉塞尔各自独立发现土卫七，距土星1482000公里，像大星体的碎片，表面不知为何有如海绵，是目前所发现太阳系中最大的一颗非球形天体，也是太阳系中，自转不规则的星体之一，每21.3天绕土星旋转一周。"
+        },
+        "s6-8_0": {
+            "en": "Iapetus, also known as Saturn VIII, is the third-largest moon of Saturn and the 11th largest moon in the solar system. It was discovered by Giovanni Domenico Cassini in 1671 and named after one of the Titan giants, the brother of Saturn in Greek mythology. Iapetus is renowned for the significant color difference between its two hemispheres, and recent discoveries by the Cassini spacecraft have revealed other unusual features of the moon, such as an equatorial ridge that circles half the globe.",
+            "cn": "土卫八又称为“伊阿珀托斯”，是土星的第3大卫星，同时也是太阳系中的第11大卫星，由乔瓦尼·多梅尼科·卡西尼于1671年发现，并以希腊神话中萨图恩的兄弟、泰坦巨人之一命名。土卫八以其两半球面巨大的颜色差异而著称，而卡西尼号最近的发现则揭示了该卫星其他多处不寻常的特征，如其拥有一个环绕球体半圈的赤道脊。"
+        },
+        "s6-8_1": {
+            "en": "Unlike most moons, Iapetus is not spherical or ellipsoidal in overall shape. Its equatorial region protrudes, while the polar regions are recessed. Meanwhile, the unique ridges in its equatorial region are astonishingly high, so much so that these topographical changes to the moon's shape can be observed from afar. These features make Iapetus appear more walnut-shaped.",
+            "cn": "不同于大部分的卫星，土卫八的整体外形并非球形或椭球形，它的赤道部分凸出，而两极地区凹陷；同时其赤道地区独特的山脊高度惊人，甚至在远处观测都能发现这种地形改变了这颗卫星的形状。这些特征使得土卫八看起来更像核桃形的。"
+        },
+        "s7-1_0": {
+            "en": "Ariel, one of Uranus's moons, was discovered along with Umbriel by William Lassell on October 24, 1851, and named after the sprite Ariel from Shakespeare's \"The Tempest\".",
+            "cn": "天卫一由威廉·拉塞尔在1851年10月24日和天卫二一起被发现，命名来自于莎士比亚的作品《暴风雨》中精灵艾瑞尔。"
+        },
+        "s7-1_1": {
+            "en": "Approximately 70% of Ariel is composed of ice (combined water ice and dry ice, possibly methane ice) and the remaining 30% is silicate. The largest and oldest geologic feature observed on Ariel by Voyager 2 is a volcanic plain near the south pole.",
+            "cn": "天卫一大约有70%是由冰（水冰与二氧化碳冰，可能也有甲烷冰）所构成的，而剩下30%则是硅酸盐。旅行者二号观测到天卫一上最大及最古老的地质特征是靠近南极的火山平原。"
+        },
+        "s7-2_0": {
+            "en": "Umbriel, named after a character in Alexander Pope's \"The Rape of the Lock\", was discovered simultaneously with Ariel by William Lassell on October 24, 1851.",
+            "cn": "天卫二以亚历山大·蒲柏的作品《秀发劫》里的角色乌姆柏里厄尔命名，它与天卫一同时由威廉·拉塞尔在1851年10月24日发现。"
+        },
+        "s7-2_1": {
+            "en": "Umbriel's diameter is 10 kilometers larger than Ariel's, but its density is the same. It is primarily composed of ice and rock, with ice making up the majority of Umbriel's surface, and its mantle and core are likely made up of ice and rock, respectively. Umbriel is the darkest of all Uranus' moons, with a reflectivity of only 18%, and its surface is marked by numerous canyons. There may have been intense crustal changes within its interior.",
+            "cn": "天卫二的直径比天卫一大10公里，但密度相同。天卫二主要由冰和岩石组成，其中冰占天卫二表面的多数，而它的地幔和核心可能分别由冰和岩石组成。天卫二是天王星所有卫星中最暗的，反射率只有18％，表面有多处峡谷，内部可能有过剧烈的地壳变动事件。"
+        },
+        "s7-3_0": {
+            "en": "Titania, the largest moon of Uranus and the eighth largest in the solar system, was discovered by William Herschel in 1787 and named after Titania, the fairy queen from Shakespeare's \"A Midsummer Night's Dream\".",
+            "cn": "天卫三是天王星最大的卫星，也是太阳系内第八大的卫星。1787年由威廉·赫歇尔发现，并以莎士比亚的《仲夏夜之梦》中的妖精王后提坦尼亚命名。"
+        },
+        "s7-3_1": {
+            "en": "Its orbit lies within Uranus' internal magnetic layer and it is composed of roughly equal portions of ice and rock. It may be divided into a rocky core and a frigid mantle, with a layer of liquid water possibly existing at the core-mantle boundary. Its surface is relatively dark, slightly reddish in color, and covered with volcanic ash.",
+            "cn": "它的轨道位于天王星的内部磁层，由大约等量的冰和岩石组成，可能分为岩石核心和冰冷的地幔，在核幔边界处可能存在一层液态水。其表面相对较暗，颜色略带红色，覆满了火山灰。"
+        },
+        "s7-4_0": {
+            "en": "Oberon, Uranus's most distant major moon, ranks second among Uranus's moons both in terms of volume and mass, and it is also the ninth largest moon in the solar system by mass. This moon was first observed by British astronomer William Herschel in 1787. The name Oberon is derived from Shakespeare's \"A Midsummer Night's Dream\" and European folklore, named after Oberon, the fairy king.",
+            "cn": "天卫四是距离天王星最远的大卫星，其体积和质量在天王星所有卫星中均位列次席，同时也是太阳系质量第九大的卫星。英国天文学家威廉·赫歇尔在1787年首次观测到该卫星。名称奥伯隆来自于莎士比亚的《仲夏夜之梦》及欧洲民间传说中的妖精之王奥伯隆。"
+        },
+        "s7-4_1": {
+            "en": "Oberon is composed of nearly equal amounts of water ice and rock, with its interior possibly differentiating into a rocky core and icy mantle. Furthermore, there may be a layer of liquid water between the core and mantle. Its surface is dark red, primarily shaped by the impact of asteroids and comets.",
+            "cn": "天卫四由近乎等量的冰体水和岩石构成，其内部可能分化出岩石内核及冰质地幔。此外，在内核和地幔之间可能还存在着一层液态水,表面呈暗红色，其主要地形是小行星和彗星撞击后所形成的。"
+        },
+        "s7-5_0": {
+            "en": "Miranda, the smallest and innermost of Uranus's five spherical moons, was discovered on February 16, 1948, by Gerard Kuiper at the McDonald Observatory in Texas, USA. It was named after Miranda, the daughter of the protagonist Prospero in Shakespeare's play \"The Tempest\".",
+            "cn": "天卫五是天王星五颗球形卫星中最小和最内侧的一颗。由杰拉德·古柏（柯伊伯）在1948年2月16日在美国德州的麦克唐纳天文台发现的，并以莎士比亚的歌剧《暴风雪》中主角普洛斯彼罗的女儿米兰达命名。"
+        },
+        "s7-5_1": {
+            "en": "Like the other major moons of Uranus, Miranda's orbit is close to the planet's equatorial plane. However, since Uranus orbits the Sun on its side, Miranda's orbit is almost perpendicular to the ecliptic, and it experiences the same extreme climactic cycles as Uranus.",
+            "cn": "像天王星的其它大卫星一样，米兰达的轨道靠近其行星的赤道面。由于天王星是侧躺的绕着太阳运行，因此米兰达的轨道几乎垂直于黄道，并且与天王星一样有着相同的极端气候周期。"
+        },
+        "s7-15_0": {
+            "en": "Puck, or Uranus XV, was discovered in December 1985 by Voyager 2. The name comes from the mischievous sprite Puck in Celtic mythology, who, in Shakespeare's \"A Midsummer Night's Dream\", could travel the world with fairies in a single night.",
+            "cn": "天卫十五于1985年12月被旅行者2号发现，名称来自凯尔特神话中的淘气精灵波克（在莎士比亚的《仲夏夜之梦》中，她可以在一夜之间和仙女游遍全球）。"
+        },
+        "s7-15_1": {
+            "en": "Puck orbits between Uranus's rings and the major moon Miranda. It is a near-spherical body with a diameter of approximately 162 kilometers, characterized by a large, dark pit on its surface that displays spectral indications of water ice. Puck is the largest of Uranus's small inner moons and is a mid-sized satellite.",
+            "cn": "天卫十五位于天王星环和大卫星米兰达之间，是一颗直径大约162公里，形状接近球形的天体，表面有一个大且黑暗的坑穴，其中的光谱呈现水冰的迹象。天卫十五是天王星最大的小内侧卫星，是中等大小的卫星。"
+        },
+        "s8-1_0": {
+            "en": "Triton is Neptune's largest natural satellite and the only one massive enough to have achieved hydrostatic equilibrium. It is also the seventh-largest moon in our solar system and the only large satellite with a retrograde orbit (orbiting opposite to the planet's rotation). Due to its retrograde orbit and its similar composition and structure to Pluto, it is generally believed to be a dwarf planet captured from the Kuiper Belt.",
+            "cn": "海卫一是海王星最大的天然卫星，也是海王星中唯一一颗质量足以达到流体静力平衡的卫星。海卫一也是太阳系中的第七大卫星，唯一具有逆行轨道的大型卫星（轨道与母行星自转方向相反），由于其轨道逆行，成分、结构又皆与冥王星相似，一般认为它可能是一颗从柯伊伯带捕获的矮行星。"
+        },
+        "s8-1_1": {
+            "en": "Its surface is primarily frozen nitrogen, composed of a crust of water ice, a cold mantel, and an abundant core of rock and metal, making it one of the coldest bodies in the solar system. Triton was named after the Greek sea god.",
+            "cn": "其表面主要是冰冻的氮，由水冰壳、冰冷的地幔以及大量的岩石和金属核心所构成，是太阳系中最冷的天体之一。其特里同的命名源于希腊海神。"
+        },
+        "s8-8_0": {
+            "en": "Proteus, or Neptune VIII, is the second largest satellite orbiting Neptune, and Neptune's largest inner moon. Its size is near the limit for irregular bodies.",
+            "cn": "海卫八是环绕海王星运行的第二大的卫星，也是海王星的最大内卫星，它的大小已经接近不规则星体的极限。"
+        },
+        "s8-8_1": {
+            "en": "Proteus is one of the darkest objects in the solar system, as dark as soot, and it was discovered from images taken by Voyager 2 during its Neptune flyby in 1989. Its name, Proteus, is derived from the shape-shifting sea god in Greek mythology.",
+            "cn": "海卫八是已知太阳系内最暗的天体之一，它像煤烟那么黑，由旅行者2号在1989年飞经海王星所摄取的图像而发现。其名称普罗透斯源于希腊神话中会变形的海神。"
+        },
+        "s9-1_0": {
+            "en": "Charon, or Pluto I, is the largest of the five known natural satellites of Pluto, with an average radius of 606 kilometers. Its name comes from Charon, the ferryman of the dead in Greek mythology, who is closely associated with the god Hades (also known as Pluto in Roman mythology).",
+            "cn": "冥卫一是冥王星其已知五颗自然卫星中最大的一颗，平均半径为606公里。命名来自于希腊神话中死者的摆渡卡戎，与冥王哈迪斯（在罗马神话中称普鲁托）紧密联系在一起的神祇。"
+        },
+        "s9-1_1": {
+            "en": "Charon is also the sixth-largest trans-Neptunian object known, only smaller than Pluto, Eris, Haumea, Quaoar, and Makemake. It was discovered in 1978 by James Christy. Its surface features many impact craters and icebergs.",
+            "cn": "冥卫一也是已知的第六大海王星外天体，仅次于冥王星、阋神星、妊神星、鸟神星和共工星。它于1978年由詹姆斯·克里斯蒂发现，的表面有许多撞击坑和冰山。"
+        },
+        "d1_0": {
+            "en": "Ceres, asteroid number 1, is the brightest object in the main asteroid belt between the orbits of Mars and Jupiter. Its diameter is approximately 945 kilometers, making it the largest asteroid within Neptune's orbit, ranking 35th in the list of solar system object sizes. It is the only object marked as a dwarf planet within Neptune's orbit, and also the only known object in the main asteroid belt to have achieved hydrostatic equilibrium. Ceres is composed of rock and ice, and it is estimated that its mass accounts for one third of the entire main asteroid belt. Due to its small volume, Ceres is rather dim, and it is difficult to observe Ceres on Earth without extremely dark night conditions.",
+            "cn": "谷神星，小行星序号1，是火星和木星轨道之间的主小行星带中最亮的天体。它的直径大约是945千米，是海王星轨道以内最大的小行星，在太阳系天体大小列表排名第35，是在海王星轨道内唯一标示为矮行星的天体，也是主小行星带已知唯一自身达到流体静力平衡的天体。谷神星由岩石和冰组成，估计它的质量占整个主小行星带的三分之一。谷神星因其体积较小较为黯淡，若无极度昏暗的夜晚条件地球上也很难通过肉眼观察到谷神星。"
+        },
+        "d1_1": {
+            "en": "On January 1, 1801, the Italian Giuseppe Piazzi first discovered Ceres in Palermo, and named it after Demeter(Ceres), the Greek goddess of agriculture, grain, and maternal love (also one of the twelve main gods of Olympus). Ceres was initially considered a planet, but as more and more small objects were discovered on similar orbits, it was reclassified as an asteroid in the 1850s.",
+            "cn": "1801年1月1日意大利人朱塞普·皮亚齐在巴勒莫首先发现了谷神星，并以希腊神话中司掌农业、谷物和母性之爱的地母神得墨忒耳（刻瑞斯）命名（也是奥林匹斯十二主神之一）。最初将谷神星当成行星，但在相似的轨道上发现越来越多小天体，其在1850年代重新归类为小行星。"
+        },
+        "d1_2": {
+            "en": "Gravitational data shows that there is differentiation within Ceres, including rock, core, and ice mantle, and there may be an internal ocean of liquid water beneath the ice layer.",
+            "cn": "引力数据显示谷神星内部存在区分，分别为岩石、核和冰的地幔，冰层之下可能存在液态水的内部海洋。"
+        },
+        "d2_0": {
+            "en": "Pluto, asteroid number 134340, is a dwarf planet in the Kuiper belt of the solar system, named after the Roman god of the underworld. Pluto is the first discovered object in the Kuiper belt and is also the largest by volume and the second largest by mass among the known dwarf planets in the solar system. Among the objects directly orbiting the sun, Pluto ranks ninth in volume and tenth in mass.",
+            "cn": "冥王星，小行星序号134340，是太阳系柯伊伯带中的矮行星，以罗马神话中的冥王，阴间的主宰命名。冥王星是第一颗被发现的柯伊伯带天体，也是太阳系内已知体积最大、质量第二大的矮行星。在直接围绕太阳运行的天体中，冥王星体积排名第九，质量排名第十。"
+        },
+        "d2_1": {
+            "en": "Pluto is the largest object beyond Neptune, with its mass second only to Eris in the scattered disc. Like other Kuiper belt objects, Pluto is primarily composed of rock and ice. Compared to the moon, Pluto has only one-sixth of the moon's mass and one-third of its volume. Pluto's orbit has a high eccentricity and inclination, with a perihelion of 30 astronomical units (4.4 billion kilometers) and an aphelion of 49 astronomical units (7.4 billion kilometers). As a result, Pluto periodically enters the inside of Neptune's orbit. Neptune and Pluto do not collide due to their mutual orbital resonance.",
+            "cn": "冥王星是体积最大的海王星外天体，其质量仅次于位于离散盘中的阋神星。与其他柯伊伯带天体一样，冥王星主要由岩石和冰组成。相较月球，冥王星仅有月球质量的六分之一、月球体积的三分之一。冥王星的轨道离心率及倾角皆较高，近日点为30天文单位（44亿公里），远日点为49天文单位（74亿公里）。冥王星因此周期性进入海王星轨道内侧。海王星与冥王星因相互的轨道共振而不会碰撞。"
+        },
+        "d2_2": {
+            "en": "Clyde Tombaugh discovered Pluto in 1930 and considered it the ninth planet. After 1992, the discovery of some ice bodies in the Kuiper belt with masses comparable to Pluto challenged Pluto's planetary status. Eris, discovered in 2005, even has 27% more mass than Pluto, prompting the International Astronomical Union (IAU) to formally define the concept of a planet the following year. The new definition meant that Pluto was no longer listed as a planet, but was classified as a dwarf planet and a plutoid.",
+            "cn": "1930年克莱德·汤博发现冥王星，并将其视为第九大行星。1992年后在柯伊伯带发现的一些质量与冥王星相若的冰制天体挑战了冥王星的行星地位，2005年发现的阋神星质量甚至比冥王星质量多出27%，国际天文联合会（IAU）因此在翌年正式定义行星概念。新定义使冥王星不再被列为一颗行星，而是归类为矮行星以及类冥天体。"
+        },
+        "d3_0": {
+            "en": "Haumea is a dwarf planet in the Kuiper belt, officially known as 136108 Haumea. Haumea is the third largest dwarf planet in the solar system, with a mass one-third that of Pluto.",
+            "cn": "妊神星是柯伊伯带的一颗矮行星，正式名称为136108 Haumea。妊神星是太阳系的第三大矮行星，它的质量是冥王星质量的三分之一。"
+        },
+        "d3_1": {
+            "en": "In 2004, a team led by Michael E. Brown from the California Institute of Technology discovered this celestial body at the Palomar Observatory in the United States. On September 17, 2008, the International Astronomical Union (IAU) designated this celestial body as a dwarf planet and named it after Haumea, the Hawaiian goddess of fertility.",
+            "cn": "2004年，迈克尔·E·布朗领导的加州理工学院团队在美国帕洛玛山天文台发现了该天体。2008年9月17日，国际天文联合会（IAU）将这颗天体定为矮行星，并以夏威夷生育之神哈乌美亚为其命名。"
+        },
+        "d3_2": {
+            "en": "Among all known dwarf planets, Haumea has a unique extreme deformation. Although its shape has not been directly observed, results calculated from the light curve suggest that Haumea is ellipsoidal, with its major axis twice the length of its minor axis. Despite this, it is estimated that its own gravity is still sufficient to maintain hydrostatic equilibrium, thus meeting the definition of a dwarf planet. Astronomers believe that Haumea's elongated shape, rare high-speed rotation, high density, and high albedo (due to its crystalline water ice surface) are the result of a super-collision.",
+            "cn": "在所有的已知矮行星中，妊神星具有独特的极度形变。尽管人们尚未直接观测到它的形状，但由光变曲线计算的结果表明，妊神星呈椭球形，其长半轴是短半轴的两倍。尽管如此，据推算其自身重力仍足以维持流体静力平衡，因此符合矮行星的定义。天文学家认为，妊神星之所以具备形状伸长、罕见的高速自转、高密度和高反照率（因其结晶水冰的表面）这些特点，是超级碰撞的结果。"
+        },
+        "d4_0": {
+            "en": "Makemake, officially known as 136472 Makemake, is the fourth largest known dwarf planet in the solar system and one of the two largest in the classical Kuiper belt.",
+            "cn": "鸟神星，正式名称为136472 Makemake，是太阳系内已知的第四大矮行星，亦是经典柯伊伯带天体中最大的两颗之一。"
+        },
+        "d4_1": {
+            "en": "The diameter of Makemake is about three-quarters that of Pluto, and it has one moon. The average temperature of Makemake is extremely low (about -230 °C), which means its surface is covered with methane and ethane, and there may also be solid nitrogen.",
+            "cn": "鸟神星的直径大约是冥王星的四分之三，有一颗卫星。鸟神星的平均温度极低（约-230 °C），这意味着它的表面覆盖着甲烷与乙烷，并可能还存在固态氮。"
+        },
+        "d4_2": {
+            "en": "Makemake was discovered on March 31, 2005, by a team led by Michael E. Brown. To be consistent with the International Astronomical Union's (IAU) rules for naming classical Kuiper belt objects, Makemake was named after the creation deity Makemake (the creator of humanity and god of fertility in the mythology of the Rapa Nui, the native people of Easter Island).",
+            "cn": "鸟神星是由迈克尔·E·布朗领导的团队在2005年3月31日发现的，为了与国际天文联合会（IAU）对经典柯伊伯带天体命名的规则相一致，鸟神星以创造之神马奇马奇（复活节岛拉帕努伊族原住民神话中的人类创造者与生殖之神）的名字来命名。"
+        },
+        "d4_3": {
+            "en": "On June 11, 2008, the IAU included Makemake in the list of candidates for plutoids. Plutoids are a specific classification for dwarf planets beyond Neptune's orbit, and at that time only Pluto and Eris belonged to this classification. In July 2008, Makemake was officially listed as a plutoid.",
+            "cn": "2008年6月11日，国际天文联合会将鸟神星列入类冥天体的候选者名单内。类冥天体是海王星轨道外的矮行星的专属分类，当时只有冥王星和阋神星属于这个分类。2008年7月，鸟神星正式被列为类冥天体。"
+        },
+        "d5_0": {
+            "en": "Eris, asteroid number 136199 Eris, is the second largest known dwarf planet in the solar system and ranks ninth in mass among all bodies orbiting the Sun directly.",
+            "cn": "阋神星，小行星序号136199 Eris，是现已知太阳系中第二大的矮行星，在所有直接围绕太阳运行的天体中质量排名第九。"
+        },
+        "d5_1": {
+            "en": "Its estimated diameter is about 2326±12 kilometers, about 27% heavier than Pluto (but Pluto has a slightly larger volume), and its mass is about 0.27% of the Earth's mass. It was discovered on January 5, 2005, by Michael Brown, Chad Trujillo, and David Rabinowitz from a stack of photos taken on October 21, 2003, and announced on July 29, 2005.",
+            "cn": "它估测直径约为2326±12公里，比冥王星重约27%（但冥王星的体积更大一些），质量约为地球质量的0.27%。它由迈克尔·布朗、乍德·特鲁希略和大卫·拉比诺维茨在2005年1月5日，从一堆于2003年10月21日拍摄的相片中发现，并在2005年7月29日公布。"
+        },
+        "d5_2": {
+            "en": "Eris has a highly inclined orbit with a revolution period of 557 years, and it is classified as a scattered disc object (a celestial body deviating from the plane of the Earth's orbit). At the \"26th International Astronomical Congress\" in August 2006, Eris was included in the list of dwarf planets, assigned the asteroid number 136199, and named after Eris, the goddess of discord in Greek mythology. Because Eris appears to be larger than Pluto, its discoverers and NASA initially referred to it as the tenth largest planet in the solar system.",
+            "cn": "阋神星的轨道极为倾斜，公转周期为557年，它被分类为黄道离散天体（偏离地球轨道平面的星体）。在2006年8月之“第26届国际天文学大会”上，把阋神星划入矮行星之列，赋与小行星编号136199号，并以希腊神话中的阋神（不和女神）厄里斯命名。因为阋神星看起来比冥王星要大，所以一开始它的发现者和NASA（美国国家太空总署） 把其称之为太阳系的第十大行星。"
+        },
+        "m1_0": {
+            "en": "Pallas (Asteroid No.2) is the first asteroid discovered by humans after Ceres (the only dwarf planet in the asteroid belt). Its estimated mass is 7% of the asteroid belt, with a diameter of 544 kilometers, slightly larger than Vesta, but its mass is 10-30% lighter than Vesta. Therefore, Pallas is the second heaviest asteroid in the asteroid belt and may also be the largest irregular celestial body in the solar system.",
+            "cn": "智神星（小行星编号2）是人类继谷神星（小行星带中唯一的矮行星）后所发现的第一颗小行星。估计质量是小行星带的7%，直径为544千米，比灶神星稍大一些，但是其质量却比灶神星轻10–30%，所以智神星是小行星带中第二重的小行星，也可能是太阳系中最大的不规则天体。"
+        },
+        "m1_1": {
+            "en": "Pallas is named after Pallas, the daughter of the Greek sea god Triton, also known as Athena. Its surface appears to be composed of silicates. Pallas has an unusually high orbital inclination (up to 34.8°) and high eccentricity, similar to Pluto, making it difficult for spacecraft to visit Pallas.",
+            "cn": "智神星是以希腊神话海神特里同的女儿帕拉斯（即雅典娜的别称）命名，它的表面似乎由硅酸盐组成。智神星有异常高的轨道倾角（高达34.8°）、高离心率，类似冥王星，所以太空船很难前往智神星拜访。"
+        },
+        "m2_0": {
+            "en": "Juno (Asteroid No.3) is the third asteroid discovered by humans and one of the largest asteroids in the asteroid belt. It is an S-type asteroid composed of heavier rock. It was discovered by German astronomer Karl Ludwig Harding using a regular 2-inch aperture telescope on September 1, 1804, and named after Juno, the highest-ranking goddess of marriage in Roman mythology.",
+            "cn": "婚神星（小行星编号3）是人类发现的第三颗小行星，也是小行星带中最大的小行星之一，是由较重的石质组成的S-型小行星。它在1804年9月1日被德国天文学家卡尔·路德维希·哈丁以一架普通的2英寸口径望远镜发现的，以罗马神话中位阶最高的婚姻之神朱诺来命名。"
+        },
+        "m2_1": {
+            "en": "Spectral studies show that the surface of Juno contains components of chondritic meteorites, as well as iron silicates found in ordinary stone meteorites, such as olivine and pyroxene, which may be the source of chondritic meteorites. On October 2, 2001, at local noon, the measured surface maximum temperature was about 293K, which can be converted to a temperature of 301K (28°C) at the perihelion position in heliocentric coordinates.",
+            "cn": "光谱研究显示婚神星表面含球粒陨石的成分，以及普通的石陨石中都有的含铁硅酸盐，像是橄榄石和辉石等，可能是球粒陨石的来源。在2001年10月2日于日正当中时，测得的表面最高温度约为293K，换算可得在日心座标的近日点位置时温度可以达到301K（28℃）。"
+        },
+        "m3_0": {
+            "en": "Vesta (Asteroid number 4) is one of the largest bodies in the main asteroid belt, with an average diameter of 525 kilometers. It was discovered by Heinrich Olbers on March 29, 1807, and named after Vesta, the goddess of home and hearth in Roman mythology, translated into Chinese as the Kitchen God in Chinese mythology. Vesta is the largest main belt asteroid in mass after the dwarf planet Ceres, accounting for 9% of the total mass of the main asteroid belt. Although it has a larger mass than Pallas, its volume is smaller, making it the second largest asteroid in volume.",
+            "cn": "灶神星（小行星编号4）为主小行星带中体积最大的天体之一，平均直径525千米。它是海因里希·奥伯斯在1807年3月29日发现，以罗马神话中家和壁炉的女神Vesta命名，中文翻译为中国神话中的灶神。灶神星是继矮行星谷神星之后，质量最大的主带小行星，占有主小行星带总质量的9%。虽然质量比智神星多，但体积却比较小，是体积第二大的小行星。"
+        },
+        "m3_1": {
+            "en": "Vesta is the brightest asteroid visible from Earth. Its farthest distance from the sun is only a little farther than Ceres' closest distance, but Vesta's orbit is entirely within Ceres' orbit. NASA's Dawn spacecraft entered orbit around Vesta from July 16, 2011, to September 5, 2012, conducting nearly a year of exploration before heading to Ceres.",
+            "cn": "灶神星是从地球可以看见的最亮的小行星，它距离太阳最远时的距离只比谷神星最近的距离远了一点，不过灶神星的轨道完全都在谷神星的轨道之内。NASA的黎明号航天器在2011年7月16日至2012年9月5日进入环绕灶神星的轨道，进行了将近一年的探测，然后前往谷神星。"
+        },
+        "m4_0": {
+            "en": "Varuna is a large Kuiper Belt object, officially named 20000 Varuna. It was discovered by American astronomer Robert McMillan in 2000 in Arizona, USA, and is one of the dwarf planet candidates.",
+            "cn": "伐楼拿是一颗巨大的柯伊伯带天体，正式名称是：20000 Varuna，由美国天文学家麦克米伦于2000年在美国亚利桑那州发现，是矮行星的候选者之一。"
+        },
+        "m4_1": {
+            "en": "Varuna is the god of the sky, rain, and celestial ocean in Indian mythology, and he also governs laws and the underworld. Little is known about its detailed information at present, and it can only be inferred from astronomical telescopes that its diameter is about 1060 kilometers.",
+            "cn": "伐楼拿是印度神话中天空，雨水及天海之神，他亦是掌管法规与阴间的神。关于其详细消息现在知道得很少，只能从天文望远镜中推测其直径约为1060公里。"
+        },
+        "m5_0": {
+            "en": "xion is a Kuiper belt object discovered on May 22, 2001, with the asteroid number 28978. Its orbital resonance with Neptune is 3:2, so it is classified as a Plutino. Although the International Astronomical Union (IAU) believes that the existing data cannot determine it as a dwarf planet, this celestial body is likely to be recognized as a Plutino dwarf planet in the future.",
+            "cn": "伊克西翁是一柯伊伯带天体，于2001年5月22日被发现，小行星编号为28978。它与海王星的轨道共振为3:2，因此被分类为冥族小天体。虽然国际天文学联合会（IAU）认为现有的数据未能确定其为矮行星，但该天体将来很有可能被认定为类冥矮行星。"
+        },
+        "m5_1": {
+            "en": "This celestial body is named after Ixion, the arrogant king of the Lapiths in Greek mythology. Its diameter is about 650 kilometers, making it the fifth largest Plutino. It appears moderately red in visible light and has a surface made of a mixture of tholins and water ice.",
+            "cn": "该天体以希腊神话中狂妄的拉皮斯人国王伊克西翁来命名。它的直径约为650公里，是第五大的冥族小天体。它在可见光下呈中度红色，并具有由托林和水冰混合物制成的表面。"
+        },
+        "m6_0": {
+            "en": "Quaoar is a traditional Kuiper belt object and a candidate dwarf planet in the Kuiper belt. According to astronomers' estimates, Quaoar has a diameter of about 1110 kilometers, half that of Pluto. On June 6, 2002, American astronomers Brown and Trujillo discovered this celestial body at the Palomar Mountain Observatory. Signs of water ice have been found on Quaoar, indicating that it may have cryovolcanic activity.",
+            "cn": "创神星是一颗传统柯伊伯带天体，亦是柯伊伯带的候选矮行星。根据天文学家估计，创神星直径大约为1110公里，是冥王星的一半。2002年6月6日，美国天文学家布朗和特鲁希略于帕洛马山天文台发现这个天体。现时已经发现创神星上有水冰的迹象，表示其可能有冰火山活动。"
+        },
+        "m6_1": {
+            "en": "Quaoar and its moon are named after mythological figures from the Tongva tribe of Native Americans in Southern California. Quaoar is the creation god of the Tongva tribe, and Weywot (Quaoar I) is his son.",
+            "cn": "创神星及其卫星都是以位于南加州的美洲原住民通格瓦部族的神话人物命名。夸欧尔是通格瓦族的创世之神，维沃特（创卫一）则是他的儿子。"
+        },
+        "m7_0": {
+            "en": "Orcus is a celestial body in the Kuiper belt, temporarily numbered as 2004 DW when it was discovered. It is a typical Plutino (having a 2:3 orbital resonance with Neptune), with an orbit shape similar to Pluto's (both of their perihelia are above the ecliptic), only pointing in different directions. However, having the same resonance with Neptune makes it unnaturally always in the phase opposite to Pluto; so Orcus is sometimes described as the anti-Pluto.",
+            "cn": "亡神星是柯伊伯带的天体，被发现时的临时编号为2004 DW。它是一颗典型的类冥天体（与海王星有2：3轨道共振关系），轨道的形状与冥王星相似（两者的近日点都在黄道上方），只是指向的方向不同。然而与海王星有着相同的共振使它很不自然的总在与冥王星相对的相位上；所以亡神星有时会被描述为反冥王星。"
+        },
+        "m7_1": {
+            "en": "According to the naming convention of the International Astronomical Union, Plutinos should be named after gods of the underworld in mythology. The discoverers suggested naming it after the god of the dead in ancient Roman Etruscan mythology, and on November 22, 2004, they received approval from the naming committee, officially naming it Orcus.",
+            "cn": "依据国际天文联合会的命名惯例，与类冥小天体应该以神话中冥府的神来命名。发现者建议以古罗马伊特鲁里亚神话的亡者之神为名，并且在2004年11月22日获得命名委员会的同意，正式命名为奥迦斯（Orcus）。"
+        },
+        "m8_0": {
+            "en": "Chariklo is the largest confirmed centaur asteroid (small celestial bodies in the outer solar system). It orbits the Sun between Saturn and Uranus and sweeps across the orbit of Uranus. On March 26, 2014, astronomers announced the discovery of two planetary rings through the observation of stellar occultation, making it the first known asteroid with rings.",
+            "cn": "女凯龙星是确认的最大的半人马小行星（外太阳系的小天体）。它在土星和天王星之间绕着太阳运行，并会掠过天王星轨道。在2014年3月26日，天文学家宣布通过观测恒星掩星，发现了两个行星环，使它成为第一颗已知有环的小行星。它以宁芙查理洛命名，是凯龙（希腊神话中的贤者，半人马喀戎）的妻子和阿波罗的女儿。"
+        },
+        "m8_1": {
+            "en": "It is named after Chariclo, the wife of Chiron (a wise figure in Greek mythology, the centaur Chiron) and the daughter of Apollo. Chariklo is currently the largest known centaur asteroid, and it may qualify as a dwarf planet, with an equivalent diameter of about 250 kilometers, and its shape may be elongated.",
+            "cn": "女凯龙星是现时已知最大的半人马小行星，它可能有资格成为一颗矮行星，体积当量直径约为250公里，形状可能是细长的。"
+        },
+        "m9_0": {
+            "en": "Hygiea is located in the asteroid belt and is a major asteroid. By volume and mass, it is the fourth largest asteroid in the solar system. In some spectral classifications, it is the largest of the dim C-type asteroids with a carbonaceous surface, on the other hand, it ranks second, only to Ceres.",
+            "cn": "健神星位于主带，是一颗主要的小行星。按体积和质量划分，它是太阳系中第四大的小行星。在一些光谱分类中，它是表面是碳的黯淡C型小行星中最大的，另一方面，它排名第二，仅次于谷神星。"
+        },
+        "m9_1": {
+            "en": "Observations in October 2019 announced that Hygiea has an almost spherical shape, which at least conforms to hydrostatic equilibrium, so it also has the potential to qualify as a dwarf planet. Its name comes from the Greek goddess of health, Hygieia (the daughter of the god of medicine, Asclepius).",
+            "cn": "在2019年10月的观测中宣布健神星有一个几乎是球体的形状，这至少符合流体静力平衡，因此它也有潜在资格成为一颗矮行星。它的名字来自希腊神话健康女神许癸厄亚（医神阿斯克勒庇俄斯之女）。"
+        },
+        "m10_0": {
+            "en": "Salacia (Asteroid No.120347) is a trans-Neptunian object with an orbital radius slightly larger than Pluto's. With a diameter of about 850 kilometers, it is a larger asteroid orbiting the sun and is considered a potential dwarf planet.",
+            "cn": "漾神星（小行星编号120347）是一颗海王星外天体，轨道半径略微大于冥王星。其直径约为850公里，是一颗较大的绕日小星体，被认为有可能成为一颗矮行星。"
+        },
+        "m10_1": {
+            "en": "The International Astronomical Union officially named it Salacia on February 18, 2011. In Roman mythology, Salacia is the wife of Neptune, equivalent to Amphitrite in Greek mythology.",
+            "cn": "国际天文学会于2011年2月18日将其正式命名为Salacia（萨拉喀亚），她是罗马神话中尼普顿（海王）的妻子，即希腊神话中的安菲特里忒。"
+        },
+        "m11_0": {
+            "en": "Huya (asteroid 38628, 2000 EB173) is a trans-Neptunian object discovered by Ignacio Ferrin on March 10, 2000. In August 2003, the International Astronomical Union officially named it Huya, after the rain god in South American Indian mythology.",
+            "cn": "雨神星（小行星38628，2000 EB173）是一个外海王星天体，2000年3月10日由伊格纳西奥·费瑞恩发现，2003年8月国际天文联会正式命名为Huya（南美洲印第安神话中的雨神）。"
+        },
+        "m11_1": {
+            "en": "This celestial body has a 3:2 orbital resonance with Neptune, so it is classified as a plutino.",
+            "cn": "该天体与海王星的轨道共振为3:2，因此被分类为冥族小天体。"
+        },
+        "m12_0": {
+            "en": "Albion is named after Albion, the primordial giant in the mythology of William Blake. It is the first trans-Neptunian object discovered after Pluto and Charon (Pluto's moon), with the minor planet number 15760.Since its discovery, it has become representative of the main category of QB1 objects in the Kuiper Belt.",
+            "cn": "Albion是以威廉·布莱克神话中的原始巨人阿尔比恩命名的。它是继冥王星与卡戎（冥卫一）之后，被发现的第一颗外海王星天体，小编号为15760。在其被发现之后已经成为柯伊伯带中主要类别QB1天体的代表。"
+        },
+        "m12_1": {
+            "en": "This asteroid is named after Albion from the mythology written by English poet and painter William Blake. The name Albion originates from an ancient name for Great Britain, and is the oldest known name for the island.",
+            "cn": "这个小行星以英国诗人和画家威廉·布莱克所著神话中的阿尔比恩命名。阿尔比恩这个名字源于大不列颠岛的古称，也是该岛已知最古老的名称。"
+        },
+        "m13_0": {
+            "en": "Gonggong, located in the scattered disc, is a trans-Neptunian object with a diameter of approximately 1500 kilometers and is known to have one moon. Gonggong is the third largest known trans-Neptunian object, slightly larger than Haumea or Makemake, so it can almost be considered a dwarf planet. In 2020, it was named \"Gonggong\", after the water god in Chinese mythology, and its moon (Gonggong I) was named after Xiangliu, a subordinate of Gonggong.",
+            "cn": "共工星，是位于离散盘内的海王星外天体，直径约1500公里，已知其拥有一颗卫星。共工星在已知的海王星外天体中体积第三大，稍微大于鸟神星或妊神星，因此它几乎可被认为是矮行星。2020年其获命名为“共工星”，即中国神话中的水神，其卫星（共卫一）则以共工的臣属相柳命名。"
+        },
+        "m13_1": {
+            "en": "In 2019, its discoverers initiated an online vote, proposing three alternative names: \"Gonggong\" from Chinese culture, \"Holle\" from German culture, and \"Vili\" from Norse culture. All three mythological characters are associated with water, ice, snow, and the color red, which are characteristics of the celestial body, and all have related character names that can be used for its moon. The discovery team collected 280,000 votes to get the result, and the name \"Gonggong\" from Chinese mythology received 46% of the votes, becoming the final name.",
+            "cn": "2019年，其发现者发起线上投票，提出三个备选名称：来自中国文化的“共工”、来自德国文化的“霍勒”，和来自北欧文化的“维利”。三个神话角色都与水、冰雪和红色相关，符合天体的特征，也都有与之相关的角色名可以用于其卫星。发现者团队收集了28万份投票得出结果，中国神话中的水神名称“共工”获得46%的投票，成为最终的名称。"
+        },
+        "m14_0": {
+            "en": "Sedna (asteroid number 90377) is a trans-Neptunian object that was jointly discovered by astronomers Brown, Trujillo, and Rabinowitz on November 14, 2003. At the time of its discovery, it was the farthest large natural object from Earth in the solar system. Its orbit is a highly eccentric ellipse, with an estimated aphelion of 937 astronomical units, making it one of the most distant objects in the solar system, further than most long-period comets.",
+            "cn": "赛德娜（小行星编号90377）为一颗外海王星天体，它于2003年11月14日由天文学家布朗、特鲁希略及拉比诺维茨共同发现，它被发现时是太阳系中距离地球最远的大型天然天体，公转轨道是一个离心率较大的椭圆，远日点估计为937天文单位，所以它是太阳系中最遥远的天体之一，比大部分的长周期彗星都还要远。"
+        },
+        "m14_1": {
+            "en": "Sedna is currently 88 astronomical units from the sun, three times the distance between Neptune and the sun. For most of Sedna's orbital period, its distance from the sun is greater than any known dwarf planet candidate. The International Astronomical Union has not currently classified Sedna as a dwarf planet, but some astronomers believe it should be considered one.",
+            "cn": "赛德娜目前距离太阳88天文单位，为海王星与太阳之间距离的3倍。在赛德娜大部分的公转周期中，它与太阳之间的距离比任何已知的矮行星候选都要遥远。国际天文学联合会目前并未将赛德娜视为矮行星，但是有一些天文学家认为它应该是一颗矮行星。"
+        },
+        "c1_0": {
+            "en": "Halley's Comet is a famous short-period comet that can be observed from Earth every 75-76 years. It is the only short-period comet that can be directly seen from Earth with the naked eye, and a person may experience its visit twice in a lifetime. Other comets that can be observed with the naked eye may be more spectacular and beautiful, but they may only appear once in thousands of years.",
+            "cn": "哈雷彗星是有名的短周期彗星，每隔75-76年就能从地球上被观测到，亦是唯一能用肉眼直接从地球看到的短周期彗星，人的一生中可能经历两次其来访。其他能以肉眼观察到的彗星可能会更壮观和美丽，但可能要数千年才会出现一次。"
+        },
+        "c1_1": {
+            "en": "At least as early as 240 BC, or even earlier in 466 BC, the return of Halley's Comet to the inner solar system was observed and recorded by astronomers. Clear records of this comet's appearance exist in China, Babylon, and medieval Europe, but the observers at the time did not know that this was the reappearance of the same comet. British astronomer Edmund Halley was the first to estimate its period using Kepler's third law, and the comet was named Halley's Comet when it returned in 1758-1759.",
+            "cn": "至少在公元前240年，或在更早的公元前466年，哈雷彗星返回内太阳系就已经由天文学家观测和记录到。在华夏、巴比伦和中世纪的欧洲都有这颗彗星出现的清楚记录，但是当时的观测者并不知道这是同一颗彗星的再出现。英国天文学家爱德蒙·哈雷最先使用开普勒第三定律估算出他的周期，1758-1759年彗星再次来临的时候，这颗彗星被命名为哈雷彗星。"
+        },
+        "c1_2": {
+            "en": "Halley's Comet is a mixture of volatile ices - water, carbon dioxide, and ammonia - and cosmic dust. The last return of Halley's Comet was in 1986, and the next return will be around 2061.",
+            "cn": "哈雷彗星是挥发性冰——水、二氧化碳、和氨－和宇宙尘埃的混合物。哈雷彗星上一次回归在1986年，而下一次回归将大约在2061年。"
+        },
+        "c2_0": {
+            "en": "Encke is the representative of the Encke-type comets and is the second comet to return as predicted after Halley's Comet. Its perihelion and aphelion are about 0.36AU and 4.1AU respectively, with an eccentricity of 0.8474 and a period of 3.2984 years. It has the shortest period of all comets, with weak brightness, low cohesiveness, and generally does not produce a comet tail.",
+            "cn": "恩克是恩克族彗星的代表，也是继哈雷彗星之后，第二颗按预言回归的彗星。其近日点和远日点分别约为0.36AU和4.1AU，离心率0.8474，周期3.2984年，是所有彗星中周期最短的，亮度微弱，凝聚度较小，一般不产生彗尾。"
+        },
+        "c2_1": {
+            "en": "Encke's Comet is the parent comet of the Taurid meteor shower, which peaks in October/November each year. They are fast and famous for their fireballs. Typically, this special meteor shower appears around Halloween, hence it is referred to as the Halloween Fireballs.",
+            "cn": "恩克彗星是金牛座流星雨的母彗星，该流星雨在每年的10月/11月达到顶峰，它们速度很快，以火球而闻名。通常，这种特殊的流星雨会在万圣节前后出现，因此被称为万圣节火球。"
+        },
+        "c3_0": {
+            "en": "The Faye Comet was discovered by Faye on November 25, 1843, at the Royal Observatory in Paris, France. In 1844, after calculations by astronomers, it was determined that the Faye Comet is a short-period comet.",
+            "cn": "法叶彗星由法叶于1843年11月25日在法国巴黎的皇家天文台所发现。 在1844年间，经过天文学家的计算后，确定法叶彗星为短周期彗星。"
+        },
+        "c3_1": {
+            "en": "During its return on May 6, 1999, the comet's maximum brightness only reached the 13th magnitude. On November 15, 2006, the Faye Comet returned again, with a maximum brightness of approximately the 8th magnitude.",
+            "cn": "1999年5月6日的回归，彗星的最大亮度只有达到13等。2006年11月15日法叶彗星再度回归，最大亮度约为8等。"
+        },
+        "c4_0": {
+            "en": "This comet was discovered by Heinrich Louis d'Arrest on June 28, 1851, in the constellation Pisces. Its luminosity was very dim when it was discovered, and it was not visible the next day due to the hazy weather, but on June 30, d'Arrest described it as a large and dim comet.",
+            "cn": "这颗彗星是海因里希·路易·达雷于1851年6月28日在双鱼座发现的。他被发现时的光度非常暗淡，第二天因为天气过于朦胧，因此未能见到，但在6月30日达雷描述这是一颗大而暗淡的彗星。"
+        },
+        "c5_0": {
+            "en": "Jean Louis Pons first discovered this comet on June 12, 1819, in Marseille, France. Then, on March 9, 1858, Friedrich Winnecke rediscovered it in Bonn, Germany.",
+            "cn": "尚·路易斯·庞士在1819年6月12日首度在法国马赛发现这颗彗星，然后，在1858年3月9日，弗里德里希·温尼克在德国波昂再度发现这颗彗星。"
+        },
+        "c5_1": {
+            "en": "This comet is considered to be the parent body of the June Bootids meteor shower that occurs in late June.",
+            "cn": "这颗彗星被认为是6月下旬的6月牧夫座流星雨的母体。"
+        },
+        "c6_0": {
+            "en": "The Tuttle Comet is a periodic comet in the solar system, and observers in the northern hemisphere can see this comet near the North Star with a small telescope. It will pass by Earth at a distance of 0.25 astronomical units on January 2, 2008, and became a favorite for observers in the southern hemisphere a month later.",
+            "cn": "塔特尔彗星是一颗太阳系内的周期彗星，北半球的观测者可以用小望远镜在北极星附近看见这颗彗星。它曾在2008年1月2日以0.25天文单位的距离掠过地球，之后的一个月成为了南半球观测者的最爱。"
+        },
+        "c6_1": {
+            "en": "It is the parent comet of the Ursids meteor shower in late December, and the Ursids meteor shower in 2007 was quite spectacular due to its return.",
+            "cn": "它是12月下旬小熊座流星雨的母彗星，2007年的小熊座流星雨因为它的回归而较为壮观。"
+        },
+        "c7_0": {
+            "en": "The Tempel 1 Comet is a periodic comet, which, at the time of discovery, approached perihelion once every 5.68 years.",
+            "cn": "坦普尔1号彗星是一颗周期彗星，当初在发现时，坦普尔1号彗星每5.68年内接近一次近日点。"
+        },
+        "c7_1": {
+            "en": "It is not a bright comet; its maximum magnitude is about +11, far below the range visible to the naked eye. After observations with the Hubble Space Telescope using visible light and the Spitzer Space Telescope's infrared, its size is believed to be approximately 14x4 kilometers. These observations also found that its albedo is only 4%, with a rotation period of two days.",
+            "cn": "它并非是一颗明亮的彗星；其最大星等大约为+11，远远低于裸眼可视范围。经由哈勃天文望远镜使用可见光和史匹哲太空望远镜的红外线观测后，其大小据信约为14x4千米。这些观测也发现其反照率只有4%，自转周期为两日。"
+        },
+        "c8_0": {
+            "en": "The Tempel 2 Comet is a periodic Jupiter-family comet with an orbital period of 5 years. It was discovered by Wilhelm Tempel on July 4, 1873.",
+            "cn": "坦普尔二号彗星，是一颗周期性木星族彗星，轨道周期为5年。它是由威廉·坦普尔于1873年7月4日发现。"
+        },
+        "c8_1": {
+            "en": "Its next perihelion passage is on August 2, 2026, at which time the comet's solar elongation will reach 164 degrees, with an apparent magnitude of about 8. The closest approach to Earth is a day later on August 3, 2026, at a distance of 0.414 astronomical units (61.9 million kilometers).",
+            "cn": "它下一次经过近日点是2026年8月2日，届时彗星的太阳距角将达到164度，视星等约为8等。最接近地球的时间是一天后的2026年8月3日，距离为0.414天文单位（6190 万公里）。"
+        },
+        "c9_0": {
+            "en": "The Tempel-Swift-LINEAR comet was initially discovered by Tempel in Marseille on November 2, 1869. Then, Lewis Swift discovered a comet at the Warner Observatory on October 11, 1880, which was determined to be the same comet.",
+            "cn": "坦普尔-斯威夫特-林尼尔彗星最初是坦普尔在马赛于1869年11月2日发现的。然后，路易斯·斯威夫特在沃纳天文台于1880年10月11日发现了一颗彗星，并被认定是同一颗彗星。"
+        },
+        "c9_1": {
+            "en": "From 1908 onwards, this comet was no longer observed, but on December 7, 2001, an object imaged on September 10 and October 17 by the Lincoln Near-Earth Asteroid Research (LINEAR) was confirmed to be this missing comet.",
+            "cn": "从1908年起，这颗彗星就未曾再被观测到，但是在2001年12月7日，林肯近地小行星搜寻计划（缩写LINEAR的中文发音为林尼尔）发现在9月10日和10月17日观测到的一个天体影像，被证实就是这颗消失的彗星。"
+        },
+        "c10_0": {
+            "en": "The Pons-Brooks Comet is a comet with an orbital period of 71 years. It fits the classic definition of Halley's Comet and is also one of the brightest known periodic comets, reaching an absolute magnitude of 5 when approaching perihelion.",
+            "cn": "庞士-布鲁克斯彗星是一颗轨道周期71年的彗星。它符合哈雷彗星的经典定义，也是最亮的已知周期彗星之一，在接近近日点时达到绝对视星等5。"
+        },
+        "c10_1": {
+            "en": "The next time it passes perihelion is on April 21, 2024, at a distance of 1.55 AU, and it is estimated that the apparent magnitude of this comet can reach 4.5 at that time.",
+            "cn": "下一次通过近日点的时间是2024年4月21日，距离1.55AU，预估这颗彗星届时的视星等可以达到4.5等。"
+        },
+        "c11_0": {
+            "en": "This comet was discovered by Olbers in Bremen, Germany, on March 6, 1815. Its orbit was first calculated by Carl Friedrich Gauss on March 31. Friedrich Wilhelm Bessel calculated its orbital period to be 73.9 Julian years, while other astronomers calculated results between 72 and 77 Julian years.",
+            "cn": "奥伯斯在1815年3月6日在德国的不来梅发现这颗彗星，它的轨道最早是由卡尔·弗里德里希·高斯在3月31日算出的，弗里德里希·威廉·贝塞尔算出它的轨道周期为73.9儒略年，而其它的天文学佳算出的结果则介于72和77儒略年之间。"
+        },
+        "c11_1": {
+            "en": "The comet last returned in 1956, and its next return is in 2024, but the closest approach to Earth will be on January 10, 2094.",
+            "cn": "这颗彗星上次是在1956年回归，下次的回归是2024年，但在2094年1月10将是最接近地球的时刻。"
+        },
+        "c12_0": {
+            "en": "This comet was discovered by Max Wolf on September 17, 1884, in Heidelberg, Germany. Initially, the perihelion of this comet was 2.74 astronomical units, with a period of 8.84 Julian years.",
+            "cn": "马克斯·沃夫于1884年9月17日在德国的海德堡发现这颗彗星。起初，这颗彗星的近日点是2.74天文单位，周期为8.84儒略年。"
+        },
+        "c12_1": {
+            "en": "However, after passing Jupiter at a distance of 0.125 astronomical units on September 27, 1922, the perihelion changed to 2.43 astronomical units, and the period changed to 8.28 Julian years.",
+            "cn": "但在1922年9月27日以0.125天文单位的距离掠过木星之后，近日点变为2.43天文单位，周期则变为8.28儒略年。"
+        },
+        "c13_0": {
+            "en": "The Finlay Comet was discovered by South African astronomer William Henry Finlay at the Royal Observatory at the Cape of Good Hope in South Africa on September 26, 1886. The brightness of this comet began to decline after 1926, so it disappeared for a while and was not observed again until each return in 1953.",
+            "cn": "芬利彗星在1886年9月26日被南非天文学家威廉·亨利·芬利在位于南非好望角的皇家天文台发现。这颗彗星的亮度在1926年之后开始下降，因此失踪了一段时间，直到1953年才再度观测到每一次的回归。"
+        },
+        "c13_1": {
+            "en": "On December 6, 2014, the comet erupted, increasing its brightness from 11 to 9, making it observable with a 50mm binocular telescope. After sunset on December 23, the comet appeared in the sky accompanied by Mars, only 1/6 degree apart, but its brightness was lower than when it first erupted.",
+            "cn": "2014年12月6日该彗星爆发，亮度从11提高到9等以至可以用50mm口径双筒望远镜进行观测，12月23日日落后该彗星和火星在天空中相伴出现，相隔仅1/6度，但亮度已比刚爆发时低。"
+        },
+        "c13_2": {
+            "en": "It is estimated that on December 26, 2060, 15P/Finlay will pass from a distance of 0.047 astronomical units from Earth.",
+            "cn": "预计2060年12月26日15P/Finlay将从距地球0.047天文单位处经过。"
+        },
+        "c14_0": {
+            "en": "The Brooks Comet was discovered by William Robert Brooks on July 7, 1889, as a periodic comet that showed no signs of movement. It was not until the next morning when he saw the comet had moved north that he confirmed this discovery.",
+            "cn": "布鲁克斯彗星是威廉·罗伯特·布鲁克斯在1889年7月7日发现，但未注意到任何运动的一颗周期彗星。他在第二天的早晨看见彗星已经北移，才证实了此一发现。"
+        },
+        "c14_1": {
+            "en": "The comet fragmented when it passed Jupiter in 1886 due to its proximity to the Roche limit, and it operated within Io's orbit for two days. Since its discovery, the magnitude of this comet has dropped by 2 each time, and no new fragments have been discovered since 1889.",
+            "cn": "该彗星在1886年行经木星时因靠近洛希极限而碎裂，它在艾欧的轨道之内运行了两天。自从发现之后，这颗彗星的星等每次都降低2等，并且在1889年之后就未再发现新的碎片。"
+        },
+        "c15_0": {
+            "en": "The Holmes Comet was first discovered by British astronomer Edwin Holmes on November 6, 1892. In October 2007, its magnitude skyrocketed from 17 to about 2.8 within 42 hours. This change equates to an increase in luminosity by 500,000 times, making it the most famous erupting comet.",
+            "cn": "霍姆斯彗星，于1892年11月6日首度被英国天文学家埃德温·霍姆斯发现。在2007年10月，它的星等在42小时内由17等爆增至约2.8等。这个变化相当于增加了50万倍的光度，并且成为最有名的爆发彗星。"
+        },
+        "c15_1": {
+            "en": "On November 9, 2007, the diameter of the comet's coma exceeded that of the sun, making it the largest object in the solar system.",
+            "cn": "在2007年11月9日，这颗彗星的彗发直径超过了太阳，成为太阳系内最巨大的天体。"
+        },
+        "c16_0": {
+            "en": "The Borrelly Comet is a periodic comet that was visited by the Deep Space 1 spacecraft. This comet was discovered on December 28, 1904, during Alphonse Borrelly's regular comet patrol in Marseille, France.",
+            "cn": "包瑞利彗星是一颗周期彗星，深太空1号太空船曾经拜访的彗星。这颗彗星是在阿方斯·包瑞利在法国马赛进行定期的彗星巡视时，在1904年12月28日发现的。"
+        },
+        "c17_0": {
+            "en": "The Hale-Bopp Comet is a long-period comet that was jointly discovered by two American amateur astronomers in 1995 and passed its perihelion on April 1, 1997. Compared to Halley's Comet, if the two comets were placed on the same orbit, the brightness of the Hale-Bopp Comet would exceed the former by a thousand times.",
+            "cn": "海尔-波普彗星是一颗长周期彗星，于1995年由两位美国业余天文学家共同发现，于1997年4月1日过近日点。与哈雷彗星比较，若把两颗彗星放在同一轨道上，海尔-波普彗星的亮度会超过前者千倍。"
+        },
+        "c17_1": {
+            "en": "While comets are usually inconspicuous beyond Jupiter's orbit, the Hale-Bopp Comet is an exception. When the comet passed its perihelion, its luminosity was -1.4 magnitude, visible even in cities. It was the brightest comet since 1975, making it one of the most spectacular comets in the past two decades. According to images from the Hubble Space Telescope, the diameter of the Hale-Bopp Comet is estimated to be about 40 kilometers, making it a large comet.",
+            "cn": "通常彗星在木星轨道外会比较不显眼，但海尔-波普彗星则例外，该彗星过近日点时光度为-1.4等，纵使在城市中亦能以肉眼看见，是自1975年最亮的彗星，因此它成为了近二十年来最壮观的彗星之一。根据哈勃空间望远镜的影像，海尔-波普彗星的直径估计约40公里，属于大型彗星。"
+        },
+        "c17_2": {
+            "en": "The appearance of the Hale-Bopp Comet also caused some panic. As of January 2006, Japanese astronomy enthusiasts in Australia were still capturing images of the comet; preliminary calculations suggest that the Hale-Bopp Comet will return in over two thousand years.",
+            "cn": "海尔-波普彗星的出现也引起了一些恐慌。直至2006年1月仍有日本天文爱好者在澳大利亚拍摄到该彗星的身影；经初步计算，海尔-波普彗星于二千多年后会回归。"
+        },
+        "mb_0": {
+            "en": "The Asteroid Belt is a dense area of asteroids in the solar system, located between the orbits of Mars and Jupiter. Of the 120,437 numbered asteroids, 98.5% were discovered here.",
+            "cn": "小行星带是太阳系内介于火星和木星轨道之间的小行星密集区域。在已经被编号的120437颗小行星中，有98.5%是在这里被发现的。"
+        },
+        "mb_1": {
+            "en": "Asteroids are small celestial bodies made of rock or metal that orbit the sun. Because this is the densest region of asteroids (estimated to be as many as 500,000), this area is referred to as the Main Asteroid Belt, or simply \"the Main Belt\".",
+            "cn": "小行星是由岩石或金属组成，围绕着太阳运动的小天体。因为在这里是小行星最密集的区域（估计为数多达50万颗），所以这个区域被称为主小行星带，简称“主带”。"
+        },
+        "mb_2": {
+            "en": "The Asteroid Belt was formed from a group of planetesimals - precursors to planets that are smaller than planets - from the primitive solar nebula. The huge gravity of Jupiter prevented these planetesimals from forming planets and caused many high-energy collisions between them, resulting in many remnants and fragments.",
+            "cn": "小行星带由原始太阳星云中的一群星子——比行星微小的行星前身——形成。木星巨大的引力阻碍了这些星子形成行星，并造成许多星子相互间高能量的碰撞，造成许多残骸和碎片。"
+        },
+        "mb_3": {
+            "en": "The first three asteroids found in the Main Belt were Ceres, Pallas, and Vesta, while the three largest asteroids are Ceres, Vesta, and Hygiea, all with an average diameter of over 400 kilometers. There is only one dwarf planet in the Main Belt - Ceres, with a diameter of about 950 kilometers; the rest of the asteroids are not large, some are even only the size of dust.",
+            "cn": "主带内最早发现的三颗小行星是智神星、婚神星和灶神星，而最大的三颗小行星则为智神星、健神星和灶神星，它们的平均直径都超过400公里；在主带中只有一颗矮行星——谷神星，直径大约950公里；其余的小行星都不大，有的甚至只有尘埃大小。"
+        },
+        "mb_4": {
+            "en": "The material in the Asteroid Belt is very sparse, and several spacecraft have safely passed through without incident. The asteroids within the Main Belt are divided into three categories according to their color and main form: C-type (carbonaceous), S-type (silicate), and M-type (metallic).",
+            "cn": "小行星带的物质非常稀薄，已经有好几艘太空船平安的通过而未曾发生意外。在主带内的小行星依照它们的色彩和主要形式分成三类：C-型（碳质）、S-型（硅酸盐）和M-型（金属）。"
+        },
+        "kb_0": {
+            "en": "The Kuiper Belt is a dense, disc-shaped region of celestial bodies located near the ecliptic plane, outside the orbit of Neptune in the solar system (about 30 astronomical units from the Sun). The hypothesis of the Kuiper Belt was first proposed by American astronomer Frederick Leonard, and was confirmed by Gerard Kuiper a decade later.",
+            "cn": "柯伊伯带是位于太阳系的海王星轨道（距离太阳约30天文单位）外侧，在黄道面附近的天体密集圆盘状区域。柯伊伯带的假说最先由美国天文学家弗雷德里克·伦纳德提出，十几年后杰拉德·柯伊伯证实了该观点。"
+        },
+        "kb_1": {
+            "en": "The Kuiper Belt is similar to the asteroid belt, but much larger, being 20 times wider and 20 to 200 times heavier than the asteroid belt. Like the main asteroid belt, it mainly contains small bodies or remnants of the formation of the solar system. While most asteroids are primarily composed of rock and metal, most objects in the Kuiper Belt are largely composed of frozen volatiles (known as \"ices\"), such as methane, ammonia, and water.",
+            "cn": "柯伊伯带类似于小行星带，但范围大得多，它比小行星带宽20倍且重20至200倍。如同主小行星带，它主要包含小天体或太阳系形成的遗迹。虽然大多数小行星主要是岩石和金属构成的，但大部分柯伊伯带天体在很大程度上由冷冻的挥发成分（称为“冰”），如甲烷、氨和水组成。"
+        },
+        "kb_2": {
+            "en": "The Kuiper Belt contains at least four dwarf planets: Pluto, Haumea, Makemake, and Eris. Some moons in the solar system, such as Neptune's Triton and Saturn's Phoebe, are also thought to originate from this region.",
+            "cn": "柯伊伯带至少有四颗矮行星：冥王星、妊神星、鸟神星和阋神星。一些太阳系中的卫星，如海王星的海卫一和土星的土卫九，也被认为起源于该区域。"
+        },
+        "kb_3": {
+            "en": "The Kuiper Belt is located on a low-inclination orbit 40 to 50 astronomical units from the Sun. This area was once thought to be empty and the end of the solar system. But in fact, it is filled with icy micro-asteroids ranging in diameter from a few kilometers to thousands of kilometers. The origin and exact structure of the Kuiper Belt are not yet clear. The current theory speculates that it originated from fragments on the solar protoplanetary disk. These fragments attracted and collided with each other, but ultimately only formed a micro-asteroid belt instead of a planet, and the solar wind and matter slow down here.",
+            "cn": "柯伊伯带的位置处于距离太阳40至50天文单位的低倾角轨道上。该处过去一直被认为空无一物，是太阳系的尽头所在。但事实上这里满布着直径从数公里到上千公里的冰封微行星。柯伊伯带的起源和确实结构尚未明确，目前的理论推测是其来源于太阳原行星盘上的碎片，这些碎片相互吸引碰撞，但最后只组成了微行星带而非行星，太阳风和物质会在此处减速。"
+        },
+        "kb_4": {
+            "en": "The Kuiper Belt is sometimes mistakenly thought of as the boundary of the solar system, but the solar system also includes the Oort Cloud, which extends two light-years away. The Kuiper Belt is the source of short-period comets, such as Halley's Comet.",
+            "cn": "柯伊伯带有时被误认为是太阳系的边界，但太阳系还包括向外延伸两光年之远的奥尔特星云。柯伊伯带是短周期彗星，如哈雷彗星，的来源地。"
+        },
+        "fs1_0": {
+            "en": "Sirius, also known as Alpha Canis Majoris, is the brightest star in the night sky, with an apparent magnitude of -1.46, almost twice as bright as Canopus, the second brightest star. What appears to the naked eye as a single star, Sirius is actually a binary star system, including a spectral type A1V blue dwarf star and a fainter spectral type DA2 white dwarf companion star, Sirius B. They revolve around each other at a distance of about 20 astronomical units (approximately the distance between the Sun and Uranus), with an orbital period of just over 50 years.",
+            "cn": "天狼星（大犬座α星）是夜空中最亮的恒星，其视星等为-1.46，几乎为第二亮恒星老人星的两倍。用肉眼看像一颗恒星的天狼星，实际上是一个双星系统，其中包括一颗光谱型A1V的蓝矮星和另一颗光谱型DA2的暗白矮星伴星天狼星B。它们互相围绕公转，相距约20天文单位（大概是太阳和天王星之间的距离），公转周期却只有50多年。"
+        },
+        "fs1_1": {
+            "en": "Sirius shines so brightly not only because of its high luminosity but also because it is very close to the Sun. Sirius is about 2.6 parsecs (about 8.6 light-years) away from Earth, making it one of the nearest stars to Earth. Sirius A has twice the mass of the Sun, with an absolute magnitude of 1.42, making it 25 times brighter than the Sun.",
+            "cn": "天狼星如此之亮，除了因为其原本就很高的光度以外，还因为距离太阳很近。天狼星距离地球约2.6秒差距（约8.6光年），是距离地球最近的恒星之一。天狼星A的质量为太阳的两倍，而绝对星等为1.42等，比太阳亮25倍。"
+        },
+        "fs1_2": {
+            "en": "In ancient Chinese astrology, Sirius was considered an evil star symbolizing \"aggression\". Qu Yuan in his \"Nine Songs·Dong Jun\" wrote, \"Raise the long arrow and shoot the celestial wolf,\" likening Sirius to the Qin State located northwest of the Chu State. And in Su Shi's \"River City Kid·Mi Zhou Out Hunting,\" \"Will pull the eagle bow like a full moon, look northwest, shoot the celestial wolf,\" uses Sirius as a metaphor for the Western Xia threatening the northwest border of the Northern Song Dynasty.",
+            "cn": "中国古代星象学说中，天狼星是“主侵略之兆”的恶星。屈原在《九歌·东君》中写到：“举长矢兮射天狼”，以天狼星比拟位于楚国西北的秦国；而苏轼《江城子·密州出猎》中“会挽雕弓如满月，西北望，射天狼”，以天狼星比拟威胁北宋西北边境的西夏。"
+        },
+        "fs2_0": {
+            "en": "Canopus, also known as Alpha Carinae, the Polar Elder Star, or the Star of Longevity, is the brightest star in the southern constellation Carina. Canopus has an apparent magnitude of -0.72, making it the second brightest star in the sky, surpassed only by Sirius in the constellation Canis Major. It is located 310 light years away from the Solar System, which equates to an absolute magnitude of -5.71.",
+            "cn": "老人星（船底座α），也称为南极老人星、寿星，是南天船底座中最亮的恒星。老人星的视星等是-0.72等，是全天第二亮星，仅次于大犬座的天狼星。它距离太阳系310光年，换算其绝对星等为-5.71等。"
+        },
+        "fs2_1": {
+            "en": "Canopus is an unusual F-type bright white giant star. For most parts of the Southern Hemisphere, Canopus and Sirius can be observed concurrently at high positions. Their peak times in the night sky are only 21 minutes apart. When one is in regions located south of 38°latitude (for example, Melbourne in Australia, Wellington in New Zealand, Bahia Blanca in Argentina, and Valdivia in Chile), Canopus becomes a circumpolar star.",
+            "cn": "老人星是一颗不寻常的F型白色亮巨星，对于大部分的南半球地区，可以同时在高的位置观测到老人星及天狼星，它们在夜空中达到最高点的时间只相隔21分钟。当人们位在南纬38°以南的地区时（例如澳大利亚的墨尔本、新西兰的威灵顿、阿根廷的布兰卡港及智利的瓦尔迪维亚），老人星将成为一颗拱极星。"
+        },
+        "fs2_2": {
+            "en": "The English name of Canopus is generally believed to be derived from Greek mythology, referring to a ship captain of Menelaus, the king of Sparta during the Trojan War. In the Chinese perception, Canopus is a star that signifies peace and prosperity and is often grouped with \"Lucky Star\" and \"Salary Star\" to form the \"Three Stars\". In Japan, the image of Canopus, or \"Jurojin\" symbolizes one of the Seven Gods of Fortune, bringing good signs.",
+            "cn": "老人星的英文名称一般认为是出自希腊神话，是特洛伊战争时斯巴达国王墨涅拉俄斯的一位船长。老人星在中国人眼中是一颗象征国泰民安的吉星，常与“福星”、“禄星”并称“三星”。在日本，老人星的形象“寿老人”，是象征吉兆的七福神之一。"
+        },
+        "fs3_0": {
+            "en": "Rigil Kentaurus, also known as Alpha Centauri, is a triple star system located in the southern constellation Centaurus, comprised of two Sun-like stars, Alpha Centauri A (Rigil Kentaurus A), Alpha Centauri B (Rigil Kentaurus B), and a red dwarf star, Proxima Centauri (Alpha Centauri C). The former two form a binary system, indistinguishable from each other to the naked eye; the faint Proxima Centauri orbits the duo at a greater distance, invisible to the unaided eye.",
+            "cn": "南门二，即半人马座α，是位于南天的半人马座中的一个三合星系统，由两颗类太阳恒星南门二甲（半人马座α星A）、南门二乙（半人马座α星B）和一颗红矮星比邻星（半人马座α星C）组成。其中，前两者是一个双星系统，肉眼无法分辨彼此；暗弱的比邻星则在较远距离围绕两者公转，肉眼不可见。"
+        },
+        "fs3_1": {
+            "en": " In ancient China, Rigil Kentaurus along with Beta Centauri formed the stargate \"Southern Gate\". Legend has it that when Admiral Zheng He sailed to the Western Seas, he used it to guide his direction. In the West, Rigil Kentaurus was once the outer guide of the Southern Cross, as the location of the Southern Cross is too far south to be seen from most of the Northern Hemisphere.",
+            "cn": "在中国古代，南门二和南门一组成角宿中的星官“南门”。传闻当年郑和下西洋，就是用它来指引方向。在西方，南门二曾是南十字星座最外围的指引，因为南十字星座的位置太过南边，所以大部分的北半球都看不到。"
+        },
+        "fs3_2": {
+            "en": " The combined visual magnitude of Rigil Kentaurus is -0.27 with absolute magnitude 4.4, customarily considered the third brightest star in the night sky. Rigil Kentaurus is 4.37 light years (about 277,600 astronomical units) from the sun, making it the closest star system, with Proxima Centauri being only 4.24 light years away. Due to its relatively close distance to the solar system, in science fiction novels and video games, Rigil Kentaurus naturally becomes the \"first port of call\" for interstellar travel, with frequently recurring scenarios involving future colonization and development activities in this nearby neighbor due to Earth's population explosion.",
+            "cn": "南门二的综合视星等为-0.27等，绝对星等4.4等，习惯上视为夜空第三亮星。南门二距离太阳4.37光年（约277,600天文单位），是最近的恒星系，其中比邻星的距离只有4.24光年。因其与太阳系相对较近的距离，在科幻小说与电子游戏中，南门二理所当然的成为星际旅行的“第一个停靠港口”，未来地球人口爆炸时对这一近邻进行开发与殖民活动的情节也常有出现。"
+        },
+        "fs4_0": {
+            "en": "Arcturus (Boötes α) is the brightest star in the constellation Boötes. When viewed with the naked eye, Arcturus appears orange, with a visual magnitude of -0.04, making it the third brightest star in the night sky, surpassed only by Sirius and Canopus.",
+            "cn": "大角星（牧夫座α），是牧夫座中最明亮的恒星。以肉眼观看大角星，它是橘黄色的，视星等-0.04，是全夜空第3亮的恒星，仅次于天狼星与老人星。"
+        },
+        "fs4_1": {
+            "en": "Although Alpha Centauri (Rigil Kentaurus) has a visual magnitude of -0.27, it is a binary star comprising α1 with a magnitude of -0.01 and α2 with a magnitude of +1.33. Both individual stars are less bright than Arcturus, and because they are so close to each other, they can't be resolved by the naked eye. Therefore, while Rigil Kentaurus is a rather bright star, Alpha Centauri α1 is slightly dimmer than Arcturus and is the fourth brightest star in the sky. Both Arcturus and Rigil Kentaurus are located within our Local Interstellar Cloud.",
+            "cn": "虽然半人马座的南门二（半人马座α星）视星等是-0.27等，但它是由-0.01等的α1和+1.33等的α2组成的联星，个别的亮度都低于大角星，只因为它们太过接近，所以肉眼无法分辨出来。因此，南门二虽然是相当明亮的恒星，但半人马α1比大角星暗了一些，只是全天第4亮的恒星。大角星和南门二都位在本星际云中。"
+        },
+        "fs4_2": {
+            "en": "Although Arcturus is located in the Northern Hemisphere, its latitude is less than 20 degrees from the celestial equator, making it visible from both the northern and southern hemispheres. Observers in the Northern Hemisphere can find Arcturus by following the arc of the handle of the Big Dipper. Continuing along this arc also leads to Spica in the constellation Virgo. Arcturus, together with Spica and Regulus in the constellation Leo, form the Spring Triangle, and if you add Cor Caroli from the constellation Canes Venatici, it forms the Great Diamond of the spring.",
+            "cn": "大角星虽然位于北半球，但距离天球赤道的纬度少于20度，因此在南北两个半球都能看见。北半球的观察者可以沿着北斗星弧状的柄来找到大角星。顺着这个弧线继续延伸，也可以观测到角宿一。大角星与室女座角宿一、狮子座五帝座一共同组成春季大三角，如果再加上猎犬座的常陈一就成为春季大钻石。"
+        },
+        "fs5_0": {
+            "en": "Vega, also known as Lyra α or Vega Star, is the brightest star in the constellation Lyra, ranking fifth in the night sky. It is the second brightest star in the Northern Hemisphere, next only to Arcturus. Like Arcturus and Sirius, it's a star very close to Earth, only 25.3 light years away, and is one of the bright stars near the Sun. In ancient Chinese mythology of \"The Cowherd and the Weaver Girl\", the Weaver Girl is the granddaughter of the Heavenly Emperor, hence it is also called the Heavenly Granddaughter.",
+            "cn": "织女一又称为织女星或天琴座α，是天琴座最明亮的恒星，在夜空排名第五，是北半球第二明亮的恒星，仅次于大角星。与大角星及天狼星一样，是非常靠近地球的恒星，距地球只有25.3光年；也是太阳附近的明亮恒星。在中国古代的“牛郎织女”神话中，织女为天帝孙女，故亦称天孙。"
+        },
+        "fs5_1": {
+            "en": "Around 12,000 BC, Vega was the North Star for the northern hemisphere, but due to the precession of the equinoxes, it will again be the North Star in the year 13727, at which time its declination will reach +86°14'. Vega was the first star other than the Sun to be photographed by humans, and the first star to have a spectral record. It was also one of the early stars whose distance was estimated by parallax measurement.",
+            "cn": "织女星大约在公元前1万2千年曾是北半球的极星，但因岁差现象，它在13727年会再度成为北极星，届时它的赤纬会达到+86°14'。织女星是太阳之外第一颗由人类拍摄下来的恒星，也是第一颗有光谱纪录的恒星。它也是很早就由视差测量估计出距离的恒星。"
+        },
+        "fs5_2": {
+            "en": "In the summer of the Northern Hemisphere, observers can often see Vega near the zenith. As the benchmark for astronomy stellar magnitudes, its apparent magnitude is defined as 0, so astronomers use Vega as a standard for luminosity measurement. Vega is only a tenth the age of the Sun, but has 2.1 times the Sun's mass, and it is expected to have only a tenth the lifetime of the Sun.",
+            "cn": "在北半球的夏天，观测者多半可在天顶附近的位置见到织女星，因为身为天文学星等的标准，其视星等定义为0等，因此天文学家以织女星作为光度测定标准。织女星年龄只有太阳的十分之一，但质量是太阳的2.1倍，预期寿命也只有太阳的十分之一。"
+        },
+        "fs6_0": {
+            "en": "Capella (Auriga α), the brightest star in the constellation Auriga, is the sixth brightest star in the entire sky and the third brightest in the northern hemisphere, surpassed only by Arcturus and Vega. The Capella system is relatively close to Earth at a distance of only 42.2 light years (12.9 parsecs).",
+            "cn": "五车二 （御夫座α）是御夫座最亮的恒星，也是全天第六亮星，在北半球仅次于大角星和织女星，是北天第三亮星。五车二的系统相对邻近地球，距离只有42.2光年（12.9秒差距） 。"
+        },
+        "fs6_1": {
+            "en": "While it appears to be a single star to the naked eye, it is actually a star system, consisting of two binary pairs of stars. The two stars in the first pair are larger and brighter, both G-type giants. Each has a diameter 10 times that of the sun and is 2.5 times the mass of the sun, orbiting each other closely. These two stars are individually named Capella Aa and Capella Ab, and both will gradually cool and expand, evolving into red giants.",
+            "cn": "虽然以裸眼看它似乎只是一颗恒星，但它实际上是一个恒星系统，是由4颗恒星组成的两对联星。第一对的两颗暨大且亮，是G-型巨星，每颗的直径都是太阳的10倍，质量是太阳质量的2.5倍，在很靠近的轨道上互绕着。这两颗星各自的名称是五车二Aa和五车二Ab，未来也都会逐渐冷却和膨胀，演化成为红巨星。"
+        },
+        "fs6_2": {
+            "en": "The second pair of stars is located approximately 10,000 astronomical units away from the first pair, both of which are dim, low-mass, and relatively cooler red dwarf stars. They are named Capella H and Capella L, respectively.",
+            "cn": "第二对，与第一对相距大约10,000天文单位，且两颗都是黯淡、低质量、和相对较低温的红矮星，它们的名称分别是五车二H和五车二L。"
+        },
+        "fs7_0": {
+            "en": "Rigel, known as Orion Beta in Bayer nomenclature, is the brightest star in the constellation Orion and the seventh brightest star in the sky, with an apparent magnitude of 0.12.",
+            "cn": "参宿七，在拜耳命名法中称为猎户座β，是猎户座中最亮的恒星，并且是全天第7亮星，它的视星等为0.12等。"
+        },
+        "fs7_1": {
+            "en": "From the Earth's perspective, this is a triple star system, with the main star, Rigel A, being a supergiant with an absolute magnitude of -7.84, 130,000 times the brightness of the sun, and it's a Cepheid variable star with a fixed period.",
+            "cn": "从地球上观察，这是个三合星的系统，主星为参宿七A，是颗绝对星等 -7.84等的超巨星，亮度为太阳的130,000倍，是颗有固定周期的天鹅座α型变星。"
+        },
+        "fs7_2": {
+            "en": "Rigel B, which can be seen with a small telescope, is itself a spectroscopic binary, composed of two blue-white stars of spectral type B9. Although it is a Beta star in Bayer nomenclature, it is always brighter than Orion Alpha (Betelgeuse).",
+            "cn": "以小型望远镜就可以看见的参宿七B，本身就是光谱联星，由两颗光谱类型为B9的蓝白色恒星组成。虽然在拜耳命名法为β星，但它始终比猎户座α（参宿四）明亮。"
+        },
+        "fs8_0": {
+            "en": "The translation into English is: Procyon (also known as Canis Minoris α) is a star with a visual magnitude of 0.34, ranking the 8th brightest star in the list of stellar brightness, and is also the brightest star in this constellation.",
+            "cn": "南河三（亦作小犬座α）是一颗视星等为0.34的恒星，为恒星亮度列表中第8亮的恒星，同时也是该星座最亮的恒星。"
+        },
+        "fs8_1": {
+            "en": "However, according to modern observation methods, Procyon is actually a binary star system composed of two stars. The main star is Procyon A, a white F5 IV-V main sequence star, and the companion star is Procyon B, a DQZ-type white dwarf star. This binary star system is approximately 11.46 light-years away from the solar system (3.51 parsecs), making it a nearby star.",
+            "cn": "但据现代观测手段，南河三实为两颗恒星组成的联星系统，其主星为南河三A，一颗白色F5 IV–V型主序星，伴星为南河三B，一颗DQZ型白矮星。该联星系统距太阳系约11.46光年（3.51秒差距），因此其亦属于邻近恒星。"
+        },
+        "fs8_2": {
+            "en": "The best time to observe Procyon is in winter, and it forms the famous Winter Triangle together with Sirius of the Canis Major constellation and Betelgeuse of the Orion constellation.",
+            "cn": "南河三的最佳观测时间为冬季，其与大犬座的天狼星和猎户座的参宿四共同组成了著名的冬季大三角。"
+        },
+        "fs9_0": {
+            "en": "As the brightest star in the constellation of Puppis (located at the southern end of Puppis), Puppis α, also known as Achernar, is the ninth brightest star in the entire sky, approximately 139 light-years from Earth. Among the nine brightest stars in the entire sky, Achernar is the hottest and the bluest.",
+            "cn": "水委一既波江座α星，是波江座最明亮的恒星（位于波江座的南端），也是全天空第九亮的恒星，距离地球约139光年。在全天空最明亮的九颗恒星中水委一是最炙热，颜色也是最蓝的一颗。"
+        },
+        "fs9_1": {
+            "en": " It's approximately 6 to 8 times the mass of the sun, and astronomers classify it as a main sequence star. The stellar spectrum belongs to type B6, with a brightness 3150 times that of the sun and an absolute magnitude of -2.78. Achernar is located to the south, so for many of the densely populated areas in the Northern Hemisphere, Achernar always stays below the horizon and can't be observed north of 33 degrees latitude.",
+            "cn": "它质量约为6到8倍太阳质量，被天文学家分类为主序星，恒星光谱属于B6型，亮度为太阳的3150倍，绝对星等为-2.78等。水委一的位置偏南，所以对于北半球许多人口稠密的地区而言，水委一永远位于地平线之下（北纬33度以北的地区无法观测）。"
+        },
+        "fs9_2": {
+            "en": "Achernar is oblate due to its high-speed self-rotation. Until March 2000, Achernar and Polaris were the most distant first-magnitude stars on the celestial sphere. Antares in Scorpius is the loneliest first-magnitude star, but there are many bright second-magnitude stars nearby, whereas the night sky around Polaris and Achernar is relatively dim by comparison.",
+            "cn": "水委一在高速自转下呈现扁球体，直到2000年3月为止，北落师门与水委一是天球中角距离最远的两颗一等星。而天蝎座的心宿二则是最孤独的一等星，但是心宿二附近有许多明亮的二等星，相较之下北落师门与水委一附近的夜空则较为黯淡。"
+        },
+        "fs10_0": {
+            "en": "Betelgeuse is a spectral type M1-2 red supergiant and one of the largest stars visible to the naked eye. It is typically the 10th brightest star in the night sky and the second brightest in the constellation Orion, just after Rigel.",
+            "cn": "参宿四是一颗光谱类型M1-2的红超巨星，也是肉眼可见的最大恒星之一。它通常是夜空中第10亮的恒星，也是猎户座的第二亮星，仅次于参宿七。"
+        },
+        "fs10_1": {
+            "en": "It is a significant red semi-regular variable star, whose visual magnitude varies between +0.0 and +1.6, making it the star with the widest range of brightness among first-class stars. Under near-infrared wavelengths, Betelgeuse is the brightest star in the night sky.",
+            "cn": "它是一颗明显的红色半规则变星，其视星等在+0.0和+1.6之间变化，是一等星中变光范围最宽的。在近红外波长下，参宿四是夜空中最亮的恒星。"
+        },
+        "fs10_2": {
+            "en": "If Betelgeuse were at the center of our solar system, its surface would lie beyond the asteroid belt, swallowing everything within the orbits of Mercury, Venus, Earth, and Mars. Because of various reasons, its distance has always been difficult to measure, with current best estimates around 500-600 light years.",
+            "cn": "如果参宿四位于我们太阳系的中心，它的表面将位于小行星带之外，水星、金星、地球和火星轨道以内的一切都将被它吞噬。由于各种原因，它的距离一直很难测量，目前的最佳估计值约为500－600光年。"
+        },
+        "fs11_0": {
+            "en": "Hadar, also known as Beta Centauri, is a star with a visual magnitude of 0.61, located in the constellation Centaurus. It is the 11th brightest star on the list of stellar brightness, and the second brightest star in this constellation, the first one being Rigil Kentaurus.",
+            "cn": "马腹一（半人马座β）是一颗视星等为0.61的恒星，位于半人马座。其为恒星亮度列表中第11亮的恒星，亦是该星座第二亮的恒星（第一为南门二）。"
+        },
+        "fs11_1": {
+            "en": "According to modern observation methods, Hadar is actually a star system composed of multiple stars, consisting of three stars; Centauri β Aa, Ab, and B. According to the parallax measured by the Gaia satellite, this system is approximately 390 light years (120 parsecs) from the solar system.",
+            "cn": "据现代观测手段，马腹一实为由多颗恒星组成的恒星系统，由三颗恒星组成，分别为半人马座β Aa、Ab和B。据依巴谷卫星所测量的视差计算，该系统距太阳系约为390光年（120秒差距）。"
+        },
+        "fs11_2": {
+            "en": "People often use Hadar to locate the Southern Cross, which helps in defining directions. The line formed by Hadar and Rigil Kentaurus points to the top of the Southern Cross, known as the Crucis α, and the line formed by Crucis α and the bottom end of the Southern Cross, Crucis β, points to the southern celestial pole.",
+            "cn": "人们常用马腹一来寻找南十字座，进而确定方位。其与南门二所组成的连线指向南十字座的顶端——十字架一，而十字架一与十字架的底端——十字架二所组成的连线则指向南天极。"
+        },
+        "fs12_0": {
+            "en": "Altair, also famously known as \"Niu Lang star\" or Alpha Aquilae is also called \"Qian Niu star\" or \"Grand General\", and in Japanese it is known as \"Hikoboshi\". Altair is ranked as the twelfth brightest star in the whole sky and appears white. In sky observation, it is one of the vertices of the Summer Triangle. A line drawn from Altair, through Beta Aquilae (Alshain) and Gamma Aquilae (Tarazed), points to the star Vega.",
+            "cn": "河鼓二，即著名的“牛郎星”，“天鹰座α”，又叫“牵牛星”或“大将军”，在日文中称作“彦星”。河鼓二排名全天第十二的明亮恒星，白色。在星空观测中，是夏季大三角中的一角。它和天鹰座β星（河鼓一）、天鹰座γ星（河鼓三）的连线正指向织女星。"
+        },
+        "fs12_1": {
+            "en": "Altair is 16.7 light years away from the solar system and is a main-sequence star in the A-type of stellar spectra. It has 1.7 times the mass of the Sun, 1.8 times the diameter, and is 10.6 times as bright. Its surface temperature is about 7000 degrees Celsius.",
+            "cn": "河鼓二距离太阳系16.7光年，是恒星光谱A型中的主序星。它的质量是太阳的1.7倍，直径为太阳的1.8倍，亮度是太阳的10.6倍。表面温度约7000摄氏度。"
+        },
+        "fs12_2": {
+            "en": "Altair shares many similarities with the famous star Sirius: both are very young stars (possibly only a few hundred million years old), and their cores are composed of helium produced by the nuclear fusion reaction of hydrogen. Stars of this kind, around the age of 3.5 billion years, contract inward due to the exhaustion of hydrogen supplies, form red giants, and eventually evolve into white dwarfs.",
+            "cn": "该星与著名的天狼星存在很多相似之处：都是非常年轻的恒星（形成时间可能仅有数亿年），其内核都是由氢的核聚变反应产生的氦构成。这样的恒星，在其寿命达到35亿年左右时，由于氢原料的耗尽而向内收缩，形成红巨星，最终演化成白矮星。"
+        },
+        "fs13_0": {
+            "en": "Acrux, also known as Alpha Crucis, is the brightest star in the constellation Crux and ranks as the 13th brightest star in the night sky, with an apparent magnitude of 0.77. It is a triple star system, 320 light years away from the Solar System, but only two stars can be distinguished by naked eye observation. The distance between α1 and α2 is only 4 arcseconds.",
+            "cn": "十字架二（南十字座α）是南十字座内最亮的恒星，也是夜空中第13亮的恒星，视星等0.77。它是一个距离太阳系320光年远的三合星系统，但以目视观测只能分辨出两颗星。α1和α2之间相距只有4弧秒。"
+        },
+        "fs13_1": {
+            "en": "Acrux is one of the five stars in the Southern Cross depicted on the flags of Australia and New Zealand, and also appears in the Southern Cross on the Brazilian flag. Each of the 26 stars on the flag represents a state, with Acrux representing the state of São Paulo.",
+            "cn": "十字架二是出现在澳洲和新西兰国旗上的南十字座五颗星中之一，他也出现在巴西国旗上的南十字座内，与旗帜上的26颗星各自分别代表一个州，它代表的是圣保罗州。"
+        },
+        "fs13_2": {
+            "en": "Acrux is located at about 60°south latitude, and one needs to be south of the Tropic of Cancer to see it. Nevertheless, due to the wobble of the Earth, ancient Indian astronomers named it Tri-shanku. In ancient Indian Sanskrit, the constellation Crux was even represented by a swastika, a symbol of auspiciousness.",
+            "cn": "十字架二的位置大约在南纬60°，要在北回归线以南的地区才能看见。尽管如此，由于地球的晃动，古印度的天文学家称他为三炫谷（Tri-shanku），古老的印度梵文也以代表吉祥的万字符号代表南十字座。"
+        },
+        "fs14_0": {
+            "en": "Aldebaran, located in the zodiac constellation Taurus, is a red giant star approximately 65 light-years away from the Sun. It is the brightest star in Taurus, and although its apparent magnitude slowly varies between 0.75 and 0.95, it remains the 14th brightest star in the entire sky.",
+            "cn": "毕宿五位在黄道星座的金牛座中，是颗距离太阳大约65光年的红巨星。它是金牛座中最亮的恒星，尽管它的视星等在0.75和0.95等之间缓慢变化著，仍是全天第14亮星。"
+        },
+        "fs14_1": {
+            "en": "This red giant star Aldebaran is larger than the Sun, with a surface temperature lower than the Sun's at only 3,900K. However, its radius is 44 times that of the Sun, so its luminosity exceeds the Sun's by over 400 times. It has a slow rotation, taking 520 days to complete a full revolution.",
+            "cn": "毕宿五这颗红巨星比太阳更大，表面温度比太阳低，只有3,900K，但是半径是太阳的44倍，因此亮度超过太阳400余倍。它的自转缓慢，需要520天才能完成一周。"
+        },
+        "fs14_2": {
+            "en": "Aldebaran has a planet, Aldebaran b, which is several times the size of Jupiter. Pioneer 10, a space probe in search of planets, is currently heading in the direction of this star and its planet. It is estimated that it will be closest to them in about 2 million years.",
+            "cn": "毕宿五拥有一颗大小约是木星数倍的行星，称为毕宿五b。探测行星的先锋10号目前正朝着这颗恒星以及其行星的方向前进，估计在200万年后会最接近它们。"
+        },
+        "fs15_0": {
+            "en": "Antares, also known as Alpha Scorpii, is the nearest red supergiant to the Solar System and the 15th brightest star in the night sky. Along with Aldebaran, Regulus, and Capella, it is one of the four brightest stars near the ecliptic, and also the brightest star in the constellation Scorpius, representing the \"heart of the scorpion.\"",
+            "cn": "心宿二（天蝎座α），是距离太阳系最近的红超巨星，也是夜空中第15亮的星。它与毕宿五、角宿一、和轩辕十四是靠近黄道最亮的四颗恒星，也是天蝎座内最亮的恒星，代表着\"蝎子的心脏\"。 "
+        },
+        "fs15_1": {
+            "en": "It is a distinctly but slowly variable star with an average magnitude of +1.02 and forms a visual binary star system with a blue main sequence star. Antares also serves as a radio source and is the brightest, most massive, and most evolved star among the nearest OB star associations. It is part of the Scorpius subgroup in the Scorpius-Centaurus association, which includes thousands of stars with an average age of 1.1 million years and lies about 170 parsecs (550 light-years) away.",
+            "cn": "  它是一个光变明显但缓慢的半规则变星，平均星等是+1.02。并与一个蓝色主序星组成一个目视双星系统。心宿二还是射电源，是最靠近我们的OB星协的成员中最亮、质量最大、和已演化的恒星，属于天蝎-半人马星协上天蝎次集团的成员，其中包括成千上万颗平均年龄110万年的恒星，距离约为170秒差距（550光年）。"
+        },
+        "fs15_2": {
+            "en": "In China, it is the second star in the Xin constellation among the seven constellations of the Azure Dragon of the East, hence the name Xin 2 (Antares), also known as Fire Star. Historically, it was used to determine seasons. The saying \"fire moves in July\" refers to the westward movement of the Fire Star, signifying the onset of cooler weather.",
+            "cn": "在中国，它是东方苍龙七宿中心宿的第二颗星，所以称为心宿二，又称为大火。过去用来确定季节。“七月流火”即是大火星西行，天气将寒之意。"
+        },
+        "fs16_0": {
+            "en": "Spica (Virgo α) is the sixteenth brightest star in the entire sky and the brightest star in the Virgo constellation. Observers in the Northern Hemisphere can see this bright first-magnitude star in the southeastern sky on spring nights. It can be found by following the curve formed by the handle of the Big Dipper in Ursa Major and the tip of Bootes.",
+            "cn": "角宿一（室女座α），是全天空第十六亮的恒星，也是室女座最明亮的恒星。北半球的观测者在春季夜晚，可以在东南方向的天空看到这颗明亮的1等星,只需要沿着位于大熊座的北斗七星的斗柄和牧夫座的大角连成的曲线方向往下就可以看到它。"
+        },
+        "fs16_1": {
+            "en": "Spica is 260 light-years away from Earth and is a binary star system: Spica A is a blue giant star and is a type of Cepheid variable star. Spica B is smaller than Spica A and is a main sequence star, with the two stars only 0.12 astronomical units apart.",
+            "cn": "角宿一距离地球有260光年之遥，它是一个双星系统：角宿一A是一颗蓝巨星，属于仙王座β型变星。角宿一B比角宿一A小，是一颗主序星，颗恒星彼此距离只有0.12天文单位。"
+        },
+        "fs16_2": {
+            "en": "In autumn, the sun passes through Virgo, making Spica a symbolic star of autumn harvest. Its English name, Spica, comes from Latin, meaning \"ear of wheat of the virgin\". In Chinese astronomy, Spica is located in the constellation Jiao. In Indian astronomy, it corresponds to Chitra in the twenty-seven lunar mansions. In medieval astronomy, Spica was classified as a fixed star of the Gypsies, symbolizing emerald and sage.",
+            "cn": "秋季时太阳会经过室女座，这使得角宿一成为秋季作物收获的象征星，英文名称Spica来自于拉丁语，意为“室女的麦穗”。角宿一在中国天文学中位于角宿。角宿一在印度天文学中，对应于二十七宿中的Chitra。在中世纪天文学中，角宿一被分类为吉普赛固定之星，象征祖母绿及鼠尾草。"
+        },
+        "fs17_0": {
+            "en": "Pollux, also known as Gemini β, is about 34 light-years away from the sun. It is an evolved giant star with an orange hue and is the closest giant star to the sun. The distance from it to the sun, as measured by parallax by the Gaia astrometry satellite, is approximately 33.78 light-years (10.36 parsecs).",
+            "cn": "北河三，即双子座β星，距离太阳约34光年，已经演化呈现橙色色调的巨星，它是最接近太阳的巨星。依巴谷天文测量卫星以视差测得它与太阳的距离大约是33.78光年（10.36秒差距）。"
+        },
+        "fs17_1": {
+            "en": "Since 1943, the spectrum of this star has been one of the standards for other classifications. In 2006, a planet was discovered orbiting it, named Pollux b (β Gem b), and its orbit has been confirmed.",
+            "cn": "北河三的视星等为1.14等，在亮星表中，它比同星座的北河二（双子座α）还要明亮。北河三和太阳相比，质量约为太阳的2倍，直径约为太阳的9倍。北河三原本是一颗A型主序星，但已经耗尽了核心的氢燃料，并演化成为光谱类型为K0III的巨星。"
+        },
+        "fs17_2": {
+            "en": "Pollux has an apparent magnitude of 1.14, making it brighter on the list of bright stars than Castor (Gemini α) in the same constellation. Compared to the Sun, Pollux has about twice the mass and is approximately 9 times the diameter. Pollux was originally an A-type main sequence star, but it has exhausted its core hydrogen fuel and evolved into a giant star with a spectral type of K0III.",
+            "cn": "自1943年迄今，这颗恒星的光谱是其它分类的依据标准之一。在2006年，发现它有一颗行星，被命名为北河三b（β Gem b），并已确认它的轨道。"
+        },
+        "fs18_0": {
+            "en": "Fomalhaut, also known as Piscis Austrinus α, is the brightest star in the Piscis Austrinus constellation and one of the brightest stars in the night sky. According to observations from the Gaia satellite, Fomalhaut is an A-type main sequence star, approximately 25 light-years (7.7 parsecs) away from the Sun. Fomalhaut is a young star, thought to be between 100 million and 300 million years old, with a potential lifespan of 1 billion years.",
+            "cn": "北落师门，也称为南鱼座α，是南鱼座中最明亮的恒星，也是夜空中最明亮的恒星之一。根据依巴谷卫星的观测结果，北落师门属于A型主序星，距离太阳约25光年（7.7秒差距） 。北落师门是一颗年轻的恒星，多年来认为他的年龄在1至3亿岁之间，潜在的寿命是10亿年。"
+        },
+        "fs18_1": {
+            "en": "Fomalhaut, like Vega, emits an excess of infrared radiation, indicating that it is surrounded by a circumstellar disk. Fomalhaut, the K-type main sequence star TW Piscis Austrini (Fomalhaut B), and the M-type red dwarf LP 876-10 (Fomalhaut C) together form a triple star system, with the companion stars approximately 8 degrees apart.",
+            "cn": "北落师门和织女星类似，会发出过量的红外线辐射，表明该星被星周盘环绕着。北落师门、K型主序星南鱼座TW（北落师门 B）和M型红矮星LP 876-10（北落师门 C）共同组成三合星系统，伴星彼此之间相距约8度。"
+        },
+        "fs18_2": {
+            "en": "it is the first star system where a possible exoplanet (named Fomalhaut b, later called \"Dagon\") was imaged in visible light. Analysis of existing and new data suggests that Dagon is not a planet, but a dust disk caused by a collision. This dust disk is divided into several layers, with the inner layer 0.1 astronomical units from the star, composed of small particles rich in carbon.Fomalhaut is the third brightest known star with a planetary system (as observed from Earth), second only to the Sun and Pollux.",
+            "cn": "北落师门是第一个以可见光谱成像得出可能有系外行星（称为北落师门 b，后称“大衮”）的恒星系统。现有数据和新数据的分析表明大衮其实不是行星，而是由一次碰撞导致的尘埃盘。该尘埃盘分为数层，内层离恒星0.1天文单位，由高碳小颗粒构成。北落师门是已知具有行星系统的第三亮星（从地球观测），仅次于太阳和北河三。"
+        },
+        "fs19_0": {
+            "en": "Deneb, also known as Cygnus α, is a first-magnitude star in the constellation Cygnus. It is the brightest star in Cygnus and the 19th brightest star in the night sky. It is also one of the endpoints of both the Summer Triangle and the Northern Cross. Deneb is a blue-white supergiant with an average apparent magnitude of 1.25.",
+            "cn": "天津四是在天鹅座中的一颗一等星，它是天鹅座中最亮的恒星．也是是夜空的第19亮星。它也是夏季大三角和北十字这两个星群的端点之一。天津四是颗蓝白色的超巨星，平均视星等1.25等。"
+        },
+        "fs19_1": {
+            "en": "However, due to its great distance, it is little known that its brightness is 55,000 to 196,000 times that of the sun. Due to the precession of the Earth, Deneb will be a pole-like star (7°from the North Pole) around the year 9800 AD.",
+            "cn": "然而，因为距离遥远，它的亮度是太阳亮度的55,000至196,000倍却鲜为人知。由于地球的岁差，大约在公元9800年天津四将是一颗类似极星（离北极点7°）。"
+        },
+        "fs19_2": {
+            "en": "Deneb's initial mass is about 23 times that of the sun. For most of its early life, it was an O-type main sequence star, but now it has exhausted its core hydrogen and has begun to cool and expand. Given Deneb's mass range, it will eventually expand into the brightest red supergiant, and its core will collapse and explode as a supernova within a few million years.",
+            "cn": "天津四的初始质量大约是太阳的23倍，在生命早期的大部分时间是颗O型主序星，但现在它已经耗尽核心的氢，并开始冷却和膨胀。以天津四的质量范围，它最终将膨胀成为最明亮的红超巨星，并且在数百万年内核心就会坍缩，发生超新星爆炸。"
+        },
+        "fs20_0": {
+            "en": "Mimosa (Crux β), is the second brightest star in the constellation Crux, only surpassed by Acrux (Crux α), and is the 20th brightest star in the night sky.",
+            "cn": "十字架三（南十字座β），是南十字座第二亮星，仅次于十字架二（南十字α），也是夜空第20亮星。"
+        },
+        "fs20_1": {
+            "en": "Mimosa is a blue giant star, located about 280 light-years away from Earth, and is a binary star composed of two stars, α and β. The primary star is a Beta Cephei variable star, with a magnitude variation of approximately 0.08 and a period of about 0.19 days; the companion star is about 2.9 magnitudes fainter than the primary.",
+            "cn": "十字架三是一颗蓝色巨星，距离地球约有280光年，并由甲、乙两颗星组成的双星。主星是仙王座β型变星，变幅大约为0.08个目视星等，周期大约为0.19天；伴星比主星暗约2.9等。"
+        },
+        "fs20_2": {
+            "en": "Mimosa is also a member of the famous star cluster known as the Southern Cross, but it is located in the sky at a declination of -60 degrees, so it can only be seen from locations south of the Tropic of Cancer. It is also an X-ray source and a member of the Scorpius-Centaurus Association.",
+            "cn": "十字架三也是著名星群，称为南十字星的成员之一，但位于赤纬-60度的天空，所以只有在北回归线以南的地方才可以看到它。它也是一个X射线源，是天蝎半人马星协的成员之一。"
+        },
+        "fs21_0": {
+            "en": "Regulus (Leo α), also known as Cor Leonis, is the brightest star in the constellation Leo (the main star) and the 21st brightest star in the entire sky. Regulus is a white main sequence star, approximately 77.5 light-years away from Earth, making it the closest B-type main sequence star to Earth.",
+            "cn": "轩辕十四（狮子座α）是狮子座最明亮的恒星（主星），也是全天空第21亮的恒星。轩辕十四是一颗白色主序星，距离地球约77.5光年，是距离地球最近的B型主序星。"
+        },
+        "fs21_1": {
+            "en": "From Earth, it is located in the \"heart\" position of the constellation Leo. Regulus is considered the dimmest of the first-magnitude stars, as the star following it, Arcus Septima, has an apparent magnitude of +1.5 and is considered a second-magnitude star by the astronomical community.",
+            "cn": "在地球上看它位于狮子座的“心脏”位置。轩辕十四被认为是最黯淡的1等星，因为排在它之后的弧矢七的视星等为+1.5等，被天文学界视为是一颗2等星。"
+        },
+        "fs21_2": {
+            "en": "Xuanyuan is the name of the ancient Chinese emperor Huangdi, who is considered the ancestor of the Chinese nation. The constellation Xuanyuan consists of seventeen stars, shaped like a yellow dragon winding across the sky, with its brightest star, Xuanyuan Fourteen, often referred to as the empress due to its proximity to the Five Emperors constellation. Regulus means \"prince\" or \"little king\" in Latin, and the Greek variant Basiliscus and Qalb Al Asad are also used to refer to Regulus.",
+            "cn": "轩辕是中国古代帝王黄帝的名字，他被认为是中华民族的始祖。轩辕共十七星，形状如黄龙蜿蜒于天际之上，其最亮星十四星因在五帝座旁，多借指皇后。Regulus在拉丁语中是“王子”或“小国王”的意思，而希腊语的变体Basiliscus及Qalb Al Asad也被使用来称呼轩辕十四。"
+        },
+        "fs22_0": {
+            "en": "Adhara (Canis Major ε) is a binary star. It is the second brightest star in the constellation Canis Major, with an apparent magnitude of +1.50, and is one of the bright stars listed in the Bright Star Catalogue. About 4.7 million years ago, its apparent magnitude was as high as -3.99, making it the brightest star in the sky at that time. Based on the parallax measured by the Hipparcos satellite, its distance from the sun is approximately 430 light-years.",
+            "cn": "弧矢七（大犬座ε）是一对联星。它是大犬座的第二亮星，视星等+1.50，也是亮星表中的一颗亮星。大约在470万年前，它的视星等高达-3.99，是当时天空中最亮的恒星。依据依巴谷卫星测量的视差推算，它与太阳的距离大约是430光年。"
+        },
+        "fs22_1": {
+            "en": "Adhara is a binary star, with the primary star Adhara A having an apparent magnitude of +1.5 and a spectral type of B2. Due to its surface temperature of 22,200K, its color is blue or blue-white.",
+            "cn": "弧矢七是联星，主星弧矢七A的视星等是+1.5等，光谱类型为B2。由于表面的温度是22,200K，因此，它的颜色是蓝色或蓝白色。"
+        },
+        "fs22_2": {
+            "en": "The traditional English name of Adhara comes from Arabic, meaning \"virgin\". In Chinese astronomy, \"Hu Shi\" means bow and arrow. It forms an asterism \"Hu Shi\" with Delta Canis Majoris (Hu Shi Er), Eta Canis Majoris (Hu Shi Yi), C Puppis, ZI674, Omicron Puppis, Kappa Puppis, k Canis Majoris, and Pi Puppis, representing a bow and arrow aimed at Sirius.",
+            "cn": "弧矢七传统的英文名称源自阿拉伯文，意思是“处女”。在中国天文学中，弧矢意思是弓和箭。它与弧矢二（大犬座δ星）、弧矢一（大犬座η星）、船尾座C星、ZI674、船尾座ο星、船尾座κ星、大犬座k星和船尾座π星组成一个星官“弧矢”，是瞄准天狼星的弓与箭。"
+        },
+        "fs23_0": {
+            "en": "Castor (Gemini α), also known as Alpha Geminorum, is a star located in the constellation Gemini. It is a famous multiple star system, composed of six stars in total.",
+            "cn": "北河二（双子座α）是一颗位于双子座的恒星，是一颗著名的聚星，共为六颗星所组成。"
+        },
+        "fs23_1": {
+            "en": "Both Castor and Pollux (Gemini β) are among the bright stars in the winter night sky. These two bright stars are considered a pair in many ethnic myths. In Bayer's naming system, Castor was named α because it appears in the night sky earlier than Pollux, but in terms of apparent magnitude, the later-rising β star (Pollux) is brighter.",
+            "cn": "北河二在1678年被发现是一颗双星，两颗成员的视星等分别为2.8和2.0，二者的距离约为6″，绕行周期约为467年。北河二还有一个距离72″的暗伴星，我们少数已知的成员都是M型矮星的食双星系统。北河三的每个成员自身都是分光双星，这样的话，北河二实际上是一个六星系统。"
+        },
+        "fs23_2": {
+            "en": "Castor was discovered to be a binary star in 1678, with the two members having apparent magnitudes of 2.8 and 2.0 respectively, and a distance of about 6″, with an orbital period of about 467 years. Castor also has a faint companion star at a distance of 72″, and we know that some of the members are M dwarf eclipsing binary systems. Each member of Castor itself is a spectroscopic binary, so in fact, Castor is a six-star system.",
+            "cn": " 北河二与北河三（双子座β）都是冬季夜空中的亮星之一。这两个亮星在许多民族的神话中都视为一对。在拜耳命名法中，北河二因为比北河三早出现在夜空中而被命名为α星，但在视星等上，稍晚些才升起的β星（北河三）比它光亮。"
+        },
+        "fs24_0": {
+            "en": "Shaula (Scorpius λ), also known as Lambda Scorpii, is the second brightest star in the constellation Scorpius and one of the brightest stars in the night sky. Although Shaula is the second brightest star in Scorpius, it is named λ in Bayer's naming system. Its common English name comes from Arabic, meaning \"raised tail\", because it forms the tail of the scorpion (Scorpius).",
+            "cn": "尾宿八(天蝎座λ) 是天蝎座的第二亮星，也是夜空中最亮的星之一。虽然尾宿八是天蝎座第二亮星，但其在拜耳命名法中被命名为λ。其英文俗名来自阿拉伯语，意为“翘起的尾巴”，因为其形成了蝎子（天蝎座）的尾巴。"
+        },
+        "fs24_1": {
+            "en": "Ranked 25th on the list of bright stars, its apparent magnitude is 1.6 and its absolute magnitude is -4.60. It is 570 light-years away from Earth. Its spectral luminosity type is B1.5IV, and its luminosity in the visible light band is 5900 times that of the Sun.",
+            "cn": "在亮星表上排名第24，视星等为1.6等，绝对星等-4.60等。距离地球570光年。光谱光度型为B1.5IV，可见光波段光度为太阳的5900倍。"
+        },
+        "fs24_2": {
+            "en": "Shaula is also a multiple star system. A telescope can resolve it into a bright star of magnitude 1.6 and two faint stars below magnitude 12. The 1.6 magnitude primary star also contains three closely spaced stars, so the total number of stars in this system reaches five.",
+            "cn": "尾宿八也是一颗聚星，用望远镜可以将其分辨为一个1.6等的亮星以及2颗12等以下的暗弱恒星。而1.6等的主星中也包含了相距很近的3颗恒星，所以这个系统的总恒星数目便达到了5颗。"
+        },
+        "fs25_0": {
+            "en": "Gacrux (Crux γ), also known as Gamma Crucis, is the nearest red giant star to the Sun. As Gacrux is located in the sky at a declination of -60 degrees, it can only be seen from places south of the Tropic of Cancer.",
+            "cn": "十字架一（南十字座γ），是距离太阳最近的红巨星。由于十字架一位于赤纬-60度的天空，所以只有在北回归线以南的地方才可以看到它。"
+        },
+        "fs25_1": {
+            "en": "According to parallax measurements by the Hipparcos satellite, Gacrux is about 88 light-years away from the Sun. With an apparent magnitude of 1.64, it is the third brightest star in the southern circumpolar constellation Crux, and one of the brightest stars in the entire sky. It is a semi-regular variable star, with multiple periods.",
+            "cn": "根据依巴谷卫星的视差测量，十字架一距离太阳大约88光年。视星等1.64，是南天拱极星座南十字座内第三亮的恒星，并且是全天最亮星之一。它是一个半规则变星，有多重的周期。"
+        },
+        "fs25_2": {
+            "en": "It has evolved away from the main sequence and become a red giant star, but it is likely now on the red giant branch rather than the asymptotic giant branch. Although it is only 30% more massive than the Sun, at this stage it has expanded to 90 times the radius of the Sun. It radiates about 1,000 times the luminosity of the Sun, with an outer atmosphere temperature of about 3,400K, giving it a distinct orange-red color.",
+            "cn": "它已经演化离主序带，变成一颗红巨星，但是现在很可能是在红巨星分支而不是渐近巨星分支。虽然质量只比太阳大30%，在这个阶段它已经膨胀到90倍太阳半径。辐射出大约1000倍太阳光度，外层大气温度约3,400K，它的颜色是显著的橙红色。"
+        },
+        "fs26_0": {
+            "en": "Bellatrix (Orion γ), also known as Gamma Orionis, is a star in the constellation Orion, located 5°west of Betelgeuse (Orion α).",
+            "cn": "参宿五（猎户座γ），亦作猎户座γ，是猎户座中的一颗恒星，位于参宿四（猎户座α）以西5°的位置。"
+        },
+        "fs26_1": {
+            "en": "Bellatrix has a mass 8.6 times that of the Sun and is approximately 25 million years old. It was previously classified as a giant star, but is now classified as a B-type main-sequence star. Its distance from the solar system is about 250 light-years (77 parsecs), from which its radius is calculated to be about 6 times that of the Sun.",
+            "cn": "参宿五的质量是太阳质量的8.6倍，其年龄约为2500万年，以前分类巨星、现在分类B型主序星。其距太阳系的距离约为250光年（77秒差距），因此而推算出其半径约为太阳半径的6倍。"
+        },
+        "fs26_2": {
+            "en": "Bellatrix was once thought to belong to the Orion OB1 association, moving together with other stars in the association in a larger space. This association also includes the famous Orion's Belt (i.e., Alnitak, Alnilam, and Mintaka). However, later research showed that Bellatrix is much closer to the solar system than other stars in the association, so this view was refuted.",
+            "cn": "参宿五曾被认为属于猎户座OB1星协，它与星协中的其他恒星在一个较大的空间中共同运动，该星协还包括著名的猎户座腰带（即参宿一、参宿二以及参宿三），但后来的研究显示，参宿五较之星协中其他恒星远靠近于太阳系，因此该看法被否定。"
+        },
+        "fs27_0": {
+            "en": "Elnath (Taurus β), also known as Beta Tauri, is the second brightest star in the constellation Taurus, with an apparent magnitude of 1.65. It is 134 light-years away from Earth and is a chemically peculiar B7 giant star. ",
+            "cn": "五车五（金牛座β），为金牛座第二亮星，视星等为1,65等。它距离地球134光年，是一颗化学性质特殊的B7巨星"
+        },
+        "fs27_1": {
+            "en": " This star, being on the border of Taurus and Auriga, had two cname in the Bayer designation: Taurus β and Auriga γ. Ptolemy considered this star to be shared by Auriga and Taurus, so Johann Bayer assigned it a name in both constellations.",
+            "cn": "这颗恒星因为位于金牛座与御夫座的边界，所以在拜耳命名法中曾有两个名称：金牛座β和御夫座γ。托勒密认为这颗恒星由御夫座和金牛座共用，所以约翰·拜耳在两个星座中都为它指定了一个名称。"
+        },
+        "fs27_2": {
+            "en": "In China, \"Wuche\" means \"five chariots\", referring to the asterism composed of Taurus β, Auriga ι, Auriga α, Auriga β, and Auriga θ. Therefore, the Chinese name for Taurus β is Wuche Wu (Five Chariots Five).",
+            "cn": "在中国，五车的意思为“五辆战车”，指由金牛座β、御夫座ι、御夫座α、御夫座β和御夫座θ组成的星官。因此，金牛座β的中国名称是五车五。"
+        },
+        "fs28_0": {
+            "en": "Miaplacidus (Carina β), also known as Beta Carinae, is the second brightest star in the constellation Carina and one of the brightest stars in the entire sky, with an apparent magnitude of +1.68.",
+            "cn": "翻译成英文：南船五（船底座β）是船底座第二亮星，也是全天最亮的恒星之一，视星等为+1.68。"
+        },
+        "fs28_1": {
+            "en": "It is the brightest star in the well-known southern constellation Diamond Cross, located at the southwest end of this star cluster. The English name Miaplacidus means \"calm waters\". It is located near the planetary nebula IC 2448.",
+            "cn": "它是广为人知的南极星群钻石十字中最亮的恒星，位于该星群的西南端。南船五英文名意为“平静的水”。它位于行星状星云IC 2448附近。"
+        },
+        "fs29_0": {
+            "en": "Alnilam (Orion ε), located in the constellation Orion, is also known as Orion 46 in the Flamsteed designation system. It is the 29th brightest star in the entire night sky and ranks 4th in the constellation Orion.",
+            "cn": "参宿二（猎户座ε）位于猎户座，在佛兰斯蒂德命名法中称为猎户座46。它是全夜空第29亮的恒星，在猎户座中则名列第4位。"
+        },
+        "fs29_1": {
+            "en": "Alnilam is a B0Ia blue supergiant star. When observed from Earth, it is found on the belt of Orion. People living in mid-latitude regions will find Alnilam at its highest point in the sky at midnight on December 15 each year.",
+            "cn": "参宿二是一颗B0Ia蓝超巨星，从地球上观测参宿二，会发现它位在猎户座的腰带上。居住在中纬度地区的人们会在每年12月15日的半夜发现参宿二位在天空中的最高点。"
+        },
+        "fs29_2": {
+            "en": "Because the spectrum of Alnilam is relatively simple, it is very useful for astronomers studying interstellar matter. In the next million years, this star may evolve into a Wolf-Rayet star and explode into a supernova.",
+            "cn": "因为参宿二光谱相对简单，对于天文学家研究星际物质非常有用。在接下来的百万年内，这颗星可能演化成为沃尔夫–拉叶星，并爆炸成为超新星。"
+        },
+        "fs30_0": {
+            "en": "Alnair (Grus α), also known as Gruis α, is the brightest star in the constellation Grus, ranking 30th in brightness in the entire sky.",
+            "cn": "鹤一（天鹤座α）是天鹤座最亮的恒星，全天亮度排名30。"
+        },
+        "fs30_1": {
+            "en": "The English name of Alnair comes from Arabic, derived from its Arabic name al-Nayyir min Dhanab al-ḥut (al-Janubiyy), which means \"the brightest (star) belonging to the tail of the (southern) fish (constellation)\".",
+            "cn": "鹤一的英名称来自于阿拉伯语，该词派生于鹤一的阿拉伯名称al-Nayyir min Dhanab al-ḥut (al-Janubiyy),意为“属于(南)鱼（座）的尾巴的最亮的（恒星）”。"
+        },
+        "bk1_0": {
+            "en": "Gaia BH1 is located in the constellation Ophiuchus and comprises a G-type main-sequence star along with a companion that is likely a stellar black hole, forming a binary system. It is situated approximately 1,560 light-years (478 parsecs) away from the Solar System. As of 2022, astronomers had reason to believe that it is the closest known black hole system to Earth.",
+            "cn": "盖亚BH1位于蛇夫座，包含一颗G型主序星和一颗可能是恒星黑洞的联星，与太阳系的距离大约1,560光年（478秒差距）。截至2022年，天文学家有理由相信，它是已知最接近的黑洞系统。"
+        },
+        "bk1_1": {
+            "en": "The star and the black hole orbit each other with a period of 185.59 days and have an orbital eccentricity of 0.45. The star has a mass and radius similar to that of the Sun, with an effective surface temperature of about 5,850 Kelvin.",
+            "cn": "这颗恒星和黑洞以185.59天的周期相绕着公转，离心率为0.45。恒星的质量与半径和太阳相近，表面有效温度大约是5,850K。"
+        },
+        "bk2_0": {
+            "en": "盖亚BH3是由一颗光谱类型为G的贫金属巨星和一颗恒星质量黑洞组成的一个联星系统。它位于天鹰座，距离1,926光年（590.6±5.8秒差距）。",
+            "cn": "Gaia BH3 is a binary system composed of a metal-poor giant star with a spectral type G and a stellar-mass black hole. It is located in the constellation Aquila, at a distance of 1,926 light-years (590.6 ± 5.8 parsecs) from Earth."
+        },
+        "bk2_1": {
+            "en": "The black hole and the giant star orbit the system's center of mass once every 11.6 years, with their orbital separation ranging from 4.5 to 29 astronomical units (AU). The black hole has a mass of 32.70 times that of the Sun, making it the heaviest known stellar black hole in the Milky Way.",
+            "cn": "黑洞和恒星每11.6年绕系统质心运行一次，轨道距离从4.5–29 AU。黑洞的质量是太阳的32.70倍，是银河系中已知最重的恒星黑洞。"
+        },
+        "bk2_2": {
+            "en": "Gaia BH3 was found to be part of a disrupted low-mass star cluster, which is now a stellar stream called ED-2 in the Galactic halo. This stream is very old, comparable in age to the globular cluster M92. This suggests that Gaia BH3 likely formed more than 13 billion years ago and may have originated from the direct collapse of a massive star.",
+            "cn": "盖亚BH3被发现是一个低质量星团被中断的一部分，这个部分目前是银晕中称为ED-2的星流。这个星流非常古老，其年龄可与球状星团M92相媲美。这意味着盖亚BH3可能形成于130多亿年前，并可能是通过大质量恒星的直接坍塌形成的。"
+        },
+        "bk3_0": {
+            "en": "Gaia BH2 is a binary system composed of a red giant and what is very likely a stellar-mass black hole. Located in the constellation Centaurus, Gaia BH2 is approximately 3,800 light-years away from Earth, making it the second closest known black hole system to our planet.",
+            "cn": "盖亚BH2是由红巨星和很可能是恒星质量黑洞组成的一个联星系统。盖亚BH2位于半人马座，距离在3,800光年外，使其成为距离地球第二近的黑洞系统。"
+        },
+        "bk3_1": {
+            "en": "The black hole and the red giant orbit the system's center of mass once every 1,277 days (about 3.5 years), with a moderate orbital eccentricity of 0.518. The black hole has a mass estimated to be about 8.94 times that of the Sun, while the red giant has a mass of approximately 1.07 solar masses and a radius about 7.77 times larger than the Sun, with an estimated surface temperature of 4,604 Kelvin.",
+            "cn": "黑洞和红巨星每1,277天（约3.5年）绕系统重心运行一次，离心率为中等的0.518。黑洞的质量大约太阳的8.94倍，红巨星的质量约是1.07倍，半径为7.77其温度估计为4,604K。"
+        },
+        "bk4_0": {
+            "en": "A0620-00 is a stellar-mass black hole candidate located in the constellation Monoceros. It resides in a binary system consisting of a more massive component and a less massive companion, where the more massive star has evolved into a black hole.",
+            "cn": "A0620-00是位于麒麟座的恒星质量黑洞候选者。它位于一个双星系统中，其中一颗质量较大，而另一颗质量比较小，大质量的恒星变成黑洞。"
+        },
+        "bk4_1": {
+            "en": "Its mass is currently estimated to be 6.6 times that of the Sun.",
+            "cn": "它的质量目前估计是太阳质量的6 .6倍。"
+        },
+        "bk5_0": {
+            "en": "OGLE-2011-BLG-0462, also known as MOA-2011-BLG-191, is a stellar-mass black hole isolated in interstellar space. OGLE-2011-BLG-0462 lies at a distance of 1,720 parsecs (5,610 light years) in the direction of the galactic bulge in the constellation Sagittarius.",
+            "cn": "OGLE-2011-BLG-0462，也被称为MOA-2011-BLG-191，是一个孤立于星际空间中的恒星质量黑洞。OGLE-2011-BLG-0462位于射手座方向的银河核球区域内，距离地球约1,720秒差距（5,610光年）。"
+        },
+        "bk5_1": {
+            "en": "The black hole has a mass of about 6.03 times that of the Sun. OGLE-2011-BLG-0462 is the first truly isolated black hole which has been confirmed.",
+            "cn": "该黑洞的质量约为6.03倍太阳质量。OGLE-2011-BLG-0462是首个被确认的真正孤立的黑洞。"
+        },
+        "bk6_0": {
+            "en": "XTE J1118+480 is a low-mass X-ray binary in the constellation Ursa Major. It is a soft X-ray transient that most likely contains a black hole and is probably a microquasar.",
+            "cn": "XTE J1118+480 是大熊座中的一个低质量X射线双星系统。它是一个软X射线暂现源，最有可能包含一个黑洞，并且很可能是一个微类星体。"
+        },
+        "bk6_1": {
+            "en": "XTE is the standard designation for objects discovered by this satellite. It is also catalogued as 2MASS J11181079+4802126 in the Two-Micron All Sky Survey catalogue of infrared objects, and has been given the variable star designation KV Ursae Majoris",
+            "cn": "XTE 是由该卫星发现的天体的标准命名。它也在两微米全天巡天（2MASS）红外天体目录中被编录，编号为 2MASS J11181079+4802126，并且被赋予了变星名称 KV Ursae Majoris。"
+        },
+        "bk7_0": {
+            "en": "Cygnus X-1 is a binary star system located in the constellation Cygnus within the Milky Way galaxy. It is a famous X-ray source that was discovered during a rocket flight in 1964 and is one of the strongest X-ray sources observed from Earth.",
+            "cn": "天鹅座X-1是一个银河系内位于天鹅座的双星系统，是著名的X射线源。它在1964年的一次火箭弹道飞行时被发现，是从地球观测最强的X射线源之一。"
+        },
+        "bk7_1": {
+            "en": "Cygnus X-1 was one of the first objects to be widely recognized as a black hole candidate and remains one of the most intensely studied objects of its kind. Current estimates place its mass at 14.8 times that of the Sun, and its density is so high that a black hole is considered the only plausible explanation.",
+            "cn": "天鹅座X-1是最先被广泛承认为黑洞的候选星体，也是同类星体中最受研究关注的。现在估计其质量为太阳质量的14.8倍，而其密度之高使黑洞成为唯一一种解释。"
+        },
+        "bk7_2": {
+            "en": "Located approximately 6,070 light-years from the Sun, Cygnus X-1 consists of a black hole and a supergiant variable star cataloged as HDE 226868.",
+            "cn": "天鹅座X-1距离太阳大约6,070光年，另一成员为一颗超巨星变星，编号为HDE226868。"
+        },
+        "bk7_3": {
+            "en": "The two stars orbit each other at a distance of 0.2 astronomical units. The stellar wind from the supergiant star provides material for the accretion disk surrounding the X-ray source, which is believed to be the black hole.",
+            "cn": "两者相互围绕公转，距离为0.2天文单位。该星的星风为X射线源的吸积盘提供物质。"
+        },
+        "bk8_0": {
+            "en": "",
+            "cn": ""
+        },
+        "bk8_1": {
+            "en": "",
+            "cn": ""
+        },
+        "bk9_0": {
+            "en": "",
+            "cn": ""
+        },
+        "bk9_1": {
+            "en": "",
+            "cn": ""
+        },
+        "bk10_0": {
+            "en": "",
+            "cn": ""
+        },
+        "bk10_1": {
+            "en": "",
+            "cn": ""
+        },
+        "bk11_0": {
+            "en": "",
+            "cn": ""
+        },
+        "bk11_1": {
+            "en": "",
+            "cn": ""
+        },
+        "bk12_0": {
+            "en": "",
+            "cn": ""
+        },
+        "bk12_1": {
+            "en": "",
+            "cn": ""
+        },
+        "bk13_0": {
+            "en": "",
+            "cn": ""
+        },
+        "bk13_1": {
+            "en": "",
+            "cn": ""
+        },
+        "bk14_0": {
+            "en": "",
+            "cn": ""
+        },
+        "bk14_1": {
+            "en": "",
+            "cn": ""
+        }
+    },
+    "discs": {
+        "hall": {
+            "en": "Asaph Hall",
+            "cn": "阿萨夫·霍尔"
+        },
+        "galileo": {
+            "en": "Galileo Galilei",
+            "cn": "伽利略·伽利莱"
+        },
+        "galileo&marius": {
+            "en": "Galileo Galilei\nSimon Marius",
+            "cn": "伽利略·伽利莱\n西门·马里乌斯"
+        },
+        "herschel": {
+            "en": "Wilhelm Herschel",
+            "cn": "威廉·赫歇尔"
+        },
+        "cassini": {
+            "en": "Domenico Cassini",
+            "cn": "多梅尼科·卡西尼"
+        },
+        "huygens": {
+            "en": "Christiaan Huygens",
+            "cn": "克里斯蒂安·惠更斯"
+        },
+        "lv&ca": {
+            "en": "Urbain Le Verrier\nJohn Couch Adams",
+            "cn": "于尔班·勒威耶\n约翰·柯西·亚当斯"
+        },
+        "wb&gb&wl": {
+            "en": "William Bond\nGeorge Band\nWilliam Lassell",
+            "cn": "威廉·邦德\n乔治·邦德\n威廉·拉塞尔"
+        },
+        "kuiper": {
+            "en": "Gerard Kuiper",
+            "cn": "杰拉德·柯伊伯"
+        },
+        "lassell": {
+            "en": "William Lassell",
+            "cn": "威廉·拉塞尔"
+        },
+        "voyager-1": {
+            "en": "Voyager 1",
+            "cn": "旅行者1号"
+        },
+        "voyager-2": {
+            "en": "Voyager 2",
+            "cn": "旅行者2号"
+        },
+        "christy": {
+            "en": "James Christy",
+            "cn": "詹姆斯·克里斯蒂"
+        },
+        "piazzi": {
+            "en": "Giuseppe Piazzi",
+            "cn": "朱塞佩·皮亚齐"
+        },
+        "tombaugh": {
+            "en": "Clyde Tombaugh",
+            "cn": "克莱德·汤博"
+        },
+        "brown": {
+            "en": "Michael Brown",
+            "cn": "迈克尔·布朗"
+        },
+        "mb&ct&dr": {
+            "en": "Michael Brown\nChadwick Trujillo\nDavid Rabinowitz",
+            "cn": "迈克尔·布朗\n查德威克·特鲁希略\n戴维·拉比诺维茨"
+        },
+        "olbers": {
+            "en": "Heinrich Olbers",
+            "cn": "海因里希·奥伯斯"
+        },
+        "harding": {
+            "en": "Karl Ludwig Harding",
+            "cn": "卡尔·路德维希·哈丁"
+        },
+        "psw": {
+            "en": "Project Space Watch",
+            "cn": "太空巡视项目"
+        },
+        "des": {
+            "en": "Deep Ecliptic Survey",
+            "cn": "深度黄道巡天"
+        },
+        "trujillo&brown": {
+            "en": "Chad Trujillo\nMike Brown",
+            "cn": "查德·特鲁希略\n迈克·布朗"
+        },
+        "gasparis": {
+            "en": "Annibale de Gasparis",
+            "cn": "安尼巴莱·德·加斯帕里斯"
+        },
+        "jt&jl": {
+            "en": "David Jewitt\nJane Luu",
+            "cn": "大卫·朱维特\n珍妮·刘"
+        },
+        "ferrin": {
+            "en": "Ignacio Ferrin",
+            "cn": "伊格纳西奥·费瑞恩"
+        },
+        "hr&mb&kb": {
+            "en": "Henry Roe\nMike Brown\nKristina Barkume",
+            "cn": "亨利·罗\n迈克·布朗\n克里斯蒂娜·巴库姆"
+        },
+        "halley": {
+            "en": "Edmond Halley",
+            "cn": "爱德蒙·哈雷"
+        },
+        "pm&jfe": {
+            "en": "Pierre Mechain\nJohann Franz Encke",
+            "cn": "皮埃尔·梅尚\n约翰·弗朗茨·恩克"
+        },
+        "faye": {
+            "en": "Herve Faye",
+            "cn": "法叶"
+        },
+        "hld": {
+            "en": "Heinrich Louis d'Arrest",
+            "cn": "海因里希·路易·达雷"
+        },
+        "jlp": {
+            "en": "Jean Louis Pons\nFriedrich Winnecke",
+            "cn": "尚·路易斯·庞士\n弗里德里希·温尼克"
+        },
+        "hpt": {
+            "en": "Horace Parnell Tuttle",
+            "cn": "贺拉斯·帕内尔·塔特尔"
+        },
+        "tempel": {
+            "en": "Wilhelm Tempel",
+            "cn": "威廉·坦普尔"
+        },
+        "wt&ls&ln": {
+            "en": "Wilhelm Tempel\nLewis Swift\nLEANER",
+            "cn": "威廉·坦普尔\n路易斯·斯威夫特\n近地小行星研究小组"
+        },
+        "jlp&wb": {
+            "en": "Jean Louis Pons\nWilliam Brooks",
+            "cn": "尚·路易斯·庞士\n威廉·布鲁克斯"
+        },
+        "wolf": {
+            "en": "Max Wolf",
+            "cn": "马克斯·沃尔夫"
+        },
+        "finlay": {
+            "en": "William Henry Finlay",
+            "cn": "威廉·亨利·芬利"
+        },
+        "wb": {
+            "en": "William Brooks",
+            "cn": "威廉·布鲁克斯"
+        },
+        "holmes": {
+            "en": "Edwin Holmes",
+            "cn": "埃德温·霍姆斯"
+        },
+        "borrelly": {
+            "en": "Alphonse Borrelly",
+            "cn": "阿方斯·包瑞利"
+        },
+        "ah&tb": {
+            "en": "Alan Hale\nThomas Bopp",
+            "cn": "艾伦·海尔\n托马斯·波普"
+        }
+    },
+    "types": {
+        "mbas": {
+            "en": "Main Belt Asteroid",
+            "cn": "主带小行星"
+        },
+        "centaur": {
+            "en": "Centaur",
+            "cn": "半人马小行星"
+        },
+        "plutinos": {
+            "en": "Plutinos",
+            "cn": "冥族小天体"
+        },
+        "kbos": {
+            "en": "Cubewano(KBOs)",
+            "cn": "经典柯伊伯带天体（KBOs）"
+        },
+        "sbos": {
+            "en": "Scattered Disc Objects(SBOs)",
+            "cn": "离散盘天体（SBOs）"
+        },
+        "period": {
+            "en": "Periodic",
+            "cn": "周期型"
+        },
+        "long": {
+            "en": "Long-Term",
+            "cn": "长周期型"
+        },
+        "htc": {
+            "en": "Halley-type comets",
+            "cn": "哈雷族彗星"
+        },
+        "etc": {
+            "en": "Encke-type comets",
+            "cn": "恩克族彗星"
+        },
+        "jfc": {
+            "en": "Jupiter-family comets",
+            "cn": "木星族彗星"
+        }
+    },
+    "units": {
+        "b-13": {
+            "en": "1km",
+            "cn": "1公里"
+        },
+        "b-12": {
+            "en": "10km",
+            "cn": "10公里"
+        },
+        "b-11": {
+            "en": "100km",
+            "cn": "100公里"
+        },
+        "b-10": {
+            "en": "1000km",
+            "cn": "1000公里"
+        },
+        "b-9": {
+            "en": "10,000km",
+            "cn": "1万公里"
+        },
+        "b-8": {
+            "en": "100,000km",
+            "cn": "10万公里"
+        },
+        "b-7": {
+            "en": "1000,000km",
+            "cn": "100万公里"
+        },
+        "b-6": {
+            "en": "10,000,000km",
+            "cn": "1000万公里"
+        },
+        "b-5": {
+            "en": "1AU(Astronomical Unit)",
+            "cn": "1天文单位"
+        },
+        "b-4": {
+            "en": "10AU",
+            "cn": "10天文单位"
+        },
+        "b-3": {
+            "en": "100AU",
+            "cn": "100天文单位"
+        },
+        "b-2": {
+            "en": "1000AU",
+            "cn": "1000天文单位"
+        },
+        "b-1": {
+            "en": "10,000AU",
+            "cn": "1万天文单位"
+        },
+        "b0": {
+            "en": "1LY(Light Year)",
+            "cn": "1光年"
+        },
+        "b1": {
+            "en": "10LY",
+            "cn": "10光年"
+        },
+        "b2": {
+            "en": "100LY",
+            "cn": "100光年"
+        },
+        "b3": {
+            "en": "1000LY",
+            "cn": "1000光年"
+        },
+        "b4": {
+            "en": "10,000LY",
+            "cn": "1万光年"
+        },
+        "b5": {
+            "en": "100,000LY",
+            "cn": "10万光年"
+        },
+        "b6": {
+            "en": "1mLY(Million Light Year)",
+            "cn": "100万光年"
+        },
+        "b7": {
+            "en": "10mLY",
+            "cn": "1000万光年"
+        },
+        "b8": {
+            "en": "100mLY",
+            "cn": "1亿光年"
+        },
+        "b9": {
+            "en": "1000mLY",
+            "cn": "10亿光年"
+        },
+        "b10": {
+            "en": "10,000mLY",
+            "cn": "100亿光年"
+        },
+        "b11": {
+            "en": "100,000mLY",
+            "cn": "1千亿光年"
+        },
+        "b12": {
+            "en": "1000,000mLY",
+            "cn": "1万亿光年"
+        }
+    },
+    "scopes": {
+        "goto-planetary": {
+            "en": "Heading to the [Planetary System] Panoramic View",
+            "cn": "前往【行星系统】全景视角"
+        },
+        "goto-solar": {
+            "en": "Heading to the [Star System] Panoramic View",
+            "cn": "前往【恒星系统】全景视角"
+        },
+        "goto-helio": {
+            "en": "Heading to the [Local Bubble] Panoramic View",
+            "cn": "前往【本地泡】全景视角"
+        },
+        "goto-stellar": {
+            "en": "Heading to the [Gould Belt] Panoramic View",
+            "cn": "前往【古尔德带】全景视角"
+        },
+        "goto-milkyway": {
+            "en": "Heading to the [Milky Way Galaxy] Panoramic View",
+            "cn": "前往【银河系】全景视角"
+        },
+        "goto-localgg": {
+            "en": "Heading to the [Local Group of Galaxies] Panoramic View",
+            "cn": "前往【本星系群】全景视角"
+        },
+        "goto-virgosc": {
+            "en": "Heading to the [Virgo Supercluster] Panoramic View",
+            "cn": "前往【室女座超星系团】全景视角"
+        },
+        "goto-laniakea": {
+            "en": "Heading to the [Laniakea Supercluster] Panoramic View",
+            "cn": "前拉【尼亚凯亚超星系团】全景视角"
+        },
+        "goto-observable": {
+            "en": "Heading to the [Observable Universe] Panoramic View",
+            "cn": "前往【可观测宇宙】全景视角"
+        },
+        "solar-title": {
+            "en": "The Solar System in a narrow sense (radiation range)",
+            "cn": "狭义太阳系（辐射范围）"
+        },
+        "solar-desc": {
+            "en": "(diameter ≈79 AU or 11.8 billion km)",
+            "cn": "（直径≈79天文单位或118亿公里）"
+        },
+        "helio-title": {
+            "en": "Solar System in a broad sense (gravitational limit)",
+            "cn": "广义太阳系（引力极限）"
+        },
+        "helio-desc": {
+            "en": "(diameter ≈100,000 AU or 15 trillion km)",
+            "cn": "（直径≈10万天文单位或15万亿公里）"
+        },
+        "milkyway-title": {
+            "en": "Milky Way Galaxy",
+            "cn": "银河系"
+        },
+        "milkyway-desc": {
+            "en": "(diameter ≈100,000 light-years)",
+            "cn": "（直径≈10万光年）"
+        },
+        "localgg-title": {
+            "en": "Local Group of Galaxies",
+            "cn": "本星系群"
+        },
+        "localgg-desc": {
+            "en": "(diameter ≈10 million light-years)",
+            "cn": "（直径≈1000万光年）"
+        },
+        "virgosc-title": {
+            "en": "Virgo(Local) Supercluster",
+            "cn": "室女座（本）超星系团"
+        },
+        "virgosc-desc": {
+            "en": "(diameter ≈110 million light-years)",
+            "cn": "(本星系团，直径≈1.1亿光年）"
+        },
+        "laniakea-title": {
+            "en": "Laniakea Supercluster",
+            "cn": "拉尼亚凯亚超星系团"
+        },
+        "laniakea-desc": {
+            "en": "(diameter ≈520 million light-years)",
+            "cn": "（超星系团，直径≈5.2亿光年）"
+        },
+        "observable-title": {
+            "en": "Observable Universe",
+            "cn": "可观测宇宙"
+        },
+        "observable-desc": {
+            "en": "(Hubble Diameter ≈93 billion light-years)",
+            "cn": "（哈勃直径≈930亿光年）"
+        }
+    },
+    "todos": {
+        "dev": {
+            "en": "This part of the function is still under development...",
+            "cn": "此部分功能尚在开发中…"
+        },
+        "stories": {
+            "en": "Story-Mode is under development...",
+            "cn": "大量故事模式尚在开发，敬请期待……"
+        }
+    },
+    "tags": {
+        "cat": {
+            "en": "Category",
+            "cn": "类别"
+        },
+        "nick": {
+            "en": "God/Char",
+            "cn": "神祇/人物"
+        },
+        "belongs": {
+            "en": "Parent\nplanet",
+            "cn": "母行星"
+        },
+        "sphere": {
+            "en": "Hydrostatic\nequilibrium",
+            "cn": "流体静力平衡"
+        },
+        "seq": {
+            "en": "Sequence\nnumber",
+            "cn": "排列号"
+        },
+        "diam": {
+            "en": "Equatorial\ndiameter",
+            "cn": "赤道直径"
+        },
+        "aid": {
+            "en": "Asteroid\nnumber",
+            "cn": "小行星编号"
+        },
+        "cid": {
+            "en": "Comet number",
+            "cn": "彗星编号"
+        },
+        "ksn": {
+            "en": "Satellites\nnumber",
+            "cn": "已知卫星数量"
+        },
+        "date": {
+            "en": "Discovery\ndate",
+            "cn": "首次发现日期"
+        },
+        "disc": {
+            "en": "Discoverer",
+            "cn": "发现者"
+        },
+        "astronomical": {
+            "en": "Astronomical Parameters",
+            "cn": "天文参数"
+        },
+        "overview": {
+            "en": "Celestial Information Overview",
+            "cn": "天体信息概述"
+        },
+        "radius": {
+            "en": "Semi-major axis",
+            "cn": "轨道半轴长"
+        },
+        "lon": {
+            "en": "Longitude of\nascending node",
+            "cn": "升交点黄经"
+        },
+        "obl": {
+            "en": "Inclination",
+            "cn": "轨道倾斜角"
+        },
+        "ecc": {
+            "en": "Eccentricity",
+            "cn": "轨道离心率"
+        },
+        "prd": {
+            "en": "Orbital period\n(sidereal)",
+            "cn": "公转周期\n（恒星日）"
+        },
+        "nra": {
+            "en": "North pole\nright ascension",
+            "cn": "北极赤经"
+        },
+        "nd": {
+            "en": "North pole\ndeclination",
+            "cn": "北极赤纬"
+        },
+        "_obl": {
+            "en": "Axial tilt",
+            "cn": "转轴倾斜角"
+        },
+        "_prd": {
+            "en": "Rotation period\n(sidereal)",
+            "cn": "自转周期\n（恒星日）"
+        },
+        "type": {
+            "en": "Orbit type",
+            "cn": "轨道类型"
+        },
+        "physical": {
+            "en": "Physical Parameters",
+            "cn": "物理参数"
+        },
+        "structure": {
+            "en": "Structure Parameters",
+            "cn": "结构参数"
+        },
+        "max": {
+            "en": "Largest known\ncelestial body",
+            "cn": "已知最大天体"
+        },
+        "distances": {
+            "en": "Distance Range\nfrom the Sun",
+            "cn": "距离太阳范围"
+        },
+        "total": {
+            "en": "Asteroid Number",
+            "cn": "小行星数量"
+        },
+        "weight": {
+            "en": "Total mass",
+            "cn": "总质量"
+        },
+        "ra": {
+            "en": "Right ascension",
+            "cn": "赤经"
+        },
+        "dec": {
+            "en": "Declination",
+            "cn": "赤纬"
+        },
+        "brc": {
+            "en": "Brightness\nranking in\nconstellation",
+            "cn": "星座内恒星\n亮度排名"
+        },
+        "brs": {
+            "en": "Brightness\nranking of\nentire sky",
+            "cn": "全天恒星\n亮度排名"
+        },
+        "cst": {
+            "en": "Constellation",
+            "cn": "所属星座"
+        },
+        "dist": {
+            "en": "Distance\n(from Earth)",
+            "cn": "距离（地球）"
+        },
+        "ab": {
+            "en": "Bayer\ndesignation",
+            "cn": "恒星拜耳命名"
+        },
+        "spec": {
+            "en": "Star Spectrum",
+            "cn": "恒星光谱"
+        },
+        "cls": {
+            "en": "Harvard spectral\nclassification",
+            "cn": "哈佛光谱分类"
+        },
+        "lum": {
+            "en": "Yerkes luminosity\nclasses",
+            "cn": "耶基斯光度分类"
+        },
+        "fid": {
+            "en": "Flamsteed\ndesignation",
+            "cn": "弗兰斯蒂德命名"
+        },
+        "hd": {
+            "en": "Henry Draper\nCatalogue",
+            "cn": "亨利·德雷伯\n星表编号"
+        },
+        "hip": {
+            "en": "HIP Number.",
+            "cn": "依巴谷|第谷\n星表编号"
+        },
+        "mul": {
+            "en": "Multiple\nstar system",
+            "cn": "多星系统"
+        },
+        "mag": {
+            "en": "Apparent\nmagnitude",
+            "cn": "视星等"
+        },
+        "abs": {
+            "en": "Absolute\nmagnitude",
+            "cn": "绝对星等"
+        }, 
+        "swz": {
+            "en": "Schwarzschild\nRadius\nTheoretical\n(1Ktimes magnified)",
+            "cn": "理论史瓦西半径\n渲染放大1千倍"
+        },
+        "csr": {
+            "en": "Companion Star\nRadius",
+            "cn": "撕裂伴星半径"
+        }, 
+        "evl": {
+            "en": "Evolutionary stage",
+            "cn": "演化阶段"
+        }
+    },
+    "phys": {
+        "m": {
+            "en": "Mass",
+            "cn": "质量"
+        },
+        "s": {
+            "en": "Surface area",
+            "cn": "表面积"
+        },
+        "v": {
+            "en": "Volume",
+            "cn": "体积"
+        },
+        "d": {
+            "en": "Mean density",
+            "cn": "平均密度"
+        },
+        "g": {
+            "en": "Surface gravity",
+            "cn": "表面重力"
+        },
+        "e": {
+            "en": "Escape velocity",
+            "cn": "逃逸速度"
+        },
+        "r": {
+            "en": "Albedo\nreflection",
+            "cn": "表面反射率"
+        },
+        "t": {
+            "en": "Average\ntemperature",
+            "cn": "表面平均温度"
+        },
+        "a": {
+            "en": "Apparent\nmagnitude",
+            "cn": "视星等"
+        },
+        "p": {
+            "en": "Period of\nreturn",
+            "cn": "回归周期"
+        },
+        "h": {
+            "en": "Brightest\napparent magnitude",
+            "cn": "最亮视星等"
+        },
+        "x": {
+            "en": "Next return\nyear",
+            "cn": "下次回归年"
+        },
+        "z": {
+            "en": "Perihelion\ndate",
+            "cn": "近日点日期"
+        },
+        "n": {
+            "en": "Most recent\nreturn date",
+            "cn": "最近回归日期"
+        },
+        "c": {
+            "en": "Number of\nreturns",
+            "cn": "回归次数"
+        },
+        "b": {
+            "en": "Semi-major axis",
+            "cn": "半长轴"
+        },
+        "o": {
+            "en": "Radial velocity",
+            "cn": "径向速度"
+        },
+        "l": {
+            "en": "Luminosity",
+            "cn": "亮度"
+        },
+        "i": {
+            "en": "Rotational velocity",
+            "cn": "自转速度"
+        },
+        "k": {
+            "en": "Companion Mass",
+            "cn": "伴星质量"
+        }
+    },
+    "sorts": {
+        "ab-pe": {
+            "en": "Terrestrial (solid) planets.",
+            "cn": "类地（固态）行星"
+        },
+        "ab-pj": {
+            "en": "Jovian (gas giant) planets.",
+            "cn": "类木（气巨）行星"
+        },
+        "ab-pn": {
+            "en": "Neptunian (ice giant) planets.",
+            "cn": "类海（冰巨）行星"
+        },
+        "ab-se": {
+            "en": "Earth's satellite system.",
+            "cn": "地卫系统"
+        },
+        "ab-sm": {
+            "en": "Mars's satellite system.",
+            "cn": "火卫系统"
+        },
+        "ab-sj": {
+            "en": "Jupiter's satellite system.",
+            "cn": "木卫系统"
+        },
+        "ab-ss": {
+            "en": "Saturn's satellite system.",
+            "cn": "土卫系统"
+        },
+        "ab-su": {
+            "en": "Uranus's satellite system.",
+            "cn": "天卫系统"
+        },
+        "ab-sn": {
+            "en": "Neptune's satellite system.",
+            "cn": "海卫系统"
+        },
+        "ab-sp": {
+            "en": "Pluto's satellite system.",
+            "cn": "冥卫系统"
+        },
+        "agl": {
+            "en": "Sorted by orbital inclination.",
+            "cn": "按照轨道倾角排序"
+        },
+        "date": {
+            "en": "Sorted by the date of first discovery.",
+            "cn": "按照首次发现日期排序"
+        },
+        "dst": {
+            "en": "Sorted by distance.",
+            "cn": "按照距离排序"
+        },
+        "ecc": {
+            "en": "Sorted by eccentricity.",
+            "cn": "按照离心率排序"
+        },
+        "prd": {
+            "en": "Sorted by period.",
+            "cn": "按照周期排序"
+        },
+        "rad": {
+            "en": "Sorted by semi-major axis/orbital radius.",
+            "cn": "按照半长轴/轨道半径排序"
+        },
+        "seq": {
+            "en": "Sorted by order.",
+            "cn": "按照次序排序"
+        },
+        "vol": {
+            "en": "Sorted by volume.",
+            "cn": "按照体积排序"
+        },
+        "wgt": {
+            "en": "Sorted by mass.",
+            "cn": "按照质量排序"
+        },
+        "num": {
+            "en": "Sorted by quantity.",
+            "cn": "按照数量排序"
+        },
+        "name": {
+            "en": "Sort by name alphabetically",
+            "cn": "按照名称首字母排序"
+        },
+        "brt": {
+            "en": "Sorted by visual magnitude of the star.",
+            "cn": "按照恒星视星等排序"
+        }
+    },
+    "pops": {
+        "heading": {
+            "en": "Heading to:",
+            "cn": "即将前往："
+        }
+    },
+    "specs": {
+        "o": {
+            "en": "Class O",
+            "cn": "O型"
+        },
+        "b": {
+            "en": "Class B",
+            "cn": "B型"
+        },
+        "a": {
+            "en": "Class A",
+            "cn": "A型"
+        },
+        "f": {
+            "en": "Class F",
+            "cn": "F型"
+        },
+        "g": {
+            "en": "Class G",
+            "cn": "G型"
+        },
+        "k": {
+            "en": "Class K",
+            "cn": "K型"
+        },
+        "m": {
+            "en": "Class M",
+            "cn": "M型"
+        },
+        "d": {
+            "en": "Class D",
+            "cn": "D型"
+        },
+        "c": {
+            "en": "Class C",
+            "cn": "C型(碳星)"
+        }
+    },
+    "lumins": {
+        "0": {
+            "en": "Hyper-Giants",
+            "cn": "特超巨星"
+        },
+        "i": {
+            "en": "Super-Giants",
+            "cn": "超巨星"
+        },
+        "ii": {
+            "en": "Bright-Giants",
+            "cn": "亮巨星"
+        },
+        "iii": {
+            "en": "Normal-Giants",
+            "cn": "巨星"
+        },
+        "iv": {
+            "en": "Sub-Giants",
+            "cn": "次巨星"
+        },
+        "v": {
+            "en": "Main-Sequence Stars",
+            "cn": "主序星"
+        },
+        "vi": {
+            "en": "Sub-Dwarfs",
+            "cn": "次矮星"
+        },
+        "vii": {
+            "en": "White-Dwarfs",
+            "cn": "白矮星"
+        }
+    },
+    "misc": {
+        "bh": {
+            "en": "prehistoric times",
+            "cn": "史前时期"
+        },
+        "sync": {
+            "en": "Synchronous",
+            "cn": "同步（潮汐锁定）"
+        },
+        "true": {
+            "en": "Yes",
+            "cn": "是"
+        },
+        "false": {
+            "en": "No",
+            "cn": "否"
+        },
+        "choose": {
+            "en": "Please Chooose Your Language",
+            "cn": "请选择您的语言"
+        },
+        "logo": {
+            "en": "Cocosmos",
+            "cn": "掌上宇宙"
+        },
+        "slogan": {
+            "en": "Vast Starry Sea, A Glimpse of Eternity.",
+            "cn": "浩瀚星海，一眼万年。"
+        }
+    },
+    "guides": {
+        "title": {
+            "en": "Operation Guide",
+            "cn": "操作指引"
+        },
+        "toggle": {
+            "en": "Show or Hide:",
+            "cn": "显示或隐藏："
+        },
+        "skip": {
+            "en": "Are you sure to skip the operation guide?",
+            "cn": "您确定要跳过操作指引吗？"
+        },
+        "over": {
+            "en": "You can still find the operation guide here later...",
+            "cn": "稍后您依旧可以在这里查看操作指引……"
+        },
+        "1-full": {
+            "en": "Full-screen Immersive\nExperience",
+            "cn": "全屏沉浸体验"
+        },
+        "1-menu": {
+            "en": "Settings Menu",
+            "cn": "设置菜单"
+        },
+        "1-sun": {
+            "en": "Center of Solar System",
+            "cn": "恒星系中心"
+        },
+        "1-planet": {
+            "en": "Center of Planetary System",
+            "cn": "行星系中心"
+        },
+        "1-d-list": {
+            "en": "List of Other Celestial Bodies",
+            "cn": "其他天体列表"
+        },
+        "1-p-list": {
+            "en": "List of Planets in Solar System",
+            "cn": "恒星系内行星列表"
+        },
+        "1-s-list": {
+            "en": "List of Satellites in Planetary System",
+            "cn": "行星系内卫星列表"
+        },
+        "2-list": {
+            "en": "Central Star\nPlanets\nDwarf Plantes\nMinor Planets (Famous)\nComets (Famous)\nAsteroid Belts",
+            "cn": "中心恒星\n行星\n矮行星\n小行星（著名）\n彗星（著名）\n小行星带"
+        },
+        "2-ratio": {
+            "en": "Current Magnification Ratio",
+            "cn": "当前放大比例"
+        },
+        "2-slider": {
+            "en": "Slide to Change Size",
+            "cn": "滑动改变大小"
+        },
+        "2-scalar": {
+            "en": "Cosmic\nUnit Ruler",
+            "cn": "宇宙单位标尺"
+        },
+        "2-pointer": {
+            "en": "Current Field\nof View Width",
+            "cn": "当前视野宽度"
+        },
+        "3-vst": {
+            "en": "Visit Panel (Any Celestial Body)",
+            "cn": "访达面板（任意天体）"
+        },
+        "3-tab": {
+            "en": "Switch Celestial Body Type",
+            "cn": "切换天体类型"
+        },
+        "3-sort": {
+            "en": "Switch Sorting Method",
+            "cn": "切换排序方式"
+        },
+        "3-cnt": {
+            "en": "Celestial Body List",
+            "cn": "天体列表"
+        },
+        "3-scopes": {
+            "en": "Heading to the Panoramic View",
+            "cn": "前往全景视角"
+        },
+        "3-s1": {
+            "en": "Planetary System (Current)",
+            "cn": "行星系（当前）"
+        },
+        "3-s2": {
+            "en": "Solar System (Radiation Range)",
+            "cn": "太阳系（辐射范围）"
+        },
+        "3-s3": {
+            "en": "Local Bubble",
+            "cn": "本地泡"
+        },
+        "3-s4": {
+            "en": "Gould Belt",
+            "cn": "古尔德带"
+        },
+        "3-s5": {
+            "en": "Milky Way Galaxy",
+            "cn": "银河系"
+        },
+        "3-s6": {
+            "en": "Local Group of Galaxies",
+            "cn": "本星系群"
+        },
+        "3-s7": {
+            "en": "Virgo Supercluster",
+            "cn": "室女座（本）超星系团"
+        },
+        "3-s8": {
+            "en": "Laniakea Supercluster",
+            "cn": "拉尼亚凯亚超星系团"
+        },
+        "3-s9": {
+            "en": "Hubble Diameter",
+            "cn": "哈勃直径"
+        },
+        "4-intro": {
+            "en": "Open Detailed Data",
+            "cn": "打开详细数据"
+        },
+        "4-panel": {
+            "en": "Detailed Data Panel",
+            "cn": "详细数据面板"
+        },
+        "4-r-btns": {
+            "en": "Lunar Plane\nEquatorial Plane\nEcliptic Plane\nMagnetic Field\nDiameter\nRotation Axis\nTidal Locking Status",
+            "cn": "白道面\n赤道面\n黄道面\n磁场\n直径\n自转轴\n潮汐锁定状态"
+        },
+        "5-ttl": {
+            "en": "Show or Hide Name Tags",
+            "cn": "显示或隐藏名称标签"
+        },
+        "5-celes": {
+            "en": "Names of Celestial Bodies\nwithin the Solar System",
+            "cn": "（太阳系内）天体名称"
+        },
+        "5-inner": {
+            "en": "Names of Nebulae\nand Star Clusters",
+            "cn": "星云星团名称"
+        },
+        "5-galaxy": {
+            "en": "Names of Galaxies\nOutside the Milky Way",
+            "cn": "河外星系名称"
+        },
+        "5-const": {
+            "en": "Names of Constellations\nin the Whole Sky",
+            "cn": "全天星座名称"
+        },
+        "5-sl": {
+            "en": "Names of 2nd/3rd/4th\nMagnitude Stars and Below",
+            "cn": "2等/3等/4等星\n及以下恒星名称"
+        },
+        "5-nt": {
+            "en": "Naming Method:\nBayer Designation\nChinese/Western Naming\nStar HD Number\nStar HIP Number",
+            "cn": "命名方式：\n拜耳命名法\n中文星官或西方命名\n恒星HD编号\n恒星HIP编号"
+        },
+        "6-rulers": {
+            "en": "Show or Hide Guide Lines",
+            "cn": "显示或隐藏指示线"
+        },
+        "6-r1": {
+            "en": "Grids Plane",
+            "cn": "网格平面"
+        },
+        "6-r2": {
+            "en": "Light Year Circle",
+            "cn": "光年圈"
+        },
+        "6-r3": {
+            "en": "Orbital Path",
+            "cn": "公转轨迹"
+        },
+        "6-r4": {
+            "en": "Scale Range",
+            "cn": "尺度范围"
+        },
+        "6-r5": {
+            "en": "Secondary Structure",
+            "cn": "次级结构体"
+        },
+        "6-r6": {
+            "en": "Celestial Guidance Line",
+            "cn": "天体指引线"
+        },
+        "6-r7": {
+            "en": "Target Guidance Circle",
+            "cn": "目标导向圈"
+        },
+        "6-coords": {
+            "en": "Show/Hide the Coordinate System",
+            "cn": "显示或隐藏坐标系"
+        },
+        "6-c1": {
+            "en": "Equatorial Coord-System",
+            "cn": "赤道坐标系"
+        },
+        "6-c2": {
+            "en": "Hour-Angle Coord-System",
+            "cn": "时角坐标系"
+        },
+        "6-c3": {
+            "en": "Ecliptic Coord-System",
+            "cn": "黄道坐标系"
+        },
+        "6-c4": {
+            "en": "Galactic Coord-System",
+            "cn": "银道坐标系"
+        },
+        "6-c5": {
+            "en": "Horizontal Coord-System",
+            "cn": "地平坐标系"
+        },
+        "6-c6": {
+            "en": "Switch Coord Grid/Paths",
+            "cn": "切换坐标网格/道线"
+        },
+        "7-star": {
+            "en": "Fixed Stars and Starry Sky",
+            "cn": "恒星和星空"
+        },
+        "7-line": {
+            "en": "Constellation Connections",
+            "cn": "星座连线"
+        },
+        "7-cult": {
+            "en": "Constellation Images",
+            "cn": "星座形象"
+        },
+        "7-bdr": {
+            "en": "Constellation Zones",
+            "cn": "星座星区"
+        },
+        "7-time": {
+            "en": "Control of Elapsed Time",
+            "cn": "控制时间流逝"
+        },
+        "7-stop": {
+            "en": "Stop Time Elapsing",
+            "cn": "时间静止"
+        },
+        "7-timers": {
+            "en": "Acceleration: \n1 second =\n1 second/minute/hour/day/week/month/year",
+            "cn": "加速：1 秒 = 1 秒/分钟/小时/天/星期/月/年"
+        },
+        "7-sync": {
+            "en": "Date Synchronization",
+            "cn": "日期同步"
+        },
+        "8-lens": {
+            "en": "Lens Setting Panel",
+            "cn": "镜头设置面板"
+        },
+        "8-state": {
+            "en": "Lens States",
+            "cn": "镜头状态"
+        },
+        "8-ctrl": {
+            "en": "Camera Rotation/Pitch/Zoom Control",
+            "cn": "镜头旋转/俯仰/缩放控制"
+        },
+        "8-abs": {
+            "en": "Lens Absolute Velocity",
+            "cn": "镜头绝对速度"
+        },
+        "8-esc": {
+            "en": "Current Escape Velocity",
+            "cn": "当前逃逸速度"
+        },
+        "9-lang": {
+            "en": "Switch Language",
+            "cn": "切换语言"
+        },
+        "9-story": {
+            "en": "Story Mode",
+            "cn": "故事模式"
+        },
+        "9-audio": {
+            "en": "Audio Switch",
+            "cn": "音乐开关"
+        },
+        "9-fps": {
+            "en": "Performance Panel",
+            "cn": "性能面板"
+        },
+        "10-pan": {
+            "en": "View Panning",
+            "cn": "旋转视角"
+        },
+        "10-zoom": {
+            "en": "View Zooming",
+            "cn": "缩放视野"
+        }
+    },
+    "evl":{
+        "sbh":{
+            "en": "Stellar black hole",
+            "cn": "恒星级黑洞"
+        },
+        "xrt":{
+            "en": "X-Ray Transient",
+            "cn": "X射线源"
+        }
+    }
+}

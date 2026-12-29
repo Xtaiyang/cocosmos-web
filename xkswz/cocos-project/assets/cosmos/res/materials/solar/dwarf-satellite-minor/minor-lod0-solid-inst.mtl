@@ -1,0 +1,66 @@
+{
+  "__type__": "cc.Material",
+  "_name": "",
+  "_objFlags": 0,
+  "__editorExtras__": {},
+  "_native": "",
+  "_effectAsset": {
+    "__uuid__": "41f43041-1d6f-49ca-b3e3-81bbf82082ed",
+    "__expectedType__": "cc.EffectAsset"
+  },
+  "_techIdx": 0,
+  "_defines": [
+    {
+      "USE_SOLAR_LIGHT": true,
+      "USE_MOUNTAIN_SHEET": true,
+      "USE_INSTANCING": true,
+      "USE_PBR_MAP": true
+    },
+    {}
+  ],
+  "_states": [
+    {
+      "rasterizerState": {},
+      "depthStencilState": {},
+      "blendState": {
+        "targets": [
+          {}
+        ]
+      }
+    },
+    {
+      "rasterizerState": {},
+      "depthStencilState": {},
+      "blendState": {
+        "targets": [
+          {}
+        ]
+      }
+    }
+  ],
+  "_props": [
+    {
+      "mainTexture": {
+        "__uuid__": "76a36671-7103-4c31-ae3c-56ff553667b7@6c48a",
+        "__expectedType__": "cc.Texture2D"
+      },
+      "tilingOffset": {
+        "__type__": "cc.Vec4",
+        "x": 2,
+        "y": 2,
+        "z": 0,
+        "w": 0
+      },
+      "normalMap": {
+        "__uuid__": "edbdcf45-4b5e-4bce-afae-607a0f12193a@6c48a",
+        "__expectedType__": "cc.Texture2D"
+      },
+      "normalStrength": 0.3,
+      "pbrMap": {
+        "__uuid__": "6efffbd1-069c-4554-a20d-69fbe778f534@6c48a",
+        "__expectedType__": "cc.Texture2D"
+      }
+    },
+    {}
+  ]
+}

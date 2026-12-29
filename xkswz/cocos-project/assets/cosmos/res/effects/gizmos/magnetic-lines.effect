@@ -1,0 +1,84 @@
+/**
+ * @shader 磁场磁力线着色器
+ * @author DuskyHuang 圣子
+ * @description 渲染磁场的磁力线。
+*/
+
+CCEffect %{
+  techniques:
+  - name: opaque
+    passes:
+    - vert: general-vs:vert # cocos builtin header
+      frag: geomagnetic-fs:frag
+      properties:
+        noiseTexture:   { value: grey }
+        mainColor:      { value: [0.1, 0.1, 0.1, 1], editor: { type: color } }
+        lineColor:      { value: [1, 1, 1, 1], editor: { type: color } }
+        strength:       { value: 0.5, target: args.x, editor: { displayName: Line Strength, slide: true, range: [0.0, 1.0, 0.01]} }
+        density:        { value: 36, target: args.y, editor: { displayName: Line Density, slide: true, range: [0, 100, 1]} }
+        speed:          { value: 0.5, target: args.z, editor: { displayName: Line Speed, slide: true, range: [-1.0, 1.0, 0.01]} }
+        noise:          { value: 0.5, target: args.w, editor: { displayName: Noise Strength, slide: true, range: [0.0, 1.0, 0.01]} }
+        floatSpeed:     { value: 0.5, target: args1.x, editor: { displayName: Float Speed, slide: true, range: [0.0, 1.0, 0.01], parent: USE_FLOAT} }
+        floatWidth:     { value: 0.5, target: args1.y, editor: { displayName: Float Width, slide: true, range: [0.0, 1.0, 0.01], parent: USE_FLOAT} }
+        floatStrength:  { value: 0.5, target: args1.z, editor: { displayName: Float Strength, slide: true, range: [0.0, 1.0, 0.01], parent: USE_FLOAT} }
+        floatDirection: { value: 1.0, target: args1.w, editor: { displayName: Float Direction, slide: true, range: [-1.0, 1.0, 2], parent: USE_FLOAT} }
+      depthStencilState:
+        depthTest: true
+        depthWrite: false
+      rasterizerState:
+        cullMode: none
+      blendState:
+        targets:
+        - blend: true
+          blendSrc: src_color
+          blendDst: one
+          blendSrcAlpha: src_color
+          blendDstAlpha: one
+}%
+
+CCProgram geomagnetic-fs %{
+  #extension GL_OES_standard_derivatives : enable
+  precision highp float;
+  #include <legacy/output>
+  #include <builtin/uniforms/cc-global>
+  #include <geo-renders/draw-functions>
+
+  in vec2 v_uv;
+  in vec3 v_position;
+
+  uniform sampler2D noiseTexture;
+
+  uniform Constant {
+    vec4 mainColor;
+    vec4 lineColor;
+    vec4 args;
+    vec4 args1;
+  };
+  
+  vec4 frag () {
+
+    vec2 s_uv = v_uv + vec2(cc_time.x * args.z, 0.);
+    vec4 col = mainColor;
+    s_uv.x += (texture(noiseTexture, v_uv).r - 0.5) * 0.1 * args.w;
+
+    float add = 1.0;
+
+    // 启用磁场流动效果
+    #if USE_FLOAT
+        float dis = abs(fract(args1.w * cc_time.x * args1.x) - s_uv.y);
+        add *= mix(1.0, 10.0 * args1.z, smoothstep(.1 * args1.y, 0., dis));
+    #endif
+
+    // 启用开放式磁场（否则为封闭式）
+    #if USE_OPEN
+        col.rgb += drawGrids(s_uv * vec2(args.y, 1.), lineColor) * args.x * 10.0 * add;
+        col.rgb *= smoothstep(1., .8, s_uv.y);
+    #else
+        float lat = abs(.5-s_uv.y) * 2.0;
+        col.rgb *= smoothstep(.7,.0,lat);
+        col.rgb += drawGrids(s_uv * vec2(args.y, 1.), lineColor) * args.x * 10.0 * mix(0.5, 3.,lat) * add;
+    #endif
+
+    return col;
+  }
+}%

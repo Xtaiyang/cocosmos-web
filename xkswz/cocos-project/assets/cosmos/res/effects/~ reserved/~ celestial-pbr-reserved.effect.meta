@@ -1,0 +1,39 @@
+{
+  "ver": "1.7.1",
+  "importer": "effect",
+  "imported": true,
+  "uuid": "1dc64816-7beb-4e73-afb9-e5e046212ec4",
+  "files": [
+    ".json"
+  ],
+  "subMetas": {},
+  "userData": {
+    "combinations": [
+      {
+        "USE_SOLAR_LIGHT": [
+          true
+        ],
+        "USE_MOUNTAIN_SHEET": [
+          true,
+          false
+        ],
+        "USE_INSTANCING": [
+          true
+        ],
+        "HDR_TONE_MAPPING_ACES": [
+          false
+        ],
+        "USE_NORMAL_MAP": [
+          true
+        ],
+        "USE_PBR_MAP": [
+          true,
+          false
+        ]
+      },
+      {},
+      {},
+      {}
+    ]
+  }
+}

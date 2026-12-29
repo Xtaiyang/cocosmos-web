@@ -1,0 +1,63 @@
+{
+  "__type__": "cc.Material",
+  "_name": "",
+  "_objFlags": 0,
+  "__editorExtras__": {},
+  "_native": "",
+  "_effectAsset": {
+    "__uuid__": "95ef877b-9f85-433c-b046-4ef757610d96",
+    "__expectedType__": "cc.EffectAsset"
+  },
+  "_techIdx": 0,
+  "_defines": [
+    {
+      "USE_INSTANCING": true,
+      "USE_RIM_LIKE": true,
+      "USE_SOLAR_LIGHT": true,
+      "USE_SPOTS_NOISE": true
+    }
+  ],
+  "_states": [
+    {
+      "rasterizerState": {},
+      "depthStencilState": {
+        "depthTest": true
+      },
+      "blendState": {
+        "targets": [
+          {}
+        ]
+      }
+    }
+  ],
+  "_props": [
+    {
+      "baseColor": {
+        "__type__": "cc.Color",
+        "r": 32,
+        "g": 129,
+        "b": 223,
+        "a": 255
+      },
+      "spotScale": {
+        "__type__": "cc.Vec2",
+        "x": 10,
+        "y": 5
+      },
+      "spotSpeed": {
+        "__type__": "cc.Vec2",
+        "x": 0.02,
+        "y": -0.3
+      },
+      "spotStrength": 0.4,
+      "solarPos": {
+        "__type__": "cc.Vec3",
+        "x": 0,
+        "y": 0,
+        "z": 100
+      },
+      "solarStrength": 0,
+      "nearStrength": 0.29
+    }
+  ]
+}

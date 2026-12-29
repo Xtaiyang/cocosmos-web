@@ -1,0 +1,42 @@
+{
+  "__version__": "1.0.6",
+  "general": {
+    "designResolution": {
+      "width": 1334,
+      "height": 750,
+      "fitHeight": true,
+      "fitWidth": false
+    },
+    "highQuality": true
+  },
+  "custom_joint_texture_layouts": [],
+  "script": {
+    "importMap": "project://import-map.json"
+  },
+  "layer": [
+    {
+      "name": "CONS_3D",
+      "value": 4
+    },
+    {
+      "name": "MAIN_3D",
+      "value": 16
+    },
+    {
+      "name": "GIZMOS_2D",
+      "value": 128
+    },
+    {
+      "name": "EFFECT_2D",
+      "value": 256
+    },
+    {
+      "name": "UI_BG",
+      "value": 4096
+    },
+    {
+      "name": "UI_ROOT",
+      "value": 2048
+    }
+  ]
+}

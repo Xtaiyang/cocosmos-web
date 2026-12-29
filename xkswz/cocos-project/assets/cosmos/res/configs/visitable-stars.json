@@ -1,0 +1,3155 @@
+{
+    "Sun": {
+        "name": "Sun",
+        "cname": "太阳",
+        "diam": 0.01392,
+        "mag": -26.74,
+        "abs": 4.83,
+        "dist": 0.00016,
+        "ra": "",
+        "dec": "",
+        "brc": null,
+        "lon": "",
+        "cls": "",
+        "lum": "",
+        "surf": "wht,wht,wht",
+        "peri": "wht,wht,wht",
+        "mul": "&",
+        "spec": "G2V",
+        "physical": "m:1.9885×10^30kg; 1M",
+        "desc": [
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            }
+        ]
+    },
+    "Sirius": {
+        "name": "Sirius",
+        "cname": "天狼星",
+        "post": "A",
+        "ab": "α",
+        "cst": "CMa",
+        "diam": 0.023817,
+        "mag": -1.46,
+        "abs": [
+            1.42,
+            11.18
+        ],
+        "dist": 8.6,
+        "ra": "06h 45m 08.9173s",
+        "dec": "-16°42′58.017″",
+        "brc": 1,
+        "brs": 1,
+        "lon": "44.6°",
+        "spec": "A1V",
+        "cls": "a",
+        "lum": "v",
+        "color": "#FFFFFF,#3FDFFF,#FFFFFF",
+        "noisy": "0.5,1,0.5,0.2",
+        "halo": "#7FDFFF,1,1,1",
+        "prom": "#3FDFFF,1",
+        "corona": "#3FDFFF,1",
+        "mul": "binary: Sirius A/B&双星: 天狼星A/B",
+        "physical": "o:-7.6 km/s,m:4.01677×10^30 kg; 2.02M,g:4.33 cm/s2,l:25.4L,t:9940 K,i:16 km/s",
+        "desc": [
+            "descriptions@fs1",
+            3
+        ]
+    },
+    "Canopus": {
+        "name": "Canopus",
+        "cname": "老人星",
+        "ab": "α",
+        "cst": "Car",
+        "diam": 1.013376,
+        "mag": -0.74,
+        "abs": -5.65,
+        "dist": 310,
+        "ra": "06h 23m 57.1099s",
+        "dec": "-52°41′44.378″",
+        "brc": 1,
+        "brs": 2,
+        "spec": "F0II",
+        "cls": "f",
+        "lum": "ii",
+        "color": "#FFFFFF,#DFDFCF,#FFFFFF",
+        "noisy": "0.8,1,0.9,0.5",
+        "halo": "#FFFFDF,1.5,2,0.5",
+        "prom": "#FFFFFF,1.5",
+        "corona": "#FFFFDF,1",
+        "physical": "o:20.5 km/s,m:1.5908×10^31 kg; 8.0M,g:1.50 cm/s2,l:16200L,t:7350 K,i:9 km/s",
+        "desc": [
+            "descriptions@fs2",
+            3
+        ]
+    },
+    "Rigil Kentaurus": {
+        "name": "Rigil Kentaurus",
+        "cname": "南门二",
+        "post": "A",
+        "ab": "α",
+        "cst": "Cen",
+        "diam": 0.01707984,
+        "mag": -0.27,
+        "abs": [
+            4.38,
+            5.71
+        ],
+        "var": "0.01 + 1.33",
+        "dist": 4.34,
+        "ra": "14h 39m 36.4951s",
+        "dec": "-60°50′02.308″",
+        "brc": 1,
+        "brs": 3,
+        "lon": "204.85°",
+        "spec": "G2V",
+        "cls": "g",
+        "lum": "v",
+        "color": "#FFDF4F,#FF6F2F,#FFFF8F",
+        "noisy": "0.5,1,0.5,0.3",
+        "halo": "#FFDF7F,0.9,1,1",
+        "prom": "#FFFFDF,0.8",
+        "corona": "#FFFF8F,1",
+        "mul": "triple: α-Cen A/B(Toliman)/C(Proxima)&三星: 半人马座α星A/星B/星C(比邻星)",
+        "physical": "o:-21.6 km/s,m:2.1451938×10^30 kg; 1.0788M,g:4.30 cm/s2,l:1.519L,t:5790 K,i:2.7 km/s",
+        "desc": [
+            "descriptions@fs3",
+            3
+        ]
+    },
+    "Arcturus": {
+        "name": "Arcturus",
+        "cname": "大角星",
+        "ab": "α",
+        "cst": "Boo",
+        "diam": 0.353568,
+        "mag": -0.05,
+        "abs": -0.3,
+        "dist": 36.7,
+        "ra": "14h 15m 39.7s",
+        "dec": "+19° 10′ 56″",
+        "brc": 1,
+        "brs": 4,
+        "spec": "K0III",
+        "cls": "k",
+        "lum": "iii",
+        "color": "#FFAF2F,#BF0000,#FF8F2F",
+        "noisy": "0.7,1,0.7,0.3",
+        "halo": "#FF8F2F,1.2,1,0.5",
+        "prom": "#FFBF4F,1.2",
+        "corona": "#FF8F0F,1",
+        "physical": "o:-5.19 km/s,m:2.14758×10^30 kg; 1.08M,g:1.66 cm/s2,l:170L,t:4286 K,i:2.4 km/s",
+        "desc": [
+            "descriptions@fs4",
+            3
+        ]
+    },
+    "Vega": {
+        "name": "Vega",
+        "cname": "织女星",
+        "ab": "α",
+        "cst": "Lyr",
+        "diam": 0.03287904,
+        "mag": 0.03,
+        "abs": 0.58,
+        "var": "-0.02~0.07",
+        "dist": 25.04,
+        "ra": "18h 36m 56.33635s",
+        "dec": "+38°47′01.2802″",
+        "brc": 1,
+        "brs": 5,
+        "spec": "A0V",
+        "cls": "a",
+        "lum": "v",
+        "color": "#EFEFFF,#3FDFFF,#EFEFFF",
+        "noisy": "0.1,0.5,0.5,0.5",
+        "halo": "#BFDFFF,0.9,1,1",
+        "prom": "#3FDFFF,0.9",
+        "corona": "#3FDFFF,1",
+        "disk": "#BFDFFF,1,0.4",
+        "physical": "o:-13.9±0.9 km/s,m:4.2454475×10^30 kg; 2.135M,g:4.1 cm/s2,l:40.12L,t:9602 K,i:20.48 km/s",
+        "desc": [
+            "descriptions@fs5",
+            3
+        ]
+    },
+    "Capella": {
+        "name": "Capella",
+        "cname": "五车二",
+        "post": "Aa",
+        "ab": "α",
+        "cst": "Aur",
+        "diam": 0.1667616,
+        "mag": 0.08,
+        "abs": [
+            0.296,
+            0.167
+        ],
+        "var": "0.03~0.16",
+        "dist": 42.8,
+        "ra": "05h 16m 41.35871s",
+        "dec": "+45°59′52.7693″",
+        "brc": 1,
+        "brs": 6,
+        "lon": "40.522°",
+        "spec": "K0III",
+        "cls": "k",
+        "lum": "iii",
+        "color": "#FFDF9F,#FFBF3F,#FFDF2F",
+        "noisy": "1.0,1,0.9,0.3",
+        "halo": "#FFDF2F,1.2,1,0.5",
+        "prom": "#FFBF2F,1.2",
+        "corona": "#FF8F0F,1",
+        "disk": "#FF6F20,1,0.4",
+        "diskAtt": [
+            0.6,
+            0.8,
+            0.8,
+            1.0
+        ],
+        "mul": "double binary: α-Aur Aa/Ab + α-Aur H/L&双联星对: 五车二Aa/Ab + 五车二H/L",
+        "physical": "o:+29.9387 km/s,m:5.10785995×10^30 kg; 2.5687M,g:2.691 cm/s2,l:78.7L,t:4970 K,i:4.1 km/s",
+        "desc": [
+            "descriptions@fs6",
+            3
+        ]
+    },
+    "Rigel": {
+        "name": "Rigel",
+        "cname": "参宿七",
+        "post": "A",
+        "ab": "β",
+        "cst": "Ori",
+        "diam": 1.098288,
+        "mag": 0.12,
+        "abs": -7.92,
+        "var": "0.05~0.18",
+        "dist": 860,
+        "ra": "05h 14m 32.27210s",
+        "dec": "-08°12′05.8981″",
+        "brc": 1,
+        "brs": 7,
+        "spec": "B8Ia",
+        "cls": "b",
+        "lum": "0",
+        "color": "#AFEFFF,#7FDFFF,#BFEFFF",
+        "noisy": "1,2,1,0.5",
+        "halo": "#AFDFFF,1.7,1,0.5",
+        "prom": "#BFEFFF,1.7",
+        "corona": "#6FCFFF,2",
+        "mul": "triple: Rigel A/B/C&三星: 参宿七A/B/C",
+        "physical": "o:17.8 km/s,m:4.17585×10^31 kg; 21M,g:1.75 cm/s2,l:1.20L,t:12100 K,i:25 km/s",
+        "desc": [
+            "descriptions@fs7",
+            3
+        ]
+    },
+    "Procyon": {
+        "name": "Procyon",
+        "cname": "南河三",
+        "post": "A",
+        "ab": "α",
+        "cst": "CMi",
+        "diam": 0.02850816,
+        "mag": 0.34,
+        "abs": 2.66,
+        "dist": 11.46,
+        "ra": "07h 39m 18.11950s",
+        "dec": "+05°13′29.9552″",
+        "brc": 1,
+        "brs": 8,
+        "lon": "100.68°",
+        "spec": "F5IV-V",
+        "cls": "f",
+        "lum": "iv",
+        "color": "#FFFFFF,#FFFF7F,#FFFFFF",
+        "noisy": "0.9,2,0.7,0.8",
+        "halo": "#FFFFDF,0.8,1,0.5",
+        "prom": "#FFEFFF,0.8",
+        "corona": "#FFEFDF,1",
+        "mul": "binary: Procyon A/B&双星: 南河三A/B",
+        "physical": "o:-3.2 km/s,m:2.9807615×10^30 kg; 1.499M,g:3.96 cm/s2,l:6.93L,t:6530 K,i:3.16 km/s",
+        "desc": [
+            "descriptions@fs8",
+            3
+        ]
+    },
+    "Achernar": {
+        "name": "Achernar",
+        "cname": "水委一",
+        "ab": "α",
+        "cst": "Eri",
+        "diam": 0.2218848,
+        "mag": 0.46,
+        "abs": -2.77,
+        "var": "0.40~0.46",
+        "dist": 139,
+        "ra": "01h 37m 42.84548s",
+        "dec": "-57°14′12.3101″",
+        "brc": 1,
+        "brs": 9,
+        "lon": "310.91±0.80°",
+        "spec": "B6Vep",
+        "cls": "b",
+        "lum": "v",
+        "color": "#AFEFFF,#9FDFFF,#BFEFFF",
+        "noisy": "0.1,1,0.5,2",
+        "halo": "#BFEFFF,1.1,1,2",
+        "prom": "#BFEFFF,1.1",
+        "corona": "#9FEFFF,3",
+        "xyz": [
+            1,
+            0.7,
+            1
+        ],
+        "disk": "#AFEFFF,1,0.4",
+        "diskAtt": [
+            0.1,
+            0.4,
+            0.7,
+            1.0
+        ],
+        "physical": "o:+16 km/s,m:1.1931×10^31 kg; 6.0M,g:2.772~3.561 cm/s2,l:3493L,t:12673~17124 K,i:250 km/s",
+        "desc": [
+            "descriptions@fs9",
+            3
+        ]
+    },
+    "Betelgeuse": {
+        "name": "Betelgeuse",
+        "cname": "参宿四",
+        "ab": "α",
+        "cst": "Ori",
+        "diam": 17.73408,
+        "mag": 0.50,
+        "abs": -5.85,
+        "var": "0.0~1.6",
+        "dist": 643,
+        "ra": "05h 55m 10.30536s",
+        "dec": "+07°24′25.4304″",
+        "brc": 2,
+        "brs": 10,
+        "spec": "M2Iab",
+        "cls": "m",
+        "lum": "i",
+        "color": "#FF3F00,#3F1F00,#FF9F7F",
+        "noisy": "0.3,1,1,0.2",
+        "halo": "#FF3F00,1.7,1,0.5",
+        "prom": "#FF0000,1.7",
+        "corona": "#FF7F3F,2",
+        "physical": "o:+21.91 km/s,m:3.281025×10^31 kg; 14-19M,g:-0.5 cm/s2,l:87100-126000L,t:3600 K,i:5.47 km/s",
+        "desc": [
+            "descriptions@fs10",
+            3
+        ]
+    },
+    "Hadar": {
+        "name": "Hadar",
+        "cname": "马腹一",
+        "ab": "β",
+        "cst": "Cen",
+        "diam": 0.12528,
+        "mag": 0.61,
+        "abs": -4.53,
+        "dist": 390,
+        "ra": "14h 03m 49.40535s",
+        "dec": "-60°22′22.9266″",
+        "brc": 2,
+        "brs": 11,
+        "lon": "60.87°",
+        "spec": "B1III",
+        "cls": "b",
+        "lum": "iii",
+        "color": "#DFEFFF,#9FDFFF,#FFFFFF",
+        "noisy": "0.5,1,0.9,0.5",
+        "halo": "#BFEFFF,1.2,2,0.5",
+        "prom": "#BFEFFF,1.2",
+        "corona": "#9FEFFF,1",
+        "disk": "#9FDFFF,1,0.3",
+        "mul": "triple: β-Cen Aa/Ab/B&三星: 马腹一Aa/Ab/B",
+        "physical": "o:+9.59 km/s,m:2.390177×10^31 kg; 12.02M,g: cm/s2,l:66100L,t:25000 K,i:190 km/s",
+        "desc": [
+            "descriptions@fs11",
+            3
+        ]
+    },
+    "Altair": {
+        "name": "Altair",
+        "cname": "河鼓二(牛郎星)",
+        "ab": "α",
+        "cst": "Aql",
+        "diam": 0.0249168,
+        "mag": 0.76,
+        "abs": 2.22,
+        "dist": 16.73,
+        "ra": "19h 50m 46.99855s",
+        "dec": "+08°52′05.9563″",
+        "brc": 1,
+        "brs": 12,
+        "spec": "A7V",
+        "cls": "a",
+        "lum": "v",
+        "color": "#FFFFFF,#CFDFFF,#FFFFFF",
+        "noisy": "0.3,0.5,0.5,1.2",
+        "halo": "#DFDFFF,1,1,1",
+        "prom": "#FFFFFF,1",
+        "corona": "#CFDFFF,1",
+        "physical": "o:-26.1±0.9 km/s,m:3.69861×10^30 kg; 1.86M,g:4.29 cm/s2,l:10.6L,t:6860~8621 K,i:242 km/s",
+        "desc": [
+            "descriptions@fs12",
+            3
+        ]
+    },
+    "Acrux": {
+        "name": "Acrux",
+        "cname": "十字架二",
+        "ab": "α",
+        "cst": "Cru",
+        "diam": 0.108576,
+        "mag": 0.76,
+        "abs": -4.14,
+        "var": "1.33 + 1.73",
+        "dist": 320,
+        "ra": "12h 26m 35.89522s",
+        "dec": "-63°05′56.7343″",
+        "brc": 1,
+        "brs": 13,
+        "spec": "B0.5IV",
+        "cls": "b",
+        "lum": "v",
+        "color": "#CFEFFF,#3FDFFF,#FFFFFF",
+        "noisy": "0.9,2,0.3,0.5",
+        "halo": "#7FEFFF,0.7,1,0.5",
+        "prom": "#9FEFFF,0.8",
+        "corona": "#9FEFFF,1",
+        "mul": "binary: α-Cru Aa/Ab&双星: 十字架二Aa/Ab",
+        "physical": "o:-11.2 km/s,m:3.53953×10^31 kg; 17.80M,l:25000L,t:24000 K,i:120 km/s",
+        "desc": [
+            "descriptions@fs13",
+            3
+        ]
+    },
+    "Aldebaran": {
+        "name": "Aldebaran",
+        "cname": "毕宿五",
+        "ab": "α",
+        "cst": "Tau",
+        "diam": 0.627792,
+        "mag": 0.86,
+        "abs": -0.641,
+        "var": "0.75~0.95",
+        "dist": 65.3,
+        "ra": "04h 35m 55.23907s",
+        "dec": "+16°30′33.4885″",
+        "brc": 1,
+        "brs": 14,
+        "spec": "K5III",
+        "cls": "k",
+        "lum": "iii",
+        "color": "#FFDFAF,#FFBF3F,#FFDF7F",
+        "noisy": "1.0,1,0.9,0.3",
+        "halo": "#FFDF2F,1.2,1,0.5",
+        "prom": "#FFDF7F,1.2",
+        "corona": "#FF8F0F,1",
+        "physical": "o:+54.26±0.03 km/s,m:2.30666×10^30 kg; 1.16M,g:1.45 cm/s2,l:439±17L,t:3900 K,i:3.5±1.5 km/s",
+        "desc": [
+            "descriptions@fs14",
+            3
+        ]
+    },
+    "Antares": {
+        "name": "Antares",
+        "cname": "心宿二",
+        "ab": "α",
+        "cst": "Sco",
+        "diam": 9.4656,
+        "mag": 0.96,
+        "abs": -5.28,
+        "var": "0.6~1.6",
+        "dist": 550,
+        "ra": "16h 29m 24.45970s",
+        "dec": "-26°25′55.2094″",
+        "brc": 1,
+        "brs": 15,
+        "spec": "M1Iab",
+        "cls": "m",
+        "lum": "i",
+        "color": "#FF0000,#000000,#000000",
+        "noisy": "0.3,1,1,0.2",
+        "halo": "#FF3F00,1.3,1,0.5",
+        "prom": "#FF0000,2",
+        "corona": "#FF0000,2",
+        "physical": "o:-3.4 km/s,m:2.5154525×10^31 kg; 11~14.3M,l:75900L,t:3660±120 K,i:20 km/s",
+        "desc": [
+            "descriptions@fs15",
+            3
+        ]
+    },
+    "Spica": {
+        "name": "Spica",
+        "cname": "角宿一",
+        "ab": "α",
+        "cst": "Vir",
+        "diam": 0.1039824,
+        "mag": 0.97,
+        "abs": [
+            -3.5,
+            -1.5
+        ],
+        "var": "0.97~1.04",
+        "dist": 250,
+        "ra": "13h 25m 11.579s",
+        "dec": "−11°09′40.75″",
+        "brc": 1,
+        "brs": 16,
+        "spec": "B1III-IV",
+        "cls": "b",
+        "lum": "iii",
+        "color": "#BFEFFF,#0F3FFF,#BFEFFF",
+        "noisy": "0.7,1,0.9,0.5",
+        "halo": "#3F7FFF,1.7,2,0.5",
+        "prom": "#7F9FFF,1.7",
+        "corona": "#3F7FFF,2",
+        "physical": "o:+1.0 km/s,m:2.2728555×10^31 kg; 11.43M,g:3.71±0.10 cm/s2,l:20512L,t:25300 K,i:165.3 km/s",
+        "desc": [
+            "descriptions@fs16",
+            3
+        ]
+    },
+    "Pollux": {
+        "name": "Pollux",
+        "cname": "北河三",
+        "ab": "β",
+        "cst": "Gem",
+        "diam": 0.1261152,
+        "mag": 1.14,
+        "abs": 1.08,
+        "dist": 33.78,
+        "ra": "07h 45m 18.94987s",
+        "dec": "+28°01′34.3160″",
+        "brc": 1,
+        "brs": 17,
+        "spec": "K0III",
+        "cls": "k",
+        "lum": "iii",
+        "color": "#FFFF9F,#AF7F3F,#FFFFDF",
+        "noisy": "0.7,1,0.9,0.3",
+        "halo": "#FFDF2F,1.1,1,0.5",
+        "prom": "#FFFFDF,1.1",
+        "corona": "#FF8F0F,1",
+        "physical": "o:+3.23 km/s,m:3.798035×10^30 kg; 1.91M,g:2.685 cm/s2,l:32.7L,t:4586 K,i:2.8 km/s",
+        "desc": [
+            "descriptions@fs17",
+            3
+        ]
+    },
+    "Fomalhaut": {
+        "name": "Fomalhaut",
+        "cname": "北落师门",
+        "ab": "α",
+        "cst": "PsA",
+        "diam": 0.02564064,
+        "mag": 1.16,
+        "abs": 1.72,
+        "dist": 25,
+        "ra": "22h 57m 39.0465s",
+        "dec": "−29°37 20.050″",
+        "brc": 1,
+        "brs": 18,
+        "spec": "A3V",
+        "cls": "a",
+        "lum": "v",
+        "color": "#FFFFFF,#0F8FFF,#FFFFFF",
+        "noisy": "0.5,1,0.5,0.5",
+        "halo": "#3F8FFF,0.9,1.0,1",
+        "prom": "#BFDFFF,0.9",
+        "corona": "#0F8FFF,1",
+        "disk": "#0F8FFF,1.8,0.8",
+        "diskAtt": [
+            0.75,
+            0.8,
+            0.9,
+            1.0
+        ],
+        "mul": "triple: α-PsA A/TW/LP&三星: 北落师门A/B(南鱼座TW)/C(LP 876-10)",
+        "physical": "o:+6.5 km/s,m:3.81792×10^30 kg; 1.92M,g:4.21 cm/s2,l:16.63L,t:8590 K,i:93 km/s",
+        "desc": [
+            "descriptions@fs18",
+            3
+        ]
+    },
+    "Deneb": {
+        "name": "Deneb",
+        "cname": "天津四",
+        "ab": "α",
+        "cst": "Cyg",
+        "diam": 2.82576,
+        "mag": 1.25,
+        "abs": -8.38,
+        "var": "1.21~1.29",
+        "dist": 2616,
+        "ra": "20h 41m 25.9s",
+        "dec": "+45°16′49″",
+        "brc": 1,
+        "brs": 19,
+        "spec": "A2Ia",
+        "cls": "a",
+        "lum": "i",
+        "color": "#FFFFFF,#3FBFFF,#FFFFFF",
+        "noisy": "0.8,2,0.9,0.2",
+        "halo": "#7FDFFF,1.6,1,1",
+        "prom": "#8FDFFF,1.7",
+        "corona": "#3FDFFF,1",
+        "physical": "o:-4.5 km/s,m:3.77815×10^31 kg; 19M,g:1.10 cm/s2,l:196000L,t:8525 K,i:20±2 km/s",
+        "desc": [
+            "descriptions@fs19",
+            3
+        ]
+    },
+    "Mimosa": {
+        "name": "Mimosa",
+        "cname": "十字架三",
+        "ab": "β",
+        "cst": "Cru",
+        "diam": 0.116928,
+        "mag": 1.25,
+        "abs": -3.42,
+        "var": "1.23~1.31",
+        "dist": 280,
+        "ra": "12h 47m 43.26877s",
+        "dec": "–59°41′19.5792″",
+        "brc": 2,
+        "brs": 20,
+        "spec": "B0.5II",
+        "cls": "b",
+        "lum": "ii",
+        "color": "#AFCFFF,#2F9FFF,#FFFFFF",
+        "noisy": "0.5,1,0.5,0.5",
+        "halo": "#5FEFFF,1.2,2,0.5",
+        "prom": "#7FCFFF,1.4",
+        "corona": "#2F9FFF,2",
+        "mul": "binary: β-Cru A/B&双星十字架三 A/B",
+        "physical": "o:+15.6 km/s,m:3.1816×10^31 kg; 16M,g:3.6 cm/s2,l:34000L,t:27000 K,i:35 km/s",
+        "desc": [
+            "descriptions@fs20",
+            3
+        ]
+    },
+    "Regulus": {
+        "name": "Regulus",
+        "cname": "轩辕十四",
+        "ab": "α",
+        "cst": "Leo",
+        "diam": 0.060552,
+        "mag": 1.39,
+        "abs": [
+            -0.52,
+            6.3,
+            11.6
+        ],
+        "dist": 79,
+        "ra": "10h 08m 22.311s",
+        "dec": "+11°58′01.95″",
+        "brc": 1,
+        "brs": 21,
+        "spec": "B8IVn",
+        "cls": "b",
+        "lum": "iv",
+        "color": "#9FEFFF,#9FDFFF,#CFEFFF",
+        "noisy": "0.7,1,0.8,0.5",
+        "halo": "#CFEFFF,1,1,0.5",
+        "prom": "#BFEFFF,1.1",
+        "corona": "#9FEFFF,2",
+        "mul": "triple: Regulus A/B/C&三星: 轩辕十四A/B/C",
+        "physical": "o:4.39±0.09 km/s,m:7.5563×10^30 kg; 3.8M,g:3.54 cm/s2,l:316.2L,t:11668 K,i:318±8 km/s",
+        "desc": [
+            "descriptions@fs21",
+            3
+        ]
+    },
+    "Adhara": {
+        "name": "Adhara",
+        "cname": "弧矢七",
+        "ab": "ε",
+        "cst": "CMa",
+        "diam": 0.193488,
+        "mag": 1.50,
+        "abs": -4.8,
+        "dist": 430,
+        "ra": "06h 58m 37.6s",
+        "dec": "–28°58′19″",
+        "brc": 2,
+        "brs": 22,
+        "spec": "B2II",
+        "cls": "b",
+        "lum": "ii",
+        "color": "#BFEFFF,#7FBFEF,#BFEFFF",
+        "noisy": "0.9,3,0.1,0.2",
+        "halo": "#7FAFFF,1.2,1,0.5",
+        "prom": "#3FAFFF,1.5",
+        "corona": "#0F7FFF,2",
+        "mul": "binary: Adhara A/B&双星: 弧矢七A/B",
+        "physical": "o:+27.3 km/s,m:2.50551×10^31 kg; 12.6M,g:3.39 cm/s2,l:38700L,t:22900 K,i:25 km/s",
+        "desc": [
+            "descriptions@fs22",
+            3
+        ]
+    },
+    "Castor": {
+        "name": "Castor",
+        "cname": "北河二",
+        "ab": "α",
+        "cst": "Gem",
+        "diam": 0.02907888,
+        "mag": 1.58,
+        "abs": [
+            0.986,
+            1.886,
+            8.95
+        ],
+        "var": "1.98 + 2.97",
+        "dist": 51,
+        "ra": "07h 34m 35.863s",
+        "dec": "+31°53′17.79″",
+        "brc": 2,
+        "brs": 23,
+        "spec": "A1V",
+        "cls": "a",
+        "lum": "v",
+        "color": "#EFFFFF,#1FAFFF,#EFFFFF",
+        "noisy": "0.3,2,0.9,0.3",
+        "halo": "#BFDFFF,0.8,1,1",
+        "prom": "#BFDFFF,0.9",
+        "corona": "#9FBFFF,1",
+        "mul": "sextuple: Castor Aa/Ab + Ba/Bb + Ca/Cb&六星: 北河二Aa/Ab+Ba/Bb+Ca/Cb",
+        "physical": "o:5.40 km/s,m:4.712745×10^30 kg; 2.37M,g:4.2 cm/s2,l:30L,t:10286 K,i:18 km/s",
+        "desc": [
+            "descriptions@fs23",
+            3
+        ]
+    },
+    "Shaula": {
+        "name": "Shaula",
+        "cname": "尾宿八",
+        "ab": "λ",
+        "cst": "Sco",
+        "diam": 0.122496,
+        "mag": 1.62,
+        "abs": -3.7,
+        "dist": 570,
+        "ra": "17h 33m 36.520s",
+        "dec": "−37°06′13.76″",
+        "brc": 2,
+        "brs": 24,
+        "spec": "B2IV",
+        "cls": "b",
+        "lum": "iv",
+        "color": "#9FEFFF,#FFFFFF,#BFEFFF",
+        "noisy": "0.3,4,0.2,0.2",
+        "halo": "#7FEFFF,1.0,2,0.5",
+        "prom": "#BFEFFF,1.3",
+        "corona": "#3FEFFF,2",
+        "disk": "#9FEFFF,1.2,0.7",
+        "diskAtt": [
+            0,
+            0.1,
+            0.7,
+            1
+        ],
+        "mul": "triple: Shaula Aa/Ab+B&三星: 尾宿八Aa/Ab+B",
+        "physical": "o:−3.00 km/s,m:2.06804×10^31 kg; 10.4M,g:3.8 cm/s2,l:36300L,t:25000 K,i:150 km/s",
+        "desc": [
+            "descriptions@fs24",
+            3
+        ]
+    },
+    "Gacrux": {
+        "name": "Gacrux",
+        "cname": "十字架一",
+        "ab": "γ",
+        "cst": "Cru",
+        "diam": 1.6704,
+        "mag": 1.64,
+        "abs": -0.52,
+        "dist": 88.6,
+        "ra": "12h 31m 09.95961s",
+        "dec": "−57°06′47.5684″",
+        "brc": 3,
+        "brs": 25,
+        "spec": "M3.5III",
+        "cls": "m",
+        "lum": "iii",
+        "color": "#FF2F00,#BF3F3F,#FF9F7F",
+        "noisy": "1,1,0.3,0.3",
+        "halo": "#FF3F00,1.3,2,0.2",
+        "prom": "#FF7F00,1.7",
+        "corona": "#FF0000,1",
+        "disk": "#FF3F00,1.3,0.7",
+        "physical": "o:+20.6 km/s,m:2.98275×10^30 kg; 1.5M,l:758L,t:3689 K",
+        "desc": [
+            "descriptions@fs25",
+            3
+        ]
+    },
+    "Bellatrix": {
+        "name": "Bellatrix",
+        "cname": "参宿五",
+        "ab": "γ",
+        "cst": "Ori",
+        "diam": 0.08004,
+        "mag": 1.64,
+        "abs": -2.78,
+        "dist": 250,
+        "ra": "05h 25m 07.86325s",
+        "dec": "+06°20′58.9318″",
+        "brc": 3,
+        "brs": 26,
+        "spec": "B2V",
+        "cls": "b",
+        "lum": "v",
+        "color": "#BFEFFF,#7FEFFF,#BFEFFF",
+        "noisy": "0.9,1,0.8,1.2",
+        "halo": "#9FCFFF,1.1,1,1.5",
+        "prom": "#BFEFFF,1.5",
+        "corona": "#3FBFFF,2",
+        "physical": "o:+18.2 km/s,m:1.71011×10^31 kg; 8.6M,g:3.60 cm/s2,l:9211L,t:22000 K,i:46±8 km/s",
+        "desc": [
+            "descriptions@fs26",
+            3
+        ]
+    },
+    "Elnath": {
+        "name": "Elnath",
+        "cname": "五车五",
+        "ab": "β",
+        "cst": "Tau",
+        "diam": 0.058464,
+        "mag": 1.65,
+        "abs": -1.34,
+        "dist": 131,
+        "ra": "05h 26m 17.51312s",
+        "dec": "+28°36′26.8262″",
+        "brc": 2,
+        "brs": 27,
+        "spec": "B7III",
+        "cls": "b",
+        "lum": "iii",
+        "color": "#9FCFFF,#3F7FFF,#BFEFFF",
+        "noisy": "0.6,1,0.6,0.5",
+        "halo": "#3F7FFF,1.0,1,0.5",
+        "prom": "#BFEFFF,1.2",
+        "corona": "#3F7FFF,2",
+        "physical": "o:9.2 km/s,m:9.9425×10^30 kg; 5.0M,g:3.65 cm/s2,l:700L,t:13824 K,i:59 km/s",
+        "desc": [
+            "descriptions@fs27",
+            3
+        ]
+    },
+    "Miaplacidus": {
+        "name": "Miaplacidus",
+        "cname": "南船五",
+        "ab": "β",
+        "cst": "Car",
+        "diam": 0.094656,
+        "mag": 1.69,
+        "abs": -1.01,
+        "dist": 113.2,
+        "ra": "09h 13m 11.97746s",
+        "dec": "−69°43′01.9473″",
+        "brc": 2,
+        "brs": 28,
+        "spec": "A1III",
+        "cls": "a",
+        "lum": "iii",
+        "color": "#FFFFFF,#FFDFAF,#FFFFFF",
+        "noisy": "0.4,3,0.4,0.5",
+        "halo": "#FFDFAF,1.0,1,0.5",
+        "prom": "#FFEFBF,1.3",
+        "corona": "#FFDF9F,2",
+        "physical": "o:−5.2 km/s,m:6.95975×10^30 kg; 3.5M,g:3.16 cm/s2,l:288L,t:8866 K,i:145.7±2.2 km/s",
+        "desc": [
+            "descriptions@fs28",
+            2
+        ]
+    },
+    "Alnilam": {
+        "name": "Alnilam",
+        "cname": "参宿二",
+        "ab": "ε",
+        "cst": "Ori",
+        "diam": 0.58464,
+        "mag": 1.69,
+        "abs": -6.95,
+        "var": "1.64~1.74",
+        "dist": 2000,
+        "ra": "05h 36m 12.8s",
+        "dec": "−01°12′06.9″",
+        "brc": 4,
+        "brs": 29,
+        "spec": "B0Ia",
+        "cls": "b",
+        "lum": "i",
+        "color": "#9FCFFF,#3F7FFF,#BFEFFF",
+        "noisy": "0.3,2,0.9,0.5",
+        "halo": "#7F9FFF,1.1,2,0.2",
+        "prom": "#3F5FFF,1.6",
+        "corona": "#0F3FFF,2",
+        "physical": "o:25.9 km/s,m:6.7112×10^31 kg; 30~64.5M,g:3.0 cm/s2,l:537000L,t:27500 K,i:40~70 km/s",
+        "desc": [
+            "descriptions@fs29",
+            3
+        ]
+    },
+    "Alnair": {
+        "name": "Alnair",
+        "cname": "鹤一",
+        "ab": "α",
+        "cst": "Gru",
+        "diam": 0.047328,
+        "mag": 1.74,
+        "abs": -0.71,
+        "dist": 101,
+        "ra": "22h 08m 13.98473s",
+        "dec": "–46°57′39.5078″",
+        "brc": 1,
+        "brs": 30,
+        "spec": "B6V",
+        "cls": "b",
+        "lum": "v",
+        "color": "#3F7FFF,#9FCFFF,#BFEFFF",
+        "noisy": "1,1,0.8,0.5",
+        "halo": "#3F7FFF,0.8,1,1.2",
+        "prom": "#BFEFFF,0.9",
+        "corona": "#9FCFFF,2",
+        "physical": "o:+11.8 km/s,m:7.954×10^30 kg; 4.0M,g:3.76 cm/s2,l:520L,t:13920 K,i:215 km/s",
+        "desc": [
+            "descriptions@fs30",
+            1
+        ]
+    },
+    "Alioth": {
+        "name": "Alioth",
+        "cname": "北斗五(玉衡)",
+        "ab": "ε",
+        "cst": "UMa",
+        "diam": null,
+        "mag": 1.77,
+        "abs": -0.2,
+        "dist": 28.6,
+        "ra": "12h 54m 01.74959s",
+        "dec": "+55°57′35.3627″",
+        "brc": null,
+        "cls": "",
+        "lum": "",
+        "surf": "wht,wht,wht",
+        "peri": "wht,wht,wht",
+        "mul": "&",
+        "spec": "A1III-IVpkB9",
+        "physical": "o:-9.3 km/s,m:×10^30 kg;2.91 M,g:3.23 cm/s2,l:102L,t:9020 K,i:33 km/s",
+        "desc": [
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            }
+        ]
+    },
+    "Alnitak": {
+        "name": "Alnitak",
+        "cname": "参宿一",
+        "ab": "ζ",
+        "cst": "Ori",
+        "diam": null,
+        "mag": 1.77,
+        "abs": [
+            -6.0,
+            -3.9,
+            -4.1
+        ],
+        "dist": 1262,
+        "ra": "05h 40m 45.52666s",
+        "dec": "−01°56′34.2649″",
+        "brc": null,
+        "cls": "",
+        "lum": "",
+        "surf": "wht,wht,wht",
+        "peri": "wht,wht,wht",
+        "mul": "&",
+        "spec": "O9.5Iab,B1IV,B0III",
+        "physical": "o:18.50 km/s,m:×10^30 kg;33±10 M,g:3.2±0.1 cm/s2,l:250000L,t:29500±1000 K,i:110±10 km/s",
+        "desc": [
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            }
+        ]
+    },
+    "Dubhe": {
+        "name": "Dubhe",
+        "cname": "北斗一(天枢)",
+        "ab": "α",
+        "cst": "UMa",
+        "diam": null,
+        "mag": 1.79,
+        "abs": -1.1,
+        "dist": 123,
+        "ra": "11h 03m 43.67152s",
+        "dec": "+61°45′03.7249″",
+        "brc": null,
+        "cls": "",
+        "lum": "",
+        "surf": "wht,wht,wht",
+        "peri": "wht,wht,wht",
+        "mul": "&",
+        "spec": "K0III,F0V",
+        "physical": "o:-9 km/s,m:×10^30 kg;4.25 M,g:2.46 cm/s2,l:316L,t:4660 K,i:2.6±1.0 km/s",
+        "desc": [
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            }
+        ]
+    },
+    "Mirfak": {
+        "name": "Mirfak",
+        "cname": "天船三",
+        "ab": "α",
+        "cst": "Per",
+        "diam": null,
+        "mag": 1.80,
+        "abs": -5.1,
+        "dist": 510,
+        "ra": "",
+        "dec": "",
+        "brc": null,
+        "lon": "",
+        "cls": "",
+        "lum": "",
+        "surf": "wht,wht,wht",
+        "peri": "wht,wht,wht",
+        "mul": "&",
+        "spec": "F5Ib",
+        "physical": "o: km/s,m:×10^30 kg; M,g: cm/s2,l:L,t: K,i: km/s",
+        "desc": [
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            }
+        ]
+    },
+    "Wezen": {
+        "name": "Wezen",
+        "cname": "弧矢一",
+        "ab": "δ",
+        "cst": "CMa",
+        "diam": null,
+        "mag": 1.82,
+        "abs": -6.86,
+        "dist": 1600,
+        "ra": "",
+        "dec": "",
+        "brc": null,
+        "lon": "",
+        "cls": "",
+        "lum": "",
+        "surf": "wht,wht,wht",
+        "peri": "wht,wht,wht",
+        "mul": "&",
+        "spec": "F8Ia",
+        "physical": "o: km/s,m:×10^30 kg; M,g: cm/s2,l:L,t: K,i: km/s",
+        "desc": [
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            }
+        ]
+    },
+    "Regor": {
+        "name": "Regor",
+        "cname": "天社一",
+        "ab": "γ",
+        "cst": "Vel",
+        "diam": null,
+        "mag": 1.83,
+        "abs": [
+            -4.23,
+            -5.63
+        ],
+        "var": "1.81~1.87 + 4.27",
+        "dist": 840,
+        "ra": "",
+        "dec": "",
+        "brc": null,
+        "lon": "",
+        "cls": "",
+        "lum": "",
+        "surf": "wht,wht,wht",
+        "peri": "wht,wht,wht",
+        "mul": "&",
+        "spec": "WC8,O7.5III",
+        "physical": "o: km/s,m:×10^30 kg; M,g: cm/s2,l:L,t: K,i: km/s",
+        "desc": [
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            }
+        ]
+    },
+    "Sargas": {
+        "name": "name",
+        "cname": "尾宿五",
+        "ab": "θ",
+        "cst": "Sco",
+        "diam": null,
+        "mag": 1.84,
+        "abs": -2.96,
+        "dist": 300,
+        "ra": "",
+        "dec": "",
+        "brc": null,
+        "lon": "",
+        "cls": "",
+        "lum": "",
+        "surf": "wht,wht,wht",
+        "peri": "wht,wht,wht",
+        "mul": "&",
+        "spec": "F0II",
+        "physical": "o: km/s,m:×10^30 kg; M,g: cm/s2,l:L,t: K,i: km/s",
+        "desc": [
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            }
+        ]
+    },
+    "Kaus Australis": {
+        "name": "Kaus Australis",
+        "cname": "箕宿三",
+        "ab": "ε",
+        "cst": "Sgr",
+        "diam": null,
+        "mag": 1.85,
+        "abs": -1.41,
+        "dist": 143,
+        "ra": "",
+        "dec": "",
+        "brc": null,
+        "lon": "",
+        "cls": "",
+        "lum": "",
+        "surf": "wht,wht,wht",
+        "peri": "wht,wht,wht",
+        "mul": "&",
+        "spec": "B9.5III",
+        "physical": "o: km/s,m:×10^30 kg; M,g: cm/s2,l:L,t: K,i: km/s",
+        "desc": [
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            }
+        ]
+    },
+    "Avior": {
+        "name": "Avior",
+        "cname": "海石一",
+        "ab": "ε",
+        "cst": "Car",
+        "diam": null,
+        "mag": 1.86,
+        "abs": [
+            -4.19,
+            -2.24
+        ],
+        "dist": 610,
+        "ra": "",
+        "dec": "",
+        "brc": null,
+        "lon": "",
+        "cls": "",
+        "lum": "",
+        "surf": "wht,wht,wht",
+        "peri": "wht,wht,wht",
+        "mul": "&",
+        "spec": "K3III,B2Vp",
+        "physical": "o: km/s,m:×10^30 kg; M,g: cm/s2,l:L,t: K,i: km/s",
+        "desc": [
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            }
+        ]
+    },
+    "Alkaid": {
+        "name": "Alkaid",
+        "cname": "北斗七(摇光)",
+        "ab": "η",
+        "cst": "UMa",
+        "diam": null,
+        "mag": 1.86,
+        "abs": -0.66,
+        "dist": 103.9,
+        "ra": "",
+        "dec": "",
+        "brc": null,
+        "lon": "",
+        "cls": "",
+        "lum": "",
+        "surf": "wht,wht,wht",
+        "peri": "wht,wht,wht",
+        "mul": "&",
+        "spec": "B3V",
+        "physical": "o: km/s,m:×10^30 kg; M,g: cm/s2,l:L,t: K,i: km/s",
+        "desc": [
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            }
+        ]
+    },
+    "Menkalinan": {
+        "name": "Menkalinan",
+        "cname": "五车三",
+        "ab": "β",
+        "cst": "Aur",
+        "diam": null,
+        "mag": 1.90,
+        "abs": [
+            0.55,
+            0.76
+        ],
+        "var": "1.89~1.94",
+        "dist": 81.1,
+        "ra": "",
+        "dec": "",
+        "brc": null,
+        "lon": "",
+        "cls": "",
+        "lum": "",
+        "surf": "wht,wht,wht",
+        "peri": "wht,wht,wht",
+        "mul": "&",
+        "spec": "A1mIV,A1mIV",
+        "physical": "o: km/s,m:×10^30 kg; M,g: cm/s2,l:L,t: K,i: km/s",
+        "desc": [
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            }
+        ]
+    },
+    "Atria": {
+        "name": "Atria",
+        "cname": "三角形三",
+        "ab": "α",
+        "cst": "TrA",
+        "diam": null,
+        "mag": 1.91,
+        "abs": -3.68,
+        "dist": 390,
+        "ra": "",
+        "dec": "",
+        "brc": null,
+        "lon": "",
+        "cls": "",
+        "lum": "",
+        "surf": "wht,wht,wht",
+        "peri": "wht,wht,wht",
+        "mul": "&",
+        "spec": "K2IIb-IIIa",
+        "physical": "o: km/s,m:×10^30 kg; M,g: cm/s2,l:L,t: K,i: km/s",
+        "desc": [
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            }
+        ]
+    },
+    "Alhena": {
+        "name": "Alhena",
+        "cname": "井宿三",
+        "ab": "γ",
+        "cst": "Gem",
+        "diam": null,
+        "mag": 1.92,
+        "abs": -0.7,
+        "dist": 109,
+        "ra": "",
+        "dec": "",
+        "brc": null,
+        "lon": "",
+        "cls": "",
+        "lum": "",
+        "surf": "wht,wht,wht",
+        "peri": "wht,wht,wht",
+        "mul": "&",
+        "spec": "A1.5IV+",
+        "physical": "o: km/s,m:×10^30 kg; M,g: cm/s2,l:L,t: K,i: km/s",
+        "desc": [
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            }
+        ]
+    },
+    "Peacock": {
+        "name": "Peacock",
+        "cname": "孔雀十一",
+        "ab": "α",
+        "cst": "Pav",
+        "diam": null,
+        "mag": 1.94,
+        "abs": -1.76,
+        "dist": 179,
+        "ra": "",
+        "dec": "",
+        "brc": null,
+        "lon": "",
+        "cls": "",
+        "lum": "",
+        "surf": "wht,wht,wht",
+        "peri": "wht,wht,wht",
+        "mul": "&",
+        "spec": "B2IV",
+        "physical": "o: km/s,m:×10^30 kg; M,g: cm/s2,l:L,t: K,i: km/s",
+        "desc": [
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            }
+        ]
+    },
+    "Alsephina": {
+        "name": "Alsephina",
+        "cname": "天社三",
+        "ab": "δ",
+        "cst": "Vel",
+        "diam": null,
+        "mag": 1.96,
+        "abs": [
+            0.02,
+            3.6
+        ],
+        "var": "1.99~2.39+ 5.57",
+        "dist": 80.6,
+        "ra": "",
+        "dec": "",
+        "brc": null,
+        "lon": "",
+        "cls": "",
+        "lum": "",
+        "surf": "wht,wht,wht",
+        "peri": "wht,wht,wht",
+        "mul": "&",
+        "spec": "A1Va(n),F2-F5",
+        "physical": "o: km/s,m:×10^30 kg; M,g: cm/s2,l:L,t: K,i: km/s",
+        "desc": [
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            }
+        ]
+    },
+    "Polaris": {
+        "name": "Polaris",
+        "cname": "勾陈一(北极星)",
+        "ab": "α",
+        "cst": "UMi",
+        "diam": null,
+        "mag": 1.98,
+        "abs": -3.6,
+        "var": "1.86~2.13",
+        "dist": 375,
+        "ra": "",
+        "dec": "",
+        "brc": null,
+        "lon": "",
+        "cls": "",
+        "lum": "",
+        "surf": "wht,wht,wht",
+        "peri": "wht,wht,wht",
+        "mul": "&",
+        "spec": "F7Ib",
+        "physical": "o: km/s,m:×10^30 kg; M,g: cm/s2,l:L,t: K,i: km/s",
+        "desc": [
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            }
+        ]
+    },
+    "Mirzam": {
+        "name": "Mirzam",
+        "cname": "军市一",
+        "ab": "β",
+        "cst": "CMa",
+        "diam": null,
+        "mag": 1.98,
+        "abs": -4.1,
+        "dist": 490,
+        "ra": "",
+        "dec": "",
+        "brc": null,
+        "lon": "",
+        "cls": "",
+        "lum": "",
+        "surf": "wht,wht,wht",
+        "peri": "wht,wht,wht",
+        "mul": "&",
+        "spec": "B1II-III",
+        "physical": "o: km/s,m:×10^30 kg; M,g: cm/s2,l:L,t: K,i: km/s",
+        "desc": [
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            }
+        ]
+    },
+    "Alphard": {
+        "name": "Alphard",
+        "cname": "星宿一",
+        "ab": "α",
+        "cst": "Hya",
+        "diam": null,
+        "mag": 2.00,
+        "abs": -1.69,
+        "dist": 177,
+        "ra": "",
+        "dec": "",
+        "brc": null,
+        "lon": "",
+        "cls": "",
+        "lum": "",
+        "surf": "wht,wht,wht",
+        "peri": "wht,wht,wht",
+        "mul": "&",
+        "spec": "K3II-III",
+        "physical": "o: km/s,m:×10^30 kg; M,g: cm/s2,l:L,t: K,i: km/s",
+        "desc": [
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            }
+        ]
+    },
+    "Hamal": {
+        "name": "Hamal",
+        "cname": "娄宿三",
+        "ab": "α",
+        "cst": "Ari",
+        "diam": null,
+        "mag": 2.00,
+        "abs": 0.47,
+        "dist": 65.8,
+        "ra": "",
+        "dec": "",
+        "brc": null,
+        "lon": "",
+        "cls": "",
+        "lum": "",
+        "surf": "wht,wht,wht",
+        "peri": "wht,wht,wht",
+        "mul": "&",
+        "spec": "K1IIIb",
+        "physical": "o: km/s,m:×10^30 kg; M,g: cm/s2,l:L,t: K,i: km/s",
+        "desc": [
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            }
+        ]
+    },
+    "Diphda": {
+        "name": "Diphda",
+        "cname": "土司空",
+        "ab": "β",
+        "cst": "Cet",
+        "diam": null,
+        "mag": 2.02,
+        "abs": -0.13,
+        "dist": 96.3,
+        "ra": "",
+        "dec": "",
+        "brc": null,
+        "lon": "",
+        "cls": "",
+        "lum": "",
+        "surf": "wht,wht,wht",
+        "peri": "wht,wht,wht",
+        "mul": "&",
+        "spec": "K0III",
+        "physical": "o: km/s,m:×10^30 kg; M,g: cm/s2,l:L,t: K,i: km/s",
+        "desc": [
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            }
+        ]
+    },
+    "Nunki": {
+        "name": "Nunki",
+        "cname": "斗宿四",
+        "ab": "σ",
+        "cst": "Sgr",
+        "diam": null,
+        "mag": 2.05,
+        "abs": -2.17,
+        "dist": 228,
+        "ra": "",
+        "dec": "",
+        "brc": null,
+        "lon": "",
+        "cls": "",
+        "lum": "",
+        "surf": "wht,wht,wht",
+        "peri": "wht,wht,wht",
+        "mul": "&",
+        "spec": "B2.5V",
+        "physical": "o: km/s,m:×10^30 kg; M,g: cm/s2,l:L,t: K,i: km/s",
+        "desc": [
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            }
+        ]
+    },
+    "Mirach": {
+        "name": "Mirach",
+        "cname": "奎宿九",
+        "ab": "β",
+        "cst": "And",
+        "diam": null,
+        "mag": 2.05,
+        "abs": -1.76,
+        "var": "2.01~2.10",
+        "dist": 197,
+        "ra": "",
+        "dec": "",
+        "brc": null,
+        "lon": "",
+        "cls": "",
+        "lum": "",
+        "surf": "wht,wht,wht",
+        "peri": "wht,wht,wht",
+        "mul": "&",
+        "spec": "M0III",
+        "physical": "o: km/s,m:×10^30 kg; M,g: cm/s2,l:L,t: K,i: km/s",
+        "desc": [
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            }
+        ]
+    },
+    "Alpheratz": {
+        "name": "Alpheratz",
+        "cname": "壁宿二",
+        "ab": "α/δ",
+        "cst": "And/Peg",
+        "diam": null,
+        "mag": 2.06,
+        "abs": [
+            -0.19,
+            2
+        ],
+        "dist": 97,
+        "ra": "",
+        "dec": "",
+        "brc": null,
+        "lon": "",
+        "cls": "",
+        "lum": "",
+        "surf": "wht,wht,wht",
+        "peri": "wht,wht,wht",
+        "mul": "&",
+        "spec": "B8IVpMnHg,A3V",
+        "physical": "o: km/s,m:×10^30 kg; M,g: cm/s2,l:L,t: K,i: km/s",
+        "desc": [
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            }
+        ]
+    },
+    "Menkent": {
+        "name": "Menkent",
+        "cname": "库楼三",
+        "ab": "θ",
+        "cst": "Cen",
+        "diam": null,
+        "mag": 2.06,
+        "abs": 0.87,
+        "dist": 58.8,
+        "ra": "",
+        "dec": "",
+        "brc": null,
+        "lon": "",
+        "cls": "",
+        "lum": "",
+        "surf": "wht,wht,wht",
+        "peri": "wht,wht,wht",
+        "mul": "&",
+        "spec": "K0 III",
+        "physical": "o: km/s,m:×10^30 kg; M,g: cm/s2,l:L,t: K,i: km/s",
+        "desc": [
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            }
+        ]
+    },
+    "Rasalhague": {
+        "name": "Rasalhague",
+        "cname": "候",
+        "ab": "α",
+        "cst": "Oph",
+        "diam": null,
+        "mag": 2.07,
+        "abs": 1.248,
+        "dist": 48.6,
+        "ra": "",
+        "dec": "",
+        "brc": null,
+        "lon": "",
+        "cls": "",
+        "lum": "",
+        "surf": "wht,wht,wht",
+        "peri": "wht,wht,wht",
+        "mul": "&",
+        "spec": "A5IVnn",
+        "physical": "o: km/s,m:×10^30 kg; M,g: cm/s2,l:L,t: K,i: km/s",
+        "desc": [
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            }
+        ]
+    },
+    "Algieba": {
+        "name": "Algieba",
+        "cname": "轩辕十二",
+        "ab": "γ",
+        "cst": "Leo",
+        "diam": null,
+        "mag": 2.08,
+        "abs": [
+            -0.27,
+            0.98
+        ],
+        "var": "2.37 + 3.64",
+        "dist": 130,
+        "ra": "",
+        "dec": "",
+        "brc": null,
+        "lon": "",
+        "cls": "",
+        "lum": "",
+        "surf": "wht,wht,wht",
+        "peri": "wht,wht,wht",
+        "mul": "&",
+        "spec": "K0III,G7IIIb",
+        "physical": "o: km/s,m:×10^30 kg; M,g: cm/s2,l:L,t: K,i: km/s",
+        "desc": [
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            }
+        ]
+    },
+    "Kochab": {
+        "name": "Kochab",
+        "cname": "北极二(帝)",
+        "ab": "β",
+        "cst": "UMi",
+        "diam": null,
+        "mag": 2.08,
+        "abs": -0.94,
+        "dist": 130.9,
+        "ra": "",
+        "dec": "",
+        "brc": null,
+        "lon": "",
+        "cls": "",
+        "lum": "",
+        "surf": "wht,wht,wht",
+        "peri": "wht,wht,wht",
+        "mul": "&",
+        "spec": "K4III",
+        "physical": "o: km/s,m:×10^30 kg; M,g: cm/s2,l:L,t: K,i: km/s",
+        "desc": [
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            }
+        ]
+    },
+    "Saiph": {
+        "name": "Saiph",
+        "cname": "参宿六",
+        "ab": "κ",
+        "cst": "Ori",
+        "diam": null,
+        "mag": 2.09,
+        "abs": -6.1,
+        "dist": 650,
+        "ra": "",
+        "dec": "",
+        "brc": null,
+        "lon": "",
+        "cls": "",
+        "lum": "",
+        "surf": "wht,wht,wht",
+        "peri": "wht,wht,wht",
+        "mul": "&",
+        "spec": "B0.5Ia",
+        "physical": "o: km/s,m:×10^30 kg; M,g: cm/s2,l:L,t: K,i: km/s",
+        "desc": [
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            }
+        ]
+    },
+    "Denebola": {
+        "name": "Denebola",
+        "cname": "五帝座一",
+        "ab": "β",
+        "cst": "Leo",
+        "diam": null,
+        "mag": 2.11,
+        "abs": 1.9,
+        "dist": 35.9,
+        "ra": "",
+        "dec": "",
+        "brc": null,
+        "lon": "",
+        "cls": "",
+        "lum": "",
+        "surf": "wht,wht,wht",
+        "peri": "wht,wht,wht",
+        "mul": "&",
+        "spec": "A3V",
+        "physical": "o: km/s,m:×10^30 kg; M,g: cm/s2,l:L,t: K,i: km/s",
+        "desc": [
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            }
+        ]
+    },
+    "Algol": {
+        "name": "Algol",
+        "cname": "大陵五",
+        "ab": "β",
+        "cst": "Per",
+        "diam": null,
+        "mag": 2.12,
+        "abs": [
+            -0.07,
+            2.9,
+            2.3
+        ],
+        "var": "2.1~3.39",
+        "dist": 90,
+        "ra": "",
+        "dec": "",
+        "brc": null,
+        "lon": "",
+        "cls": "",
+        "lum": "",
+        "surf": "wht,wht,wht",
+        "peri": "wht,wht,wht",
+        "mul": "&",
+        "spec": "B8V,K0IV,A7m",
+        "physical": "o: km/s,m:×10^30 kg; M,g: cm/s2,l:L,t: K,i: km/s",
+        "desc": [
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            }
+        ]
+    },
+    "Almach": {
+        "name": "Almach",
+        "cname": "天大将军一",
+        "ab": "γ",
+        "cst": "And",
+        "diam": null,
+        "mag": 2.14,
+        "abs": [
+            -2.9,
+            -0.3
+        ],
+        "dist": 350,
+        "ra": "",
+        "dec": "",
+        "brc": null,
+        "lon": "",
+        "cls": "",
+        "lum": "",
+        "surf": "wht,wht,wht",
+        "peri": "wht,wht,wht",
+        "mul": "&",
+        "spec": "K3IIb,B9.5V,B9.5V,A0V",
+        "physical": "o: km/s,m:×10^30 kg; M,g: cm/s2,l:L,t: K,i: km/s",
+        "desc": [
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            }
+        ]
+    },
+    "Tiaki": {
+        "name": "Tiaki",
+        "cname": "鹤二",
+        "ab": "β",
+        "cst": "Gru",
+        "diam": null,
+        "mag": 2.15,
+        "abs": -1.53,
+        "var": "2.0~2.3",
+        "dist": 177,
+        "ra": "",
+        "dec": "",
+        "brc": null,
+        "lon": "",
+        "cls": "",
+        "lum": "",
+        "surf": "wht,wht,wht",
+        "peri": "wht,wht,wht",
+        "mul": "&",
+        "spec": "M5III",
+        "physical": "o: km/s,m:×10^30 kg; M,g: cm/s2,l:L,t: K,i: km/s",
+        "desc": [
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            }
+        ]
+    },
+    "Muhlifain": {
+        "name": "Muhlifain",
+        "cname": "库楼七",
+        "ab": "γ",
+        "cst": "Cen",
+        "diam": null,
+        "mag": 2.17,
+        "abs": -0.81,
+        "dist": 130,
+        "ra": "",
+        "dec": "",
+        "brc": null,
+        "lon": "",
+        "cls": "",
+        "lum": "",
+        "surf": "wht,wht,wht",
+        "peri": "wht,wht,wht",
+        "mul": "&",
+        "spec": "A1IV+,A0III",
+        "physical": "o: km/s,m:×10^30 kg; M,g: cm/s2,l:L,t: K,i: km/s",
+        "desc": [
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            }
+        ]
+    },
+    "Aspidiske": {
+        "name": "Aspidiske",
+        "cname": "海石二",
+        "ab": "ι",
+        "cst": "Car",
+        "diam": null,
+        "mag": 2.21,
+        "abs": -4.42,
+        "dist": 690,
+        "ra": "",
+        "dec": "",
+        "brc": null,
+        "lon": "",
+        "cls": "",
+        "lum": "",
+        "surf": "wht,wht,wht",
+        "peri": "wht,wht,wht",
+        "mul": "&",
+        "spec": "A9Ib",
+        "physical": "o: km/s,m:×10^30 kg; M,g: cm/s2,l:L,t: K,i: km/s",
+        "desc": [
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            }
+        ]
+    },
+    "Suhail": {
+        "name": "Suhail",
+        "cname": "天记",
+        "ab": "λ",
+        "cst": "Vel",
+        "diam": null,
+        "mag": 2.21,
+        "abs": -3.9,
+        "var": "2.14~2.30",
+        "dist": 545,
+        "ra": "",
+        "dec": "",
+        "brc": null,
+        "lon": "",
+        "cls": "",
+        "lum": "",
+        "surf": "wht,wht,wht",
+        "peri": "wht,wht,wht",
+        "mul": "&",
+        "spec": "K4.5Ib-II",
+        "physical": "o: km/s,m:×10^30 kg; M,g: cm/s2,l:L,t: K,i: km/s",
+        "desc": [
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            }
+        ]
+    },
+    "Alphecca": {
+        "name": "Alphecca",
+        "cname": "贯索四",
+        "ab": "α",
+        "cst": "CrB",
+        "diam": null,
+        "mag": 2.23,
+        "abs": [
+            0.16,
+            5.05
+        ],
+        "var": "2.21~2.32",
+        "dist": 75,
+        "ra": "",
+        "dec": "",
+        "brc": null,
+        "lon": "",
+        "cls": "",
+        "lum": "",
+        "surf": "wht,wht,wht",
+        "peri": "wht,wht,wht",
+        "mul": "&",
+        "spec": "A0V,G5V",
+        "physical": "o: km/s,m:×10^30 kg; M,g: cm/s2,l:L,t: K,i: km/s",
+        "desc": [
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            }
+        ]
+    },
+    "Mintaka": {
+        "name": "Mintaka",
+        "cname": "参宿三",
+        "ab": "δ",
+        "cst": "Ori",
+        "diam": null,
+        "mag": 2.23,
+        "abs": [
+            -5.4,
+            -2.9,
+            -4.2
+        ],
+        "var": "2.23~2.35",
+        "dist": 1200,
+        "ra": "",
+        "dec": "",
+        "brc": null,
+        "lon": "",
+        "cls": "",
+        "lum": "",
+        "surf": "wht,wht,wht",
+        "peri": "wht,wht,wht",
+        "mul": "&",
+        "spec": "O9.5II+B1V+B0IV,B3V",
+        "physical": "o: km/s,m:×10^30 kg; M,g: cm/s2,l:L,t: K,i: km/s",
+        "desc": [
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            }
+        ]
+    },
+    "Sadr": {
+        "name": "Sadr",
+        "cname": "天津一",
+        "ab": "γ",
+        "cst": "Cyg",
+        "diam": null,
+        "mag": 2.23,
+        "abs": -4.54,
+        "dist": 1800,
+        "ra": "",
+        "dec": "",
+        "brc": null,
+        "lon": "",
+        "cls": "",
+        "lum": "",
+        "surf": "wht,wht,wht",
+        "peri": "wht,wht,wht",
+        "mul": "&",
+        "spec": "F8Iab",
+        "physical": "o: km/s,m:×10^30 kg; M,g: cm/s2,l:L,t: K,i: km/s",
+        "desc": [
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            }
+        ]
+    },
+    "Eltanin": {
+        "name": "Eltanin",
+        "cname": "天棓四",
+        "ab": "γ",
+        "cst": "Dra",
+        "diam": null,
+        "mag": 2.23,
+        "abs": -1.93,
+        "dist": 154.3,
+        "ra": "",
+        "dec": "",
+        "brc": null,
+        "lon": "",
+        "cls": "",
+        "lum": "",
+        "surf": "wht,wht,wht",
+        "peri": "wht,wht,wht",
+        "mul": "&",
+        "spec": "K5III",
+        "physical": "o: km/s,m:×10^30 kg; M,g: cm/s2,l:L,t: K,i: km/s",
+        "desc": [
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            }
+        ]
+    },
+    "Schedar": {
+        "name": "Schedar",
+        "cname": "王良四",
+        "ab": "α",
+        "cst": "Cas",
+        "diam": null,
+        "mag": 2.24,
+        "abs": -1.985,
+        "dist": 228,
+        "ra": "",
+        "dec": "",
+        "brc": null,
+        "lon": "",
+        "cls": "",
+        "lum": "",
+        "surf": "wht,wht,wht",
+        "peri": "wht,wht,wht",
+        "mul": "&",
+        "spec": "K0IIIa",
+        "physical": "o: km/s,m:×10^30 kg; M,g: cm/s2,l:L,t: K,i: km/s",
+        "desc": [
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            }
+        ]
+    },
+    "Naos": {
+        "name": "Naos",
+        "cname": "弧矢增二十二",
+        "ab": "ζ",
+        "cst": "Pup",
+        "diam": null,
+        "mag": 2.25,
+        "abs": -5.94,
+        "dist": 1080,
+        "ra": "",
+        "dec": "",
+        "brc": null,
+        "lon": "",
+        "cls": "",
+        "lum": "",
+        "surf": "wht,wht,wht",
+        "peri": "wht,wht,wht",
+        "mul": "&",
+        "spec": "O4If(n)p",
+        "physical": "o: km/s,m:×10^30 kg; M,g: cm/s2,l:L,t: K,i: km/s",
+        "desc": [
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            }
+        ]
+    },
+    "Mizar": {
+        "name": "Mizar",
+        "cname": "北斗六(开阳)",
+        "ab": "ζ",
+        "cst": "UMa",
+        "diam": null,
+        "mag": 2.27,
+        "abs": [
+            0.33,
+            2
+        ],
+        "dist": 86,
+        "ra": "",
+        "dec": "",
+        "brc": null,
+        "lon": "",
+        "cls": "",
+        "lum": "",
+        "surf": "wht,wht,wht",
+        "peri": "wht,wht,wht",
+        "mul": "&",
+        "spec": "A2Vp,A2Vp,A1m,A5V",
+        "physical": "o: km/s,m:×10^30 kg; M,g: cm/s2,l:L,t: K,i: km/s",
+        "desc": [
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            }
+        ]
+    },
+    "Caph": {
+        "name": "Caph",
+        "cname": "王良一",
+        "ab": "β",
+        "cst": "Cas",
+        "diam": null,
+        "mag": 2.28,
+        "abs": 1.3,
+        "var": "2.25~2.31",
+        "dist": 54.7,
+        "ra": "",
+        "dec": "",
+        "brc": null,
+        "lon": "",
+        "cls": "",
+        "lum": "",
+        "surf": "wht,wht,wht",
+        "peri": "wht,wht,wht",
+        "mul": "&",
+        "spec": "F2III",
+        "physical": "o: km/s,m:×10^30 kg; M,g: cm/s2,l:L,t: K,i: km/s",
+        "desc": [
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            }
+        ]
+    },
+    "Kakkab": {
+        "name": "Kakkab",
+        "cname": "骑官十",
+        "ab": "α",
+        "cst": "Lup",
+        "diam": null,
+        "mag": 2.30,
+        "abs": -4.3,
+        "var": "2.29~2.34",
+        "dist": 460,
+        "ra": "",
+        "dec": "",
+        "brc": null,
+        "lon": "",
+        "cls": "",
+        "lum": "",
+        "surf": "wht,wht,wht",
+        "peri": "wht,wht,wht",
+        "mul": "&",
+        "spec": "B1.5III",
+        "physical": "o: km/s,m:×10^30 kg; M,g: cm/s2,l:L,t: K,i: km/s",
+        "desc": [
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            }
+        ]
+    },
+    "Birdun": {
+        "name": "Birdun",
+        "cname": "南门一",
+        "ab": "ε",
+        "cst": "Cen",
+        "diam": null,
+        "mag": 2.30,
+        "abs": -3.9,
+        "var": "2.29~2.31",
+        "dist": 430,
+        "ra": "",
+        "dec": "",
+        "brc": null,
+        "lon": "",
+        "cls": "",
+        "lum": "",
+        "surf": "wht,wht,wht",
+        "peri": "wht,wht,wht",
+        "mul": "&",
+        "spec": "B1III",
+        "physical": "o: km/s,m:×10^30 kg; M,g: cm/s2,l:L,t: K,i: km/s",
+        "desc": [
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            }
+        ]
+    },
+    "Dschubba": {
+        "name": "Dschubba",
+        "cname": "房宿三",
+        "ab": "δ",
+        "cst": "Sco",
+        "diam": null,
+        "mag": 2.31,
+        "abs": -3.8,
+        "var": "1.6~2.32",
+        "dist": 443,
+        "ra": "",
+        "dec": "",
+        "brc": null,
+        "lon": "",
+        "cls": "",
+        "lum": "",
+        "surf": "wht,wht,wht",
+        "peri": "wht,wht,wht",
+        "mul": "&",
+        "spec": "B0.3IV+B1-3V",
+        "physical": "o: km/s,m:×10^30 kg; M,g: cm/s2,l:L,t: K,i: km/s",
+        "desc": [
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            }
+        ]
+    },
+    "Larawag": {
+        "name": "Larawag",
+        "cname": "尾宿二",
+        "ab": "ε",
+        "cst": "Sco",
+        "diam": null,
+        "mag": 2.31,
+        "abs": 0.78,
+        "dist": 63.7,
+        "ra": "",
+        "dec": "",
+        "brc": null,
+        "lon": "",
+        "cls": "",
+        "lum": "",
+        "surf": "wht,wht,wht",
+        "peri": "wht,wht,wht",
+        "mul": "&",
+        "spec": "K1III",
+        "physical": "o: km/s,m:×10^30 kg; M,g: cm/s2,l:L,t: K,i: km/s",
+        "desc": [
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            }
+        ]
+    },
+    "Eta-Centauri": {
+        "name": "Eta-Centauri",
+        "cname": "库楼二",
+        "ab": "η",
+        "cst": "Cen",
+        "diam": null,
+        "mag": 2.35,
+        "abs": -2.51,
+        "var": "2.30~2.41",
+        "dist": 306,
+        "ra": "",
+        "dec": "",
+        "brc": null,
+        "lon": "",
+        "cls": "",
+        "lum": "",
+        "surf": "wht,wht,wht",
+        "peri": "wht,wht,wht",
+        "mul": "&",
+        "spec": "B1.5Vne",
+        "physical": "o: km/s,m:×10^30 kg; M,g: cm/s2,l:L,t: K,i: km/s",
+        "desc": [
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            }
+        ]
+    },
+    "Izar": {
+        "name": "Izar",
+        "cname": "梗河一",
+        "ab": "ε",
+        "cst": "Boo",
+        "diam": null,
+        "mag": 2.37,
+        "abs": -1.6,
+        "dist": 203,
+        "ra": "",
+        "dec": "",
+        "brc": null,
+        "lon": "",
+        "cls": "",
+        "lum": "",
+        "surf": "wht,wht,wht",
+        "peri": "wht,wht,wht",
+        "mul": "&",
+        "spec": "K0II-III,A2V",
+        "physical": "o: km/s,m:×10^30 kg; M,g: cm/s2,l:L,t: K,i: km/s",
+        "desc": [
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            }
+        ]
+    },
+    "Merak": {
+        "name": "Merak",
+        "cname": "北斗二(天璇)",
+        "ab": "β",
+        "cst": "UMa",
+        "diam": null,
+        "mag": 2.37,
+        "abs": 0.43,
+        "dist": 79.7,
+        "ra": "",
+        "dec": "",
+        "brc": null,
+        "lon": "",
+        "cls": "",
+        "lum": "",
+        "surf": "wht,wht,wht",
+        "peri": "wht,wht,wht",
+        "mul": "&",
+        "spec": "A1IVps",
+        "physical": "o: km/s,m:×10^30 kg; M,g: cm/s2,l:L,t: K,i: km/s",
+        "desc": [
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            }
+        ]
+    },
+    "Ankaa": {
+        "name": "Ankaa",
+        "cname": "火鸟六",
+        "ab": "α",
+        "cst": "Phe",
+        "diam": null,
+        "mag": 2.38,
+        "abs": 0.3,
+        "dist": 85,
+        "ra": "",
+        "dec": "",
+        "brc": null,
+        "lon": "",
+        "cls": "",
+        "lum": "",
+        "surf": "wht,wht,wht",
+        "peri": "wht,wht,wht",
+        "mul": "&",
+        "spec": "K0.5IIIb",
+        "physical": "o: km/s,m:×10^30 kg; M,g: cm/s2,l:L,t: K,i: km/s",
+        "desc": [
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            }
+        ]
+    },
+    "Girtab": {
+        "name": "Girtab",
+        "cname": "尾宿七",
+        "ab": "κ",
+        "cst": "Sco",
+        "diam": null,
+        "mag": 2.39,
+        "abs": -3.45,
+        "dist": 480,
+        "ra": "",
+        "dec": "",
+        "brc": null,
+        "lon": "",
+        "cls": "",
+        "lum": "",
+        "surf": "wht,wht,wht",
+        "peri": "wht,wht,wht",
+        "mul": "&",
+        "spec": "B1.5III",
+        "physical": "o: km/s,m:×10^30 kg; M,g: cm/s2,l:L,t: K,i: km/s",
+        "desc": [
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            }
+        ]
+    },
+    "Enif": {
+        "name": "Enif",
+        "cname": "危宿三",
+        "ab": "ε",
+        "cst": "Peg",
+        "diam": null,
+        "mag": 2.40,
+        "abs": -4.142,
+        "var": "0.7~3.0",
+        "dist": 690,
+        "ra": "",
+        "dec": "",
+        "brc": null,
+        "lon": "",
+        "cls": "",
+        "lum": "",
+        "surf": "wht,wht,wht",
+        "peri": "wht,wht,wht",
+        "mul": "&",
+        "spec": "K2Ib",
+        "physical": "o: km/s,m:×10^30 kg; M,g: cm/s2,l:L,t: K,i: km/s",
+        "desc": [
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            }
+        ]
+    },
+    "Scheat": {
+        "name": "Scheat",
+        "cname": "室宿二",
+        "ab": "β",
+        "cst": "Peg",
+        "diam": null,
+        "mag": 2.42,
+        "abs": -1.49,
+        "var": "2.31~2.74",
+        "dist": 196,
+        "ra": "",
+        "dec": "",
+        "brc": null,
+        "lon": "",
+        "cls": "",
+        "lum": "",
+        "surf": "wht,wht,wht",
+        "peri": "wht,wht,wht",
+        "mul": "&",
+        "spec": "M2.5II-IIIe",
+        "physical": "o: km/s,m:×10^30 kg; M,g: cm/s2,l:L,t: K,i: km/s",
+        "desc": [
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            }
+        ]
+    },
+    "Sabik": {
+        "name": "Sabik",
+        "cname": "天市左垣十一(宋)",
+        "ab": "η",
+        "cst": "Oph",
+        "diam": null,
+        "mag": 2.43,
+        "abs": [
+            0.89,
+            1.11
+        ],
+        "dist": 88,
+        "ra": "",
+        "dec": "",
+        "brc": null,
+        "lon": "",
+        "cls": "",
+        "lum": "",
+        "surf": "wht,wht,wht",
+        "peri": "wht,wht,wht",
+        "mul": "&",
+        "spec": "A1IV,A1IV",
+        "physical": "o: km/s,m:×10^30 kg; M,g: cm/s2,l:L,t: K,i: km/s",
+        "desc": [
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            }
+        ]
+    },
+    "Phecda": {
+        "name": "Phecda",
+        "cname": "北斗三(天玑)",
+        "ab": "γ",
+        "cst": "UMa",
+        "diam": null,
+        "mag": 2.44,
+        "abs": 0.4,
+        "dist": 83.2,
+        "ra": "",
+        "dec": "",
+        "brc": null,
+        "lon": "",
+        "cls": "",
+        "lum": "",
+        "surf": "wht,wht,wht",
+        "peri": "wht,wht,wht",
+        "mul": "&",
+        "spec": "A0Ve",
+        "physical": "o: km/s,m:×10^30 kg; M,g: cm/s2,l:L,t: K,i: km/s",
+        "desc": [
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            }
+        ]
+    },
+    "Aludra": {
+        "name": "Aludra",
+        "cname": "弧矢二",
+        "ab": "η",
+        "cst": "CMa",
+        "diam": null,
+        "mag": 2.45,
+        "abs": -7,
+        "dist": 2000,
+        "ra": "",
+        "dec": "",
+        "brc": null,
+        "lon": "",
+        "cls": "",
+        "lum": "",
+        "surf": "wht,wht,wht",
+        "peri": "wht,wht,wht",
+        "mul": "&",
+        "spec": "B5Ia",
+        "physical": "o: km/s,m:×10^30 kg; M,g: cm/s2,l:L,t: K,i: km/s",
+        "desc": [
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            }
+        ]
+    },
+    "Navi": {
+        "name": "Navi",
+        "cname": "策",
+        "ab": "γ",
+        "cst": "Cas",
+        "diam": null,
+        "mag": 2.47,
+        "abs": 610,
+        "var": "1.6~3.0",
+        "dist": 550,
+        "ra": "",
+        "dec": "",
+        "brc": null,
+        "lon": "",
+        "cls": "",
+        "lum": "",
+        "surf": "wht,wht,wht",
+        "peri": "wht,wht,wht",
+        "mul": "&",
+        "spec": "B0.5IVe",
+        "physical": "o: km/s,m:×10^30 kg; M,g: cm/s2,l:L,t: K,i: km/s",
+        "desc": [
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            }
+        ]
+    },
+    "Markeb": {
+        "name": "Markeb",
+        "cname": "天社五",
+        "ab": "κ",
+        "cst": "Vel",
+        "diam": null,
+        "mag": 2.48,
+        "abs": -3.73,
+        "dist": 570,
+        "ra": "",
+        "dec": "",
+        "brc": null,
+        "lon": "",
+        "cls": "",
+        "lum": "",
+        "surf": "wht,wht,wht",
+        "peri": "wht,wht,wht",
+        "mul": "&",
+        "spec": "B2IV",
+        "physical": "o: km/s,m:×10^30 kg; M,g: cm/s2,l:L,t: K,i: km/s",
+        "desc": [
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            }
+        ]
+    },
+    "Markab": {
+        "name": "Markab",
+        "cname": "室宿一",
+        "ab": "α",
+        "cst": "Peg",
+        "diam": null,
+        "mag": 2.48,
+        "abs": -0.57,
+        "dist": 140,
+        "ra": "",
+        "dec": "",
+        "brc": null,
+        "lon": "",
+        "cls": "",
+        "lum": "",
+        "surf": "wht,wht,wht",
+        "peri": "wht,wht,wht",
+        "mul": "&",
+        "spec": "B9III",
+        "physical": "o: km/s,m:×10^30 kg; M,g: cm/s2,l:L,t: K,i: km/s",
+        "desc": [
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            }
+        ]
+    },
+    "Aljanah": {
+        "name": "Aljanah",
+        "cname": "天津九",
+        "ab": "ε",
+        "cst": "Cyg",
+        "diam": null,
+        "mag": 2.48,
+        "abs": 0.78,
+        "dist": 72,
+        "ra": "",
+        "dec": "",
+        "brc": null,
+        "lon": "",
+        "cls": "",
+        "lum": "",
+        "surf": "wht,wht,wht",
+        "peri": "wht,wht,wht",
+        "mul": "&",
+        "spec": "K0III-IV",
+        "physical": "o: km/s,m:×10^30 kg; M,g: cm/s2,l:L,t: K,i: km/s",
+        "desc": [
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            },
+            {
+                "en": "",
+                "cn": ""
+            }
+        ]
+    },
+    "Acrab": {
+        "name": "Acrab",
+        "cname": "房宿四",
+        "ab": "β",
+        "cst": "Sco",
+        "diam": null,
+        "mag": 2.50,
+        "abs": [
+            -2.82,
+            -0.52
+        ],
+        "dist": 404,
+        "ra": "",
+        "dec": "",
+        "brc": null,
+        "lon": "",
+        "cls": "",
+        "lum": "",
+        "surf": "wht,wht,wht",
+        "peri": "wht,wht,wht",
+        "mul": "&",
+        "spec": "B1V,B2V"
+    }
+}

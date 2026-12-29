@@ -1,0 +1,100 @@
+/**
+ * @shader 聚集状着色器
+ * @author DuskyHuang 圣子
+ * @description 渲染星系群、星团、云层聚集状物体并提供其参数配置。
+*/
+
+CCEffect %{
+  techniques:
+  - name: opaque
+    passes:
+    - vert: general-vs:vert # cocos builtin header
+      frag: cluster-like-fs:frag
+      properties:
+        baseColor:          { value: [0, 0, 0, 0], editor: { displayName: Base Color, type: color } }
+        cloudColor:         { value: [1, 1, 1, 1], editor: { displayName: Cloud Color, type: color } }
+        clusterTexture:     { value: grey }
+        distAtte:           { value: [0.3, 1, 80, 100] , editor: { displayName: Distance Attenuation, parent: USE_DISTANCE_ATTENUATE } }
+        scaleAtte:          { value: [0, 0.1, 5, 20] , editor: { displayName: Scale Attenuation, parent: USE_SCALE_ATTENUATE } }
+        clusterScale:       { value: [1.0, 1.0], target: clusters.xy, editor: { displayName: Cluster Scale } }
+        clusterStrength:    { value: 1.0, target: clusters.z, editor: { displayName: Cluster Strength, slide: true, range: [0, 1, 0.01] } }
+        clusterFading:      { value: 0.2, target: clusters.w, editor: { displayName: Cluster Fading } }
+        sharpness:          { value: 2, editor: { slide: true, range: [0, 128, 1], displayName: Sharpness, parent: USE_RIM_LIKE } }
+      depthStencilState:
+        depthTest: false
+        depthWrite: false
+      rasterizerState:
+        cullMode: none
+      blendState:
+        targets:
+        - blend: true
+          blendSrc: src_color
+          blendDst: one
+          blendSrcAlpha: src_color
+          blendDstAlpha: one
+}%
+
+CCProgram cluster-like-fs %{
+  precision highp float;
+  #include <builtin/uniforms/cc-global>
+  #include <builtin/uniforms/cc-local>
+  #include <legacy/output>
+  #include <common/utils>
+
+  in vec2 v_uv;
+  in vec3 v_position;
+  in vec3 v_normal;
+
+  uniform sampler2D clusterTexture;
+
+  uniform Constant {
+    vec4 baseColor;
+    vec4 cloudColor;
+    vec4 scaleAtte;
+    vec4 distAtte;
+    vec4 clusters;
+    float sharpness;
+  };
+
+  vec4 frag () {
+
+    vec4 col = baseColor;
+    vec3 cloud = cloudColor.rgb * cloudColor.a;
+
+    // 启用边缘状强度变化
+    #if USE_RIM_LIKE
+        float sharpness = sharpness; 
+        vec3 N = normalize(v_normal);
+        vec3 V = normalize(v_position - cc_cameraPos.xyz);
+        float dVN = dot(N, V);
+        float VN = max(abs(dVN), abs(-dVN));
+        float powVN = pow(VN, sharpness);
+        #if CENTRAL_REVESED
+            col.rgb = mix(col.rgb, cloud,  powVN);
+        #else
+            col.rgb = mix(cloud, col.rgb,  powVN);
+        #endif
+    #else
+        col.rgb = cloud;
+    #endif
+
+    // 启用随世界尺寸渐隐
+    #if USE_SCALE_ATTENUATE
+        float scale = (cc_matWorld[0][0] + cc_matWorld[1][1] + cc_matWorld[2][2]) / 3.0;
+        attenuate(scale, scaleAtte, col.rgb);
+    #endif
+
+
+    // 启用随视野距离渐隐
+    #if USE_DISTANCE_ATTENUATE
+        attenuate(length(v_position - cc_cameraPos.xyz), distAtte, col.rgb);
+    #endif
+
+    float strength = clusters.z;
+    float fading = clusters.w;
+    col.rgb *= smoothstep(fading / 2.0, fading, length(v_position));
+    col *= mix(vec4(.0),texture(clusterTexture, v_uv * clusters.xy), strength);
+    
+    return col;
+  }
+}%

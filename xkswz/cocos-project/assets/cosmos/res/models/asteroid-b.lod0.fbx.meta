@@ -1,0 +1,79 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "3f363a52-90b3-47dc-a6b3-34dd9ddc8cbe",
+  "files": [],
+  "subMetas": {
+    "5095f": {
+      "importer": "gltf-mesh",
+      "uuid": "3f363a52-90b3-47dc-a6b3-34dd9ddc8cbe@5095f",
+      "displayName": "",
+      "id": "5095f",
+      "name": "ast.b.mid.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 748
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3997c": {
+      "importer": "gltf-scene",
+      "uuid": "3f363a52-90b3-47dc-a6b3-34dd9ddc8cbe@3997c",
+      "displayName": "",
+      "id": "3997c",
+      "name": "asteroid-b.lod0.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "3f363a52-90b3-47dc-a6b3-34dd9ddc8cbe@5095f"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [],
+      "scenes": [
+        "3f363a52-90b3-47dc-a6b3-34dd9ddc8cbe@3997c"
+      ]
+    },
+    "promoteSingleRootNode": true
+  }
+}

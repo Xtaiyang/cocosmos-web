@@ -1,0 +1,25 @@
+{
+  "5aMH726f9CT4pn2MKVm9Uu": {
+    "name": "Mine Opaque",
+    "options": {
+      "web": {
+        "astc_8x8": {
+          "quality": "medium"
+        },
+        "etc1_rgb": {
+          "quality": "fast"
+        },
+        "png": {
+          "quality": 80
+        },
+        "webp": {
+          "quality": 80
+        }
+      }
+    }
+  },
+  "35zVSF2tNIk6OybTjtyLAj": {
+    "name": "Mine Tranparent",
+    "options": {}
+  }
+}

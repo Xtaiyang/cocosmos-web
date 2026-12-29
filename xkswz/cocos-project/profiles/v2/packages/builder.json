@@ -1,0 +1,282 @@
+{
+  "__version__": "1.3.8",
+  "log": {},
+  "BuildTaskManager": {
+    "taskMap": {
+      "1689056635732": {
+        "type": "build",
+        "id": "1689056635732",
+        "progress": 1,
+        "state": "success",
+        "stage": "build",
+        "message": "2024-10-24 11:06:43 build success in 29 s!",
+        "detailMessage": "builder:build-project-total (29457ms)\r",
+        "options": {
+          "name": "Cocosmos",
+          "platform": "web-desktop",
+          "buildPath": "project://build",
+          "debug": false,
+          "md5Cache": false,
+          "skipCompressTexture": false,
+          "sourceMaps": false,
+          "polyfills": {
+            "asyncFunctions": true
+          },
+          "experimentalEraseModules": false,
+          "useBuiltinServer": false,
+          "mainBundleIsRemote": false,
+          "mainBundleCompressionType": "merge_dep",
+          "useSplashScreen": true,
+          "packAutoAtlas": true,
+          "startScene": "2ab77759-4e49-422d-bb2d-4bb1c9dcadcd",
+          "outputName": "web-desktop",
+          "scenes": [
+            {
+              "url": "db://assets/cosmos/cosmos.scene",
+              "uuid": "f0c8d4f3-2d5e-41c6-97fb-90317cd49e28",
+              "bundle": "db://assets/cosmos"
+            },
+            {
+              "url": "db://assets/preload/preload.scene",
+              "uuid": "2ab77759-4e49-422d-bb2d-4bb1c9dcadcd"
+            }
+          ],
+          "web-desktop": [],
+          "packages": {},
+          "__version__": "1.3.5",
+          "taskName": "web-desktop",
+          "server": "",
+          "startSceneAssetBundle": false,
+          "bundleConfigs": [],
+          "bundleCommonChunk": false,
+          "logDest": "project://temp/builder/log/web-desktop2023-7-11 14-23.log",
+          "overwriteProjectSettings": {
+            "includeModules": {
+              "physics": "inherit-project-setting",
+              "physics-2d": "inherit-project-setting",
+              "gfx-webgl2": "inherit-project-setting"
+            },
+            "macroConfig": {
+              "cleanupImageCache": "inherit-project-setting"
+            }
+          },
+          "nativeCodeBundleMode": "both",
+          "wasmCompressionMode": false
+        },
+        "time": "2024-10-24 11:06:13",
+        "dirty": false
+      },
+      "1689660646241": {
+        "type": "build",
+        "id": "1689660646241",
+        "progress": 1,
+        "state": "success",
+        "stage": "build",
+        "message": "2023-7-18 14:11:00 build success in 14694 ms!",
+        "detailMessage": "",
+        "options": {
+          "name": "cocosmos",
+          "platform": "wechatgame",
+          "buildPath": "project://build",
+          "debug": false,
+          "md5Cache": false,
+          "skipCompressTexture": false,
+          "sourceMaps": false,
+          "polyfills": {
+            "asyncFunctions": false
+          },
+          "experimentalEraseModules": false,
+          "useBuiltinServer": false,
+          "mainBundleIsRemote": false,
+          "mainBundleCompressionType": "merge_dep",
+          "useSplashScreen": true,
+          "packAutoAtlas": true,
+          "startScene": "f0c8d4f3-2d5e-41c6-97fb-90317cd49e28",
+          "outputName": "wechatgame",
+          "scenes": [
+            {
+              "url": "db://assets/cosmos/cosmos.scene",
+              "uuid": "f0c8d4f3-2d5e-41c6-97fb-90317cd49e28",
+              "inBundle": false
+            }
+          ],
+          "web-mobile": [],
+          "packages": {},
+          "__version__": "1.3.5",
+          "wechatgame": [],
+          "overwriteProjectSettings": {
+            "includeModules": {
+              "physics": "physics-ammo",
+              "physics-2d": "inherit-project-setting",
+              "gfx-webgl2": "off"
+            }
+          },
+          "nativeCodeBundleMode": "wasm"
+        },
+        "time": "2023-7-18 14:10",
+        "dirty": false
+      },
+      "1698757133460": {
+        "type": "build",
+        "id": "1698757133460",
+        "progress": 1,
+        "state": "success",
+        "stage": "build",
+        "message": "2024-11-11 20:20:17 build success in 44 s!",
+        "detailMessage": "builder:build-project-total (43923ms)\r",
+        "options": {
+          "name": "Cocosmos | 掌上宇宙",
+          "server": "",
+          "platform": "web-mobile",
+          "buildPath": "project://build",
+          "debug": true,
+          "md5Cache": false,
+          "skipCompressTexture": true,
+          "sourceMaps": false,
+          "polyfills": {
+            "asyncFunctions": true
+          },
+          "experimentalEraseModules": true,
+          "startSceneAssetBundle": false,
+          "bundleConfigs": [],
+          "useBuiltinServer": false,
+          "mainBundleIsRemote": false,
+          "mainBundleCompressionType": "merge_all_json",
+          "useSplashScreen": true,
+          "bundleCommonChunk": false,
+          "packAutoAtlas": true,
+          "startScene": "2ab77759-4e49-422d-bb2d-4bb1c9dcadcd",
+          "outputName": "web-mobile",
+          "taskName": "web-mobile",
+          "scenes": [
+            {
+              "url": "db://assets/cosmos/cosmos.scene",
+              "uuid": "f0c8d4f3-2d5e-41c6-97fb-90317cd49e28",
+              "bundle": "db://assets/cosmos"
+            },
+            {
+              "url": "db://assets/preload/preload.scene",
+              "uuid": "2ab77759-4e49-422d-bb2d-4bb1c9dcadcd"
+            }
+          ],
+          "packages": {},
+          "__version__": "1.3.7",
+          "buildMode": "normal",
+          "logDest": "project://temp/builder/log/web-mobile2023-10-31 20-58.log",
+          "overwriteProjectSettings": {
+            "includeModules": {
+              "physics": "inherit-project-setting",
+              "physics-2d": "inherit-project-setting",
+              "gfx-webgl2": "inherit-project-setting"
+            },
+            "macroConfig": {
+              "cleanupImageCache": "inherit-project-setting"
+            }
+          },
+          "nativeCodeBundleMode": "both",
+          "wasmCompressionMode": false
+        },
+        "time": "2024-11-11 20:19:33",
+        "dirty": false
+      },
+      "1730886228211": {
+        "type": "build",
+        "id": "1730886228211",
+        "progress": 1,
+        "state": "success",
+        "stage": "build",
+        "message": "2024-12-27 23:14:43 build success in 52 s!",
+        "detailMessage": "builder:build-project-total (51863ms)\r",
+        "options": {
+          "name": "cocosmos",
+          "server": "",
+          "platform": "openharmony",
+          "buildPath": "project://build",
+          "debug": false,
+          "md5Cache": false,
+          "skipCompressTexture": false,
+          "sourceMaps": false,
+          "overwriteProjectSettings": {
+            "macroConfig": {
+              "cleanupImageCache": "inherit-project-setting"
+            },
+            "includeModules": {
+              "physics": "inherit-project-setting",
+              "physics-2d": "inherit-project-setting",
+              "gfx-webgl2": "off"
+            }
+          },
+          "nativeCodeBundleMode": "asmjs",
+          "polyfills": {
+            "asyncFunctions": false
+          },
+          "experimentalEraseModules": false,
+          "startSceneAssetBundle": false,
+          "bundleConfigs": [],
+          "useBuiltinServer": false,
+          "mainBundleIsRemote": false,
+          "mainBundleCompressionType": "merge_dep",
+          "useSplashScreen": true,
+          "bundleCommonChunk": false,
+          "packAutoAtlas": true,
+          "startScene": "2ab77759-4e49-422d-bb2d-4bb1c9dcadcd",
+          "outputName": "openharmony",
+          "taskName": "openharmony",
+          "scenes": [
+            {
+              "url": "db://assets/cosmos/cosmos.scene",
+              "uuid": "f0c8d4f3-2d5e-41c6-97fb-90317cd49e28",
+              "bundle": "db://assets/cosmos"
+            },
+            {
+              "url": "db://assets/preload/preload.scene",
+              "uuid": "2ab77759-4e49-422d-bb2d-4bb1c9dcadcd"
+            }
+          ],
+          "wasmCompressionMode": false,
+          "packages": {},
+          "__version__": "1.3.8",
+          "logDest": "project://temp/builder/log/openharmony2024-11-6 17-43.log"
+        },
+        "time": "2024-12-27 23:13:51",
+        "dirty": false
+      }
+    }
+  },
+  "common": {
+    "buildPath": "project://build",
+    "outputName": "android",
+    "mainBundleCompressionType": "merge_dep",
+    "platform": "android",
+    "name": "cocosmos",
+    "scenes": [
+      {
+        "url": "db://assets/cosmos/cosmos.scene",
+        "uuid": "f0c8d4f3-2d5e-41c6-97fb-90317cd49e28",
+        "bundle": "db://assets/cosmos"
+      },
+      {
+        "url": "db://assets/preload/preload.scene",
+        "uuid": "2ab77759-4e49-422d-bb2d-4bb1c9dcadcd"
+      }
+    ],
+    "startScene": "2ab77759-4e49-422d-bb2d-4bb1c9dcadcd",
+    "debug": false,
+    "polyfills": {
+      "asyncFunctions": true
+    },
+    "skipCompressTexture": false,
+    "experimentalEraseModules": true,
+    "sourceMaps": true,
+    "server": "",
+    "md5Cache": false,
+    "startSceneAssetBundle": false,
+    "bundleConfigs": [],
+    "useBuiltinServer": false,
+    "mainBundleIsRemote": false,
+    "useSplashScreen": true,
+    "bundleCommonChunk": false,
+    "packAutoAtlas": true,
+    "taskName": "web-mobile-test"
+  }
+}

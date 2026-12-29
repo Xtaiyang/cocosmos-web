@@ -1,0 +1,79 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "dbdbb7b3-2f2f-419c-86cb-cc0a87ebfd53",
+  "files": [],
+  "subMetas": {
+    "9f47a": {
+      "importer": "gltf-mesh",
+      "uuid": "dbdbb7b3-2f2f-419c-86cb-cc0a87ebfd53@9f47a",
+      "displayName": "",
+      "id": "9f47a",
+      "name": "vortex.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 5842
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "478d8": {
+      "importer": "gltf-scene",
+      "uuid": "dbdbb7b3-2f2f-419c-86cb-cc0a87ebfd53@478d8",
+      "displayName": "",
+      "id": "478d8",
+      "name": "vortex.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "dbdbb7b3-2f2f-419c-86cb-cc0a87ebfd53@9f47a"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [],
+      "scenes": [
+        "dbdbb7b3-2f2f-419c-86cb-cc0a87ebfd53@478d8"
+      ]
+    },
+    "promoteSingleRootNode": true
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "__type__": "cc.Material",
+  "_name": "",
+  "_objFlags": 0,
+  "__editorExtras__": {},
+  "_native": "",
+  "_effectAsset": {
+    "__uuid__": "0eb6fa6f-c58a-48bc-93d4-eee71995f9f5",
+    "__expectedType__": "cc.EffectAsset"
+  },
+  "_techIdx": 0,
+  "_defines": [
+    {
+      "USE_DIRECTIONAL": true,
+      "USE_SPOTS_NOISE": true,
+      "USE_SCALE_ATTENUATE": true,
+      "USE_DIST_ATTENUATE": true
+    }
+  ],
+  "_states": [
+    {
+      "rasterizerState": {},
+      "depthStencilState": {},
+      "blendState": {
+        "targets": [
+          {}
+        ]
+      }
+    }
+  ],
+  "_props": [
+    {
+      "cloudColor": {
+        "__type__": "cc.Color",
+        "r": 127,
+        "g": 127,
+        "b": 255,
+        "a": 191
+      },
+      "direction": {
+        "__type__": "cc.Vec3",
+        "x": -0.407,
+        "y": 0.86,
+        "z": 0.305
+      },
+      "dirStrength": 0.85,
+      "spotScale": {
+        "__type__": "cc.Vec2",
+        "x": 0,
+        "y": 50
+      },
+      "spotSpeed": {
+        "__type__": "cc.Vec2",
+        "x": 0,
+        "y": -0.05
+      },
+      "spotStrength": 0.23,
+      "distAtte": {
+        "__type__": "cc.Vec4",
+        "x": 0,
+        "y": 0.2,
+        "z": 80,
+        "w": 100
+      },
+      "scaleAtte": {
+        "__type__": "cc.Vec4",
+        "x": 0.02,
+        "y": 0.2,
+        "z": 1.5,
+        "w": 3
+      }
+    }
+  ]
+}

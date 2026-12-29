@@ -1,0 +1,150 @@
+/**
+ * @shader 卷吸盘状着色器
+ * @author DuskyHuang 圣子
+*/
+
+CCEffect %{
+  techniques:
+  - name: opaque
+    passes:
+    - vert: disk-vs:vert
+      frag: disk-fs:frag
+      properties:
+        mainTexture:    { value: white , editor: { displayName: Disk Texture } }        
+        swingTexture:   { value: white , editor: { displayName: Swing Texture, parent: USE_VERTEX_SWING } }
+        swingSpeed:     { value: 0.1, target: args2.x, editor: { slide: true, range: [0, 1, 0.01], parent: USE_VERTEX_SWING } }
+        swingStrength:  { value: 0.1, target: args2.y, editor: { slide: true, range: [0, 1, 0.01], parent: USE_VERTEX_SWING } }
+        startColor:     { value: [1, 1, 1, 1], editor: { type: color, displayName: Disk Start Color } }
+        fadeColor:      { value: [1, 1, 1, 1], editor: { type: color, displayName: Disk Fade Color } }
+        attenuation:    { value: [0, 0.15, 0.5, 1], editor: { displayName: Disk Attenuation } }
+        flowSpeed:      { value: 0.5, target: args0.x, editor: { slide: true, range: [0, 1, 0.01], parent: USE_FLOW }}
+        normFade:       { value: 0.5, target: args0.y, editor: { slide: true, range: [0, 1, 0.01], parent: USE_NORM_FADE }}
+        fade:           { value: [0.0, 0.1], target: args0.zw, editor: { parent: USE_VIEW_FADE } }
+        colorFactor:    { value: 1.0, target: args1.x, editor: { slide: true, range: [0,3,0.01] } }
+        contrFactor:    { value: 0.5, target: args1.y, editor: { slide: true, range: [0,1,0.01] } }
+        densityTangent: { value: 1.0, target: args1.z, editor: { slide: true, range: [0.1,10,0.1] } }
+        densityRadical: { value: 1.0, target: args1.w, editor: { slide: true, range: [0.1,10,0.1] } }
+      depthStencilState:
+        depthTest: false
+        depthWrite: false
+      rasterizerState:
+        cullMode: none
+      blendState:
+        targets:
+        - blend: true
+          blendSrc: src_color
+          blendDst: one
+          blendSrcAlpha: src_color
+          blendDstAlpha: one
+}%
+
+CCProgram disk-vs %{
+    precision highp float;
+    #include <legacy/input-standard>
+    #include <builtin/uniforms/cc-global>
+    #include <legacy/local-batch>
+    #include <legacy/input-standard>
+    #include <common/math/transform>
+
+    uniform sampler2D swingTexture;
+    uniform VertUniforms {
+        vec2 args2;
+    };
+
+    in vec4 a_color;
+
+    out vec3 v_position;
+    out vec3 v_normal;
+    out vec3 v_tangent;
+    out vec3 v_bitangent;
+    out vec2 v_uv;
+    out vec4 v_color;
+    out float v_daz;
+
+    vec4 vert () {
+    StandardVertInput In;
+    CCVertInput(In);
+
+    mat4 matWorld, matWorldIT;
+    CCGetWorldMatrixFull(matWorld, matWorldIT);
+    
+    #if USE_VERTEX_SWING
+        In.position.xyz += (texture(swingTexture, a_texCoord + vec2(cc_time.x * args2.x * 0.1)).rgb - vec3(.5)) * args2.y;
+    #endif
+
+    vec4 pos = matWorld * In.position;
+
+    v_position = pos.xyz;
+    v_normal = normalize((matWorldIT * vec4(In.normal, 0.0)).xyz);
+    v_tangent = normalize((matWorld * vec4(In.tangent.xyz, 0.0)).xyz);
+    v_bitangent = cross(v_normal, v_tangent) * In.tangent.w;
+
+    v_uv = a_texCoord;
+    v_color = a_color;
+    return cc_matProj * cc_matView * pos;
+    }
+}%
+
+
+
+CCProgram disk-fs %{
+  precision highp float;
+  #include <legacy/output>
+  #include <common/utils>
+  #include <common/math/transform>
+  #define PI 3.14159
+
+  in vec2 v_uv;
+  in vec3 v_position;
+  in vec3 v_normal;
+  in float v_daz;
+
+  uniform sampler2D mainTexture;
+
+  uniform Constant {
+    vec4 startColor;
+    vec4 fadeColor;
+    vec4 attenuation;
+    vec4 args0;
+    vec4 args1;
+  };
+
+  vec4 frag () {
+
+    float flowSpeed = args0.x;
+    vec2 fade = args0.zw;
+    float colorFactor = args1.x * mix(0.8, 1.6, args1.y);
+    
+    vec2 uv = v_uv;
+    vec2 pos = v_uv - vec2(.5);
+    float r = length(pos) * 2.;
+
+    #if USE_FLOW
+        float flow = flowSpeed * cc_time.x * 0.1;
+        flow *= flow;
+        uv.y += flow * sign(pos.y);
+        uv.x += flow * sign(pos.x);
+    #endif
+
+    vec4 f = fbm(mainTexture, uv * args1.zw);
+    float contrFactor = args1.y;
+    f = mix(vec4(1.), gain(f,2.0), contrFactor);
+
+    vec4 color = mix(startColor * startColor.a, fadeColor * fadeColor.a, r) * f;
+    attenuate(r, attenuation, color);
+    color *= colorFactor;
+    
+    vec3 view = cc_cameraPos.xyz;
+    vec3 viewDir = v_position - view.xyz;
+    // 启用随视野距离渐隐
+    #if USE_VIEW_FADE
+        attenuate(length(viewDir), fade, color);
+    #endif
+    #if USE_NORM_FADE
+        float degree = 1.-args0.y;
+        float VN = abs(dot(normalize(viewDir),v_normal));
+        color *= mix(degree,1., VN);
+    #endif
+    return color;
+  }
+}%

@@ -1,0 +1,79 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "ce003045-a807-4450-84a9-e4b0b90d16bb",
+  "files": [],
+  "subMetas": {
+    "3e2fe": {
+      "importer": "gltf-mesh",
+      "uuid": "ce003045-a807-4450-84a9-e4b0b90d16bb@3e2fe",
+      "displayName": "",
+      "id": "3e2fe",
+      "name": "acc-disk.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 1905
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "8697e": {
+      "importer": "gltf-scene",
+      "uuid": "ce003045-a807-4450-84a9-e4b0b90d16bb@8697e",
+      "displayName": "",
+      "id": "8697e",
+      "name": "accretion-disk-half.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "ce003045-a807-4450-84a9-e4b0b90d16bb@3e2fe"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [],
+      "scenes": [
+        "ce003045-a807-4450-84a9-e4b0b90d16bb@8697e"
+      ]
+    },
+    "promoteSingleRootNode": true
+  }
+}

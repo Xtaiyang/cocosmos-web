@@ -1,0 +1,30 @@
+{
+  "ver": "1.7.0",
+  "importer": "effect",
+  "imported": true,
+  "uuid": "2fc362c0-cd7a-4e9c-8b58-1483d3c77022",
+  "files": [
+    ".json"
+  ],
+  "subMetas": {},
+  "userData": {
+    "combinations": [
+      {
+        "USE_FRAGPOS_AS_LITDIR": [
+          true,
+          false
+        ],
+        "USE_BACK_EMISSIVE": [
+          false,
+          true
+        ],
+        "USE_NORMAL_MAP": [
+          false,
+          true
+        ]
+      },
+      {},
+      {}
+    ]
+  }
+}

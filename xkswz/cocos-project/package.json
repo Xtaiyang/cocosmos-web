@@ -1,0 +1,11 @@
+{
+  "name": "cocosmos",
+  "uuid": "6e0bc099-865b-40e7-82f7-278e6024c3fb",
+  "creator": {
+    "version": "3.8.3-oh"
+  },
+  "dependencies": {
+    "@dusky/ts-common": "^1.1.0",
+    "default-passive-events": "^2.0.0"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "__type__": "cc.Material",
+  "_name": "",
+  "_objFlags": 0,
+  "__editorExtras__": {},
+  "_native": "",
+  "_effectAsset": {
+    "__uuid__": "6de3f3c2-d6d8-4d58-b8b8-6e6d8dff6eb2",
+    "__expectedType__": "cc.EffectAsset"
+  },
+  "_techIdx": 0,
+  "_defines": [
+    {
+      "USE_OPEN": true,
+      "USE_FLOAT": true
+    }
+  ],
+  "_states": [
+    {
+      "rasterizerState": {},
+      "depthStencilState": {},
+      "blendState": {
+        "targets": [
+          {}
+        ]
+      }
+    }
+  ],
+  "_props": [
+    {
+      "noiseTexture": {
+        "__uuid__": "8f35a24e-95f5-493b-970d-8efa9e6d0359@6c48a",
+        "__expectedType__": "cc.Texture2D"
+      },
+      "density": 48,
+      "speed": -0.01,
+      "noise": 0.2,
+      "floatSpeed": 0.3,
+      "floatWidth": 0.3,
+      "floatStrength": 0.3,
+      "floatDirection": 1
+    }
+  ]
+}

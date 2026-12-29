@@ -1,0 +1,35 @@
+{
+  "ver": "1.7.1",
+  "importer": "effect",
+  "imported": true,
+  "uuid": "95ef877b-9f85-433c-b046-4ef757610d96",
+  "files": [
+    ".json"
+  ],
+  "subMetas": {},
+  "userData": {
+    "combinations": [
+      {
+        "USE_INSTANCING": [
+          true
+        ],
+        "USE_RIM_LIKE": [
+          true
+        ],
+        "USE_DIST_ATTENUATE": [
+          true
+        ],
+        "USE_SPOTS_NOISE": [
+          true
+        ],
+        "USE_SOLAR_LIGHT": [
+          true
+        ],
+        "USE_NEAR_ATTENUATE": [
+          true,
+          false
+        ]
+      }
+    ]
+  }
+}

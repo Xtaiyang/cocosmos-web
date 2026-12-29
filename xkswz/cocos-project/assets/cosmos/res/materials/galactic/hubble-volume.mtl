@@ -1,0 +1,68 @@
+{
+  "__type__": "cc.Material",
+  "_name": "",
+  "_objFlags": 0,
+  "__editorExtras__": {},
+  "_native": "",
+  "_effectAsset": {
+    "__uuid__": "0eb6fa6f-c58a-48bc-93d4-eee71995f9f5",
+    "__expectedType__": "cc.EffectAsset"
+  },
+  "_techIdx": 0,
+  "_defines": [
+    {
+      "USE_RIM_LIKE": true,
+      "USE_SPOTS_NOISE": true
+    }
+  ],
+  "_states": [
+    {
+      "rasterizerState": {
+        "cullMode": 1
+      },
+      "depthStencilState": {},
+      "blendState": {
+        "targets": [
+          {}
+        ]
+      }
+    }
+  ],
+  "_props": [
+    {
+      "sharpness": 1.5,
+      "cloudColor": {
+        "__type__": "cc.Color",
+        "r": 127,
+        "g": 127,
+        "b": 255,
+        "a": 255
+      },
+      "spotScale": {
+        "__type__": "cc.Vec2",
+        "x": 50,
+        "y": 50
+      },
+      "spotSpeed": {
+        "__type__": "cc.Vec2",
+        "x": 0.03,
+        "y": 0.006
+      },
+      "spotStrength": 0.2,
+      "distAtte": {
+        "__type__": "cc.Vec4",
+        "x": 0,
+        "y": 0.8,
+        "z": 50,
+        "w": 10
+      },
+      "scaleAtte": {
+        "__type__": "cc.Vec4",
+        "x": 0,
+        "y": 0.1,
+        "z": 1,
+        "w": 10
+      }
+    }
+  ]
+}

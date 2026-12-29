@@ -1,0 +1,170 @@
+precision highp float;
+#include <builtin/uniforms/cc-global>
+#define TAN1_3 1.732
+
+// 获取本地坐标
+vec3 GetLocal(in mat4 matWorld){ 
+    vec4 pos = matWorld * vec4(vec3(0.), 1.);    
+    vec3 mag = vec3(matWorld[0][0], matWorld[1][1], matWorld[2][2]);
+    return pos.xyz / mag;
+}
+
+// 获取坐标种子
+vec2 GetPositionSeed(in vec3 pos){ 
+    vec2 seeds = vec2(pos.x + pos.y, pos.y * 1.33 + pos.z);
+    // seeds = mod(seeds, 233280.);
+    seeds = mod(seeds, 233.280);
+    // seeds *= 9301.;
+    seeds += 49297.;
+    return floor(seeds + vec2(13.0, 23.0));
+}
+
+// 获取坐标色彩
+vec3 GetPositionTint(in vec3 pos, in float strength){ 
+    float r = mix(1.,strength,step(0.5, fract(pos.x * 541.0)));
+    float g = mix(1.,strength,step(0.5, fract(pos.y * 557.0)));
+    float b = mix(1.,strength,step(0.5, fract(pos.z * 653.0)));     
+    return vec3(r,g,b);
+}
+
+float random(in float x) {
+    float y = fract(sin(x) * 100000.0);
+    return y;
+}
+
+float random(in vec2 st) {
+    return fract(sin(dot(st.xy, vec2(12.9898,78.233))) * 43758.5453123);
+}
+
+vec2 hash(vec2 p ) // replace this by something better
+{
+	p = vec2( dot(p,vec2(127.1,311.7)), dot(p,vec2(269.5,183.3)) );
+	return -1.0 + 2.0*fract(sin(p)*43758.5453123);
+}
+
+float noise( in vec2 p )
+{
+    const float K1 = 0.366025404; // (sqrt(3)-1)/2;
+    const float K2 = 0.211324865; // (3-sqrt(3))/6;
+
+	vec2  i = floor( p + (p.x+p.y)*K1 );
+    vec2  a = p - i + (i.x+i.y)*K2;
+    float m = step(a.y,a.x); 
+    vec2  o = vec2(m,1.0-m);
+    vec2  b = a - o + K2;
+	vec2  c = a - 1.0 + 2.0*K2;
+    vec3  h = max( 0.5-vec3(dot(a,a), dot(b,b), dot(c,c) ), 0.0 );
+	vec3  n = h*h*h*h*vec3( dot(a,hash(i+0.0)), dot(b,hash(i+o)), dot(c,hash(i+1.0)));
+    return dot( n, vec3(70.0) );
+}
+
+vec2 random2(vec2 st){
+    st = vec2( dot(st,vec2(127.1,311.7)),
+              dot(st,vec2(269.5,183.3)) );
+    return -1.0 + 2.0*fract(sin(st)*43758.5453123);
+}
+
+float noiseGradient(in vec2 st) {
+    vec2 i = floor(st);
+    vec2 f = fract(st);
+    vec2 u = f*f*(3.0-2.0*f);
+    return mix( mix( dot( random2(i + vec2(0.0,0.0) ), f - vec2(0.0,0.0) ),
+                     dot( random2(i + vec2(1.0,0.0) ), f - vec2(1.0,0.0) ), u.x),
+                mix( dot( random2(i + vec2(0.0,1.0) ), f - vec2(0.0,1.0) ),
+                     dot( random2(i + vec2(1.0,1.0) ), f - vec2(1.0,1.0) ), u.x), u.y);
+}
+
+float noiseSimplex( in vec2 p ){
+    const float K1 = 0.366025404; // (sqrt(3)-1)/2;
+    const float K2 = 0.211324865; // (3-sqrt(3))/6;
+    vec2  i = floor( p + (p.x+p.y)*K1 );
+    vec2  a = p - i + (i.x+i.y)*K2;
+    float m = step(a.y,a.x); 
+    vec2  o = vec2(m,1.0-m);
+    vec2  b = a - o + K2;
+    vec2  c = a - 1.0 + 2.0*K2;
+    vec3  h = max( 0.5-vec3(dot(a,a), dot(b,b), dot(c,c) ), 0.0 );
+    vec3  n = h*h*h*h*vec3( dot(a,hash(i+0.0)), dot(b,hash(i+o)), dot(c,hash(i+1.0)));
+    return dot( n, vec3(70.0) );
+}
+
+// 双面拼接纹理
+vec4 dupTexture(in vec2 uv, in sampler2D tex0, in sampler2D tex1) {
+    vec4 res0 = texture(tex0, vec2(uv.x * 2.0, uv.y));
+    vec4 res1 = texture(tex1, vec2(uv.x * 2.0 - 1.0, uv.y));
+    return mix(res0, res1, step(0.5, uv.x));
+}
+
+// 范围渐显
+void attenuate(in float compare, in vec4 attenuation, inout vec3 color){
+   color.rgb *= smoothstep(attenuation.x, attenuation.y, compare) * smoothstep(attenuation.w, attenuation.z, compare);
+}
+
+void attenuate(in float compare, in vec2 attenuation, inout vec3 color){
+   color.rgb *= smoothstep(attenuation.x, attenuation.y, compare);
+}
+
+void attenuate(in float compare, in vec4 attenuation, inout vec4 color){
+   color *= smoothstep(attenuation.x, attenuation.y, compare) * smoothstep(attenuation.w, attenuation.z, compare);
+}
+
+void attenuate(in float compare, in vec2 attenuation, inout vec4 color){
+   color *= smoothstep(attenuation.x, attenuation.y, compare);
+}
+
+// 根据世界矩阵自缩放
+void scalize(inout float size, in mat4 matWorld){
+    size *= (matWorld[0][0] + matWorld[1][1] + matWorld[2][2]) / 3.0;
+}
+
+// 根据世界缩小自缩大 WGSL: 'from' is a reserved keyword
+void magnify(inout float size, in float dist, in float fromWhere, in float maximum){
+    float ratio = smoothstep(1e-6, fromWhere, dist);
+    size *= mix(maximum, 1.0, ratio * ratio);
+}
+
+// 激化映射函数
+float gain(float x, float k){
+    float a = 0.5*pow(2.0*((x<0.5)?x:1.0-x), k);
+    return (x<0.5)?a:1.0-a;
+}
+
+// 激化映射函数
+vec3 gain(vec3 x, float k){
+    return vec3(gain(x.r,k), gain(x.g,k), gain(x.b,k));
+}
+
+// 激化映射函数
+vec4 gain(vec4 x, float k){
+    return vec4(gain(x.r,k), gain(x.g,k), gain(x.b,k), gain(x.a,k));
+}
+
+
+// 三通道UV流动噪音
+float uvRGBNoise(in vec2 uv, in sampler2D noiseMap, in float scale, in float speed){
+    vec2 st = uv / scale;
+    float time = cc_time.x * speed;
+    float r = texture(noiseMap, st * 1.7 + time * vec2(1., TAN1_3)).r;
+    float g = texture(noiseMap, st * 2.3 + time * vec2(-1., TAN1_3)).g;
+    float b = texture(noiseMap, st * 3.5 + time * vec2(0., -2.)).b;
+    return gain((r+g+b), 4.0);
+}
+
+// 灰度UV流动噪音
+float uvGreyNoise(in vec2 uv, in sampler2D noiseMap, in float scale, in float speed){
+    vec2 st = uv / scale;
+    float time = cc_time.x * speed;
+    float a = texture(noiseMap, st * 2.1 + time * vec2(1., TAN1_3)).x;
+    float b = texture(noiseMap, st * 3.2 + time * vec2(TAN1_3, -1.)).x;
+    return (a + b) /2.;
+}
+
+vec4 fbm(in sampler2D tex, in vec2 uv){
+    vec2 _uv = uv;
+    mat2 rotm = mat2(1.6, 1.2, -1.2, 1.6);
+    vec4 f = 0.5000 * texture(tex, _uv); _uv = rotm * _uv;
+    f += 0.2500 * texture(tex, _uv); _uv = rotm * _uv;
+    f += 0.1250 * texture(tex, _uv); _uv = rotm * _uv;
+    f += 0.0625 * texture(tex, _uv);
+	return f;
+}

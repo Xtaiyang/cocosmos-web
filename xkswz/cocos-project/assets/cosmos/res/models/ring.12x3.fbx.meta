@@ -1,0 +1,79 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "d461397c-ec07-4c24-a54c-bb82f93895f4",
+  "files": [],
+  "subMetas": {
+    "27040": {
+      "importer": "gltf-scene",
+      "uuid": "d461397c-ec07-4c24-a54c-bb82f93895f4@27040",
+      "displayName": "",
+      "id": "27040",
+      "name": "ring.12x3.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "cb762": {
+      "importer": "gltf-mesh",
+      "uuid": "d461397c-ec07-4c24-a54c-bb82f93895f4@cb762",
+      "displayName": "",
+      "id": "cb762",
+      "name": "ring.12x3.mesh.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 48
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "d461397c-ec07-4c24-a54c-bb82f93895f4@cb762"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [],
+      "scenes": [
+        "d461397c-ec07-4c24-a54c-bb82f93895f4@27040"
+      ]
+    },
+    "promoteSingleRootNode": true
+  }
+}
