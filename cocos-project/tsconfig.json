@@ -1,0 +1,50 @@
+{
+    /* Web port: use published Cocos types instead of Creator's generated temp directory. */
+    "files": ["assets/cosmos/scripts/defines/math.d.ts"],
+    "include": ["assets/**/*.ts"],
+    "compilerOptions": {
+        "target": "ES2020",
+        "module": "ESNext",
+        "moduleResolution": "node",
+        "types": ["@cocos/creator-types/engine"],
+        "noEmit": true,
+        "experimentalDecorators": true,
+        "strict": false,
+        "lib": [
+            "DOM",
+            "ES2020"
+        ],
+        "paths": {
+            "cc/env": ["./web-env.ts"],
+            "cfw": [
+                "./assets/cfw"
+            ],
+            "const": [
+                "./assets/cosmos/scripts/misc/const.ts"
+            ],
+            "notifications": [
+                "./assets/cosmos/scripts/misc/notifications.ts"
+            ],
+            "algorithms": [
+                "./assets/cosmos/scripts/misc/algorithms.ts"
+            ],
+            "helpers": [
+                "./assets/cosmos/scripts/misc/helpers.ts"
+            ],
+            "proxies": [
+                "./assets/cosmos/scripts/proxies"
+            ],
+            "prefabs": [
+                "./assets/cosmos/res/prefabs"
+            ],
+            "stories": [
+                "./assets/stories"
+            ],
+        },
+        "strictNullChecks": false,
+        "noImplicitAny": false,
+        "isolatedModules": false,
+        "allowSyntheticDefaultImports": true,
+        "skipLibCheck": true
+    }
+}

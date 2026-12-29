@@ -1,0 +1,66 @@
+/**
+ * @shader 无光照小行星带着色器
+ * @author DuskyHuang 圣子
+*/
+
+CCEffect %{
+  techniques:
+  - name: opaque
+    passes:
+    - vert: general-vs:vert # cocos builtin header
+      frag: belts-fs:frag
+      properties:
+        mainColor:      { value: [1, 1, 1, 1], editor: { type: color } }
+        beltColor:      { value: [1, 1, 1, 1], editor: { type: color } }
+        distAtte:       { value: [0, 0.5, 50, 100] , editor: { displayName: Distance Attenuation, parent: USE_DISTANCE_ATTENUATE } }
+        mainRange:      { value: [0.0324, 0.0545], target: ranges.xy, editor: { displayName: Main Belt Range (From-To) } }
+        kuiperRange:    { value: [0.4488, 0.8228], target: ranges.zw, editor: { displayName: Kuiper Belt Range (From-To) } }
+      depthStencilState:
+        depthTest: false
+        depthWrite: false
+      rasterizerState:
+        cullMode: none
+      blendState:
+        targets:
+        - blend: true
+          blendSrc: src_color
+          blendDst: one
+          blendSrcAlpha: src_color
+          blendDstAlpha: one
+}%
+
+CCProgram belts-fs %{
+
+  precision highp float;
+  #include <builtin/uniforms/cc-global>
+  #include <geo-renders/draw-functions>
+  #include <common/utils>
+
+  in vec2 v_uv;
+  in vec3 v_position;
+
+  uniform sampler2D mainTexture;
+  uniform Constant {
+    vec4 mainColor;
+    vec4 beltColor;
+    vec4 ranges;
+    vec4 distAtte;
+  };
+  
+  vec4 frag () {
+    
+    vec4 color = mainColor * texture(mainTexture, v_uv);
+
+    float radius = length(v_uv - vec2(.5)) * 2.0;
+    vec4 belts = ranges;
+    color.rgb += addBelt(radius, belts.x, belts.y, beltColor);
+    color.rgb += addBelt(radius, belts.z, belts.w, beltColor);
+
+    // 启用随视野距离渐隐
+    #if USE_DISTANCE_ATTENUATE
+        attenuate(length(v_position.xyz - cc_cameraPos.xyz), distAtte, color.rgb);
+    #endif
+
+    return color;
+  }
+}%

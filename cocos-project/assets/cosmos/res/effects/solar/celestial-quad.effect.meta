@@ -1,0 +1,29 @@
+{
+  "ver": "1.7.1",
+  "importer": "effect",
+  "imported": true,
+  "uuid": "8c98ef1c-ddd0-42ae-841e-fb45304e7e56",
+  "files": [
+    ".json"
+  ],
+  "subMetas": {},
+  "userData": {
+    "combinations": [
+      {
+        "USE_INSTANCING": [
+          true
+        ],
+        "USE_ATMOSPHERE_SCATTER": [
+          true
+        ],
+        "USE_NODE_WOLRD_SCALE": [
+          true
+        ],
+        "PASS_INSTANCE_UV": [
+          false,
+          true
+        ]
+      }
+    ]
+  }
+}

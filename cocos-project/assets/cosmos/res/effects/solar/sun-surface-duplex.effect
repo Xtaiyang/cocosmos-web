@@ -1,0 +1,157 @@
+/**
+ * @shader 太阳表面着色器
+ * @author DuskyHuang 圣子
+*/
+
+CCEffect %{
+  techniques:
+  - name: opaque
+    passes:
+    - vert: sun-surface-vs:vert
+      frag: sun-surface-fs:frag
+      properties:
+        mainTexture0:   { value: grey }
+        mainTexture1:   { value: grey }
+        tilingOffset:   { value: [1, 1, 0, 0] }
+        mainColor:      { value: [1, 1, 1, 1], linear: true, editor: { type: color } }
+        rimLightColor:  { value: [1.0, 1.0, 1.0, 1.0], target: rimColor, editor: { displayName: Rim Color, type: color } }
+        colorScale:     { value: [1, 1, 1], target: colorScaleAndCutoff.xyz }
+        alphaThreshold: { value: 0.5, target: colorScaleAndCutoff.w, editor: { parent: USE_ALPHA_TEST } }
+        noiseMap:       { value: grey, editor: { displayName: Noise Map }, parent: USE_NOISE_MAP }
+        noiseScale:     { value: 0.5, target: args.x, editor: { slide: true, range: [0, 1.0], step: 0.01, displayName: Noise Scale }, parent: USE_NOISE_MAP }
+        noiseSpeed:     { value: 0.2, target: args.y, editor: { slide: true, range: [0, 1.0], step: 0.01, displayName: Noise Speed }, parent: USE_NOISE_MAP }    
+        noiseStrongth:  { value: 0.2, target: args.z, editor: { slide: true, range: [0, 1.0], step: 0.01, displayName: Noise Strongth }, parent: USE_NOISE_MAP }    
+        RevolveSpeed:   { value: 0.5, target: args.w, editor: { slide: true, range: [0, 1.0], step: 0.01, displayName: Revolve Speed }}    
+        color:          { target: mainColor, linear: true, editor: { visible: false } } # backward compability
+      migrations: &migs
+        properties:
+          mainColor:    { formerlySerializedAs: color }
+}%
+
+CCProgram sun-surface-vs %{
+  precision highp float;
+  #include <legacy/input-standard>
+  #include <builtin/uniforms/cc-global>
+  #include <legacy/local-batch>
+  #include <legacy/input-standard>
+  #include <legacy/shadow-map-vs>
+
+  #if USE_TEXTURE
+    uniform TexCoords {
+      vec4 tilingOffset;
+    };
+  #endif
+
+  out vec2 v_uv;
+  out vec3 v_position;
+  out vec3 v_normal;
+
+  vec4 vert () {
+
+    StandardVertInput In;
+    CCVertInput(In);
+
+    mat4 matWorld, matWorldIT;
+    CCGetWorldMatrixFull(matWorld, matWorldIT);
+
+    vec4 pos = matWorld * In.position;
+
+    v_uv = a_texCoord * tilingOffset.xy + tilingOffset.zw;
+    v_position = pos.xyz;
+    v_normal = normalize((matWorldIT * vec4(In.normal, 0.0)).xyz);
+
+    return cc_matProj * (cc_matView * matWorld) * In.position;
+  }
+}%
+
+CCProgram sun-surface-fs %{
+  precision highp float;
+  #include <legacy/output-standard>
+  #include <common/data/unpack>
+  #include <common/utils>
+
+  #if USE_ALPHA_TEST
+    #pragma define-meta ALPHA_TEST_CHANNEL options([a, r, g, b])
+  #endif
+  #if USE_FRESNEL
+    in vec3 v_position;
+    in vec3 v_normal;
+  #endif
+  
+  in vec2 v_uv;
+  #if USE_TEXTURE
+    uniform sampler2D mainTexture0;
+    uniform sampler2D mainTexture1;
+  #endif
+  #if USE_NOISE_MAP
+    uniform sampler2D noiseMap;
+  #endif
+
+  uniform Constant {
+    vec4 mainColor;
+    vec4 rimColor;
+    vec4 colorScaleAndCutoff;
+    vec4 args;
+  };
+
+
+  vec4 frag () {
+    vec4 color = mainColor;
+    color.rgb *= colorScaleAndCutoff.xyz;
+
+    #if USE_TEXTURE
+
+        /* @deprecated */
+        // WHEN USE WEBGL
+        // vec3 res =  dupTexture(v_uv, mainTexture0, mainTexture1).rgb;
+        // WHEN USE WEBGPU
+        // float s = v_uv.x > 1.0 ? fract(v_uv.x) : v_uv.x;
+        // vec2 st = vec2(s < 0.5 ? s * 2.0 : s * 2.0 - 1.0, v_uv.y);
+        // vec4 tex0 = texture(mainTexture0, st);
+        // vec4 tex1 = texture(mainTexture1, st);
+        // vec3 res = mix(tex0, tex1, step(0.5, s)).rgb;
+        
+        vec2 uv = v_uv;
+        #if USE_NOISE_MAP
+            float scale = args.x, speed = args.y, strong = args.z;
+            vec2 noise_uv = v_uv + vec2(cc_time.x * speed * 0.02);
+            vec4 noise = texture(noiseMap, noise_uv * scale * vec2(30.,15.));
+            uv.xy += noise.rg * strong * 0.05;
+        #endif
+
+        float rs = cc_time.x * args.w + 100.;
+        vec4 slow4 = dupTexture(uv + vec2(rs * 0.015, 0.), mainTexture0, mainTexture1);
+        vec3 slow = slow4.rgb;
+        vec4 fast4 = dupTexture(uv - vec2(rs * 0.02, 0.), mainTexture0, mainTexture1);
+        vec3 fast = fast4.rgb;
+        // vec3 slow = dupTexture(uv + vec2(rs * 0.015, 0.), mainTexture0, mainTexture1).rgb;
+        // vec3 fast = dupTexture(uv * vec2(2.,1.) - vec2(rs * 0.035, 0.), mainTexture0, mainTexture1).rgb;
+        color.rgb = mix(slow, fast, 0.4);
+        
+        // #if USE_NOISE_MAP
+        //     vec3 res = color.rgb;
+        //     float noise = uvGreyNoise(v_uv, noiseMap, args.x, args.y);
+        //     res = mix(res, vec3(1.0,0.0,0.0), noise * args.z);
+        // #endif
+        // color.rgb *= res;
+        
+        color.rgb = SRGBToLinear(color.rgb);
+    #endif
+
+    #if USE_FRESNEL
+        vec3 N = normalize(v_normal);
+        vec3 V = normalize(v_position - cc_cameraPos.xyz);
+        float fresnel = pow(dot(N, V) + 1.0, 3.0);
+        color.rgb +=  rimColor.rgb * rimColor.a * fresnel;
+    #endif
+
+    #if USE_ALPHA_TEST
+      if (color.ALPHA_TEST_CHANNEL < colorScaleAndCutoff.w) discard;
+    #endif
+
+    #if CC_USE_RGBE_OUTPUT
+      color = packRGBE(color.rgb);
+    #endif
+    return CCFragOutput(color);
+  }
+}%

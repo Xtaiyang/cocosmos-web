@@ -1,0 +1,108 @@
+/**
+ * @shader 星系盘着色器
+ * @author DuskyHuang 圣子
+ * @description 渲染银河盘面，提供视野方向和距离的消退功能。
+*/
+
+CCEffect %{
+  techniques:
+  - name: opaque
+    passes:
+    - vert: general-vs:vert # cocos builtin header
+      frag: disk-fs:frag
+      properties: &props
+        mainTexture:    { value: white, editor: { displayName: Disk Texture } }
+        mainColor:      { value: [1, 1, 1, 1], editor: { type: color } }
+        attenuation:    { value: [0.3, 1, 80, 100] , editor: { parent: USE_DIST_ATTENUATE } }
+        channels:       { value: [1, 0, 0], target: args0.xyz, editor: { parent: USE_CHANNEL_SEPARATE } }
+        strength:       { value: 1, target: args0.w, editor: { slide: true, range: [0, 5, 0.01], parent: USE_CHANNEL_SEPARATE } }
+        viewFade:       { value: [0.3, 1], target: args1.xy, editor: { parent: USE_VIEWDIR_FADE } }
+        rolling:        { value: 0, target: args1.z, editor: { slide: true, range: [-1, 1, 0.01], parent: USE_RADICAL_ROLLING } }
+        radius:         { value: 1, target: args1.w, editor: { parent: USE_RADICAL_ROLLING } }
+        steps:          { value: [0.2, 0.4, 0.6, 0.8], editor: { parent: USE_RADICAL_ROLLING } }
+        breathStrength: { value: [1.0, 2.0], target: breaths.xy, editor: { displayName: Strength, parent: USE_BREATHING } }
+        breathSpeed:    { value: 1, target: breaths.z, editor: { slide: true, range: [0, 10, 0.01], parent: USE_BREATHING } }
+      depthStencilState:
+        depthTest: false
+        depthWrite: false
+      rasterizerState:
+        cullMode: none
+      blendState:
+        targets:
+        - blend: true
+          blendSrc: src_color
+          blendDst: one
+          blendSrcAlpha: src_color
+          blendDstAlpha: one
+}%
+
+CCProgram disk-fs %{
+  precision highp float;
+  #include <legacy/output>
+  #include <common/utils>
+  #include <common/common-define>
+  
+  in vec2 v_uv;
+  in vec3 v_position;
+  in vec3 v_normal;
+
+  uniform sampler2D mainTexture;
+
+  uniform Constant {
+    vec4 mainColor;
+    vec4 attenuation;
+    vec4 args0;
+    vec4 args1;
+    vec4 steps;
+    vec4 breaths;
+  };
+
+  vec4 frag () {
+
+    vec2 st = v_uv;
+    
+    // 启用UV分段中心旋转
+    #if USE_RADICAL_ROLLING
+        float r = distance(st, vec2(0.5)) * 2.;
+        vec4 ss = steps / args1.w;
+        float dir = r < ss.x ? 1. : r < ss.y ? -1. : r < ss.z ? 1. : r < ss.w ? -1. : 1.;
+        float rot = args1.z * PI2 * dir;
+        st -= vec2(.5);
+        st *= mat2(cos(rot), -sin(rot), sin(rot), cos(rot));
+        st += vec2(.5);
+    #endif
+
+    vec4 color = texture(mainTexture, st) * mainColor;
+
+    // 启用三通道分离
+    #if USE_CHANNEL_SEPARATE
+        color = texture(mainTexture, st);
+        float strength = color.r * args0.r + color.g * args0.g + color.b * args0.b;
+        color.rgb = args0.w * vec3(strength) * mainColor.rgb;
+    #endif
+
+    // 启用呼吸效果
+    #if USE_BREATHING
+        float deg = sin(cc_time.x * breaths.z) * abs(breaths.x - breaths.y);
+        deg += 1.;
+        deg *= 0.5;
+        deg += breaths.x;
+        color.rgb *= deg;
+    #endif
+
+    // 启用随视野距离渐隐
+    #if USE_DIST_ATTENUATE
+        attenuate(length(v_position - cc_cameraPos.xyz), attenuation, color.rgb);
+    #endif
+
+    // 使用视角方向角减淡
+    #if USE_VIEWDIR_FADE
+        vec3 vNorm = normalize(cc_cameraPos.xyz - v_position);
+        float vDot = abs(dot(vNorm, v_normal));
+        color.rgb *= mix(args1.x, args1.y, vDot);
+    #endif
+    
+
+    return color;
+  }
+}%

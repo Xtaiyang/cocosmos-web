@@ -1,0 +1,85 @@
+/**
+ * @shader 太阳色球层着色器
+ * @author DuskyHuang 圣子
+*/
+
+CCEffect %{
+  techniques:
+  - name: opaque
+    passes:
+    - vert: general-vs:vert
+      frag: rim-light-fs:frag
+      properties: &props
+        heloTexture:    { value: white }
+        bgColor:        { value: [1, 1, 1, 1], editor: { type: color } }
+        haloColor:      { value: [1.0, 1.0, 1.0, 1.0],  editor: { type: color } }
+        density:        { value: [1.0, 1.0],  target: args.xy }
+        speed:          { value: [1.0, 1.0],  target: args.zw }
+      migrations: &migs
+        properties:
+          bgColor:    { formerlySerializedAs: color }
+  - name: transparent
+    passes:
+    - vert: general-vs:vert
+      frag: rim-light-fs:frag
+      depthStencilState: &d1
+        depthTest: true
+        depthWrite: false
+      blendState:
+        targets:
+        - blend: true
+          blendSrc: src_alpha
+          blendDst: one_minus_src_alpha
+          blendDstAlpha: one_minus_src_alpha
+      properties: *props
+      migrations: *migs
+  - name: add
+    passes:
+    - vert: general-vs:vert
+      frag: rim-light-fs:frag
+      rasterizerState: { cullMode: none }
+      depthStencilState:
+        depthTest: true
+        depthWrite: false
+      blendState:
+        targets:
+        - blend: true
+          blendSrc: src_alpha
+          blendDst: one
+          blendSrcAlpha: src_alpha
+          blendDstAlpha: one
+      properties: *props
+      migrations: *migs
+}%
+
+CCProgram rim-light-fs %{
+  precision highp float;
+  #include <builtin/uniforms/cc-global>
+  #include <legacy/output>
+  #include <legacy/fog-fs> 
+    #define SPEED       (1.0 / 80.0)
+    #define SMOOTH_DIST 0.6
+    #define PI 3.14159265359
+  in vec2 v_uv;
+  in vec3 v_position;
+  in vec3 v_normal;
+
+  uniform sampler2D heloTexture;
+  uniform Constant {
+    vec4 bgColor;
+    vec4 haloColor;
+    vec4 args;
+  };
+ 
+  vec4 frag () {
+    vec3 N = normalize(v_normal);
+    vec3 V = normalize(v_position - cc_cameraPos.xyz);
+    float fresnel =  pow(dot(N, V), 2.0);
+    vec2 density = args.xy * vec2(2.0,1.0);
+    vec2 speed = args.zw;
+    vec4 o = bgColor * texture(heloTexture, v_uv * density + cc_time.x * 0.02 * speed).x;
+    o.rgb = mix(o.rgb, haloColor.xyz * haloColor.a * fresnel, fresnel);
+    CC_APPLY_FOG(o, v_position);
+    return CCFragOutput(o);
+  }
+}%

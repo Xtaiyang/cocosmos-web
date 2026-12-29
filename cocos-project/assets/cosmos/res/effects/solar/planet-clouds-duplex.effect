@@ -1,0 +1,140 @@
+/**
+ * @shader 云层双面着色器
+ * @author DuskyHuang 圣子
+ * @description 提供PBR和双面云图参数
+*/
+
+CCEffect %{
+  techniques:
+  - name: opaque
+    passes:
+    - vert: cloud-duplex-vs
+      frag: cloud-duplex-fs
+      properties:
+        mainTexture0:             { value: grey, target: albedoMap0, editor: { displayName: Cloud Map (A), parent: USE_DUP_CLOUD_MAP } }
+        mainTexture1:             { value: grey, target: albedoMap1, editor: { displayName: Cloud Map (B), parent: USE_DUP_CLOUD_MAP } }
+        cloudColor:               { value: [1.0, 1.0, 1.0, 1.0], target: albedo, linear: true, editor: { displayName: Cloud Color, type: color } }
+        albedoScale:              { value: [1.0, 1.0, 1.0], target: albedoScaleAndCutoff.xyz, editor: { displayName: Cloud Color Scale } }
+        tilingOffset:             { value: [1.0, 1.0, 0.0, 0.0] }
+        noiseMap:                 { value: grey, editor: { displayName: Noise Map }, parent: USE_NOISE_MAP }
+        roughness:                { value: 1.0, target: pbrParams.y, editor: { slide: true, range: [0, 1.0, 0.01] } }
+        metallic:                 { value: 0.0, target: pbrParams.z, editor: { slide: true, range: [0, 1.0, 0.01] } }
+        specular:                 { value: 0.5, target: pbrParams.w, editor: { slide: true, range: [0, 1.0, 0.01] } }
+        solarPos:                 { value: [0.0, 0.0, 0.0], target: solarParams.xyz, editor: { displayName: Solar World Position, parent: USE_SOLAR_LIGHT }}
+        solarStrength:            { value: 1.0, target: solarParams.w, editor: { displayName: Solar Light Strength, parent: USE_SOLAR_LIGHT }}
+      depthStencilState:
+        depthTest: true
+        depthWrite: false
+      blendState:
+        targets:
+        - blend: true
+          blendSrc: src_color
+          blendDst: one_minus_src_color
+          blendSrcAlpha: src_color
+          blendDstAlpha: one_minus_src_color
+    - &forward-add
+      vert: cloud-duplex-vs
+      frag: cloud-duplex-fs
+      phase: forward-add
+      propertyIndex: 0
+      embeddedMacros: { CC_FORWARD_ADD: true }
+      depthStencilState:
+        depthFunc: equal
+        depthTest: true
+        depthWrite: false
+      blendState:
+        targets:
+        - blend: true
+          blendSrc: one
+          blendDst: one
+          blendSrcAlpha: zero
+          blendDstAlpha: one
+}%
+
+CCProgram shared-ubos %{
+  uniform Constants {
+    vec4 tilingOffset;
+    vec4 albedo;
+    vec4 albedoScaleAndCutoff;
+    vec4 pbrParams;
+    vec4 solarParams;
+  };
+}%
+
+CCProgram macro-remapping %{
+
+  #pragma define-meta USE_SOLAR_LIGHT
+  #define CUSTOM_SOLAR_LIGHT USE_SOLAR_LIGHT 
+}%
+
+CCProgram surface-vertex %{
+
+  #define CC_SURFACES_VERTEX_MODIFY_UV
+  void SurfacesVertexModifyUV(inout SurfacesStandardVertexIntermediate In)
+  {
+    In.texCoord = In.texCoord * tilingOffset.xy + tilingOffset.zw;
+  }
+}%
+
+CCProgram surface-fragment %{
+  #include <common/utils>
+  #if USE_DUP_CLOUD_MAP
+  #endif
+  uniform sampler2D albedoMap0;
+  uniform sampler2D albedoMap1;
+  #if USE_NOISE_MAP
+    uniform sampler2D noiseMap;
+  #endif
+  #define CC_SURFACES_FRAGMENT_MODIFY_BASECOLOR_AND_TRANSPARENCY
+  vec4 SurfacesFragmentModifyBaseColorAndTransparency()
+  {
+    vec4 baseColor = albedo;
+    vec4 texColor = dupTexture(v_uv, albedoMap0, albedoMap1);
+    texColor.rgb = SRGBToLinear(texColor.rgb);
+    baseColor *= texColor;
+    baseColor.rgb *= albedoScaleAndCutoff.xyz;
+    #if USE_NOISE_MAP
+          baseColor.rgb *= uvGreyNoise(v_uv, noiseMap, .3, 0.02) * 2.0 + 0.5;
+    #endif     
+    return baseColor;
+  }
+  
+  #define CC_SURFACES_FRAGMENT_MODIFY_WORLD_NORMAL
+  vec3 SurfacesFragmentModifyWorldNormal()
+  {
+    vec3 normal = FSInput_worldNormal;
+    return normalize(normal);
+  }
+
+
+  #define CC_SURFACES_FRAGMENT_MODIFY_PBRPARAMS
+  vec4 SurfacesFragmentModifyPBRParams()
+  {
+    vec4 pbr = pbrParams;
+    pbr.x = 1.0;
+    return pbr;
+  }
+}%
+
+CCProgram cloud-duplex-vs %{
+  precision highp float;
+  #include <macro-remapping>
+  #include <surfaces/effect-macros/common-macros>
+  #include <surfaces/includes/common-vs>
+  #include <shared-ubos>
+  #include <surface-vertex>
+  #include <surfaces/includes/standard-vs>
+  #include <shading-entries/main-functions/render-to-scene/vs>
+}%
+
+CCProgram cloud-duplex-fs %{
+  precision highp float;
+  #include <macro-remapping>
+  #include <surfaces/effect-macros/common-macros>
+  #include <surfaces/includes/common-fs>
+  #include <shared-ubos>
+  #include <surface-fragment>
+  #include <lighting-models/includes/standard>
+  #include <surfaces/includes/standard-fs>
+  #include <shading-entries/main-functions/render-to-scene/fs>
+}%

@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+  <title>{{title}} · 《掌中宇宙》Web 版</title>
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="theme-color" content="#040912">
+  <link rel="icon" href="data:,">
+  <link rel="preload" as="script" href="src/cocos-js/cc.js">
+  <link rel="preload" as="script" href="assets/main/index.js" crossorigin="anonymous">
+  <style>
+    *{box-sizing:border-box}
+    body,html,#GameDiv,#Cocos3dGameContainer,canvas{width:100%;height:100%;margin:0;padding:0;overflow:hidden}
+    body{background:#000;color:#f0f7ff;font-family:system-ui,sans-serif;overscroll-behavior:none}
+    canvas{display:block;touch-action:none;outline:0}
+    #intro{position:fixed;inset:0;background:radial-gradient(ellipse at center,#10213c,#040912 60%,#01040b);display:grid;place-content:center;text-align:center;transition:opacity .6s}
+    #intro:before{content:'';position:absolute;inset:0;pointer-events:none;background:radial-gradient(#d1ecff8a .7px,transparent 1px) 0 0/137px 129px,radial-gradient(#bbddff55 .6px,transparent 1px) 0 0/71px 97px;mask-image:radial-gradient(transparent 10%,black 70%)}
+    svg{margin:auto;width:122px;max-height:24vh;color:#a9dbff}
+    h1{font-size:clamp(24px,5vmin,38px);letter-spacing:.35em;text-indent:.35em;font-weight:400;margin:18px 0}
+    progress{width:215px;height:2px;border:none;margin:12px auto;background:#26364b;appearance:none}
+    progress::-webkit-progress-bar{background:#26364b}
+    progress::-webkit-progress-value{background:#aadfff;transition:width .3s}
+    p,footer{font-size:13px;color:#a1b4ce;letter-spacing:.12em}
+    footer{position:absolute;bottom:6vh;left:0;right:0;font-size:12px;line-height:1.6;letter-spacing:.04em}
+    footer a{display:block}
+    footer span::before{content:"｜"}
+    @media(max-width:600px){footer span{display:block}footer span::before{content:none}}
+    a{color:inherit}
+    #retry{display:none}
+    #rotate{display:none}
+    @media (orientation:portrait) and (pointer:coarse){
+      #rotate{display:block;position:fixed;top:calc(env(safe-area-inset-top) + 20px);left:50%;transform:translateX(-50%);padding:9px 18px;border-radius:24px;white-space:nowrap;font-size:14px;background:#06151cf5;color:#c5f5f5;border:1px solid #268282;pointer-events:none}
+    }
+    #GameDiv{position:relative}
+    #nav{position:absolute;top:4%;right:6%;font-size:14px;line-height:1.5;user-select:none;color:#c5f5f5}
+    summary{cursor:pointer;float:right;padding:6px 14px;border:1px solid #268282;background:#05151be6;letter-spacing:.12em;border-radius:5px}
+    #menu{clear:both;position:relative;top:7px;border:1px solid #24555d;border-radius:7px;background:#06151cf5;padding:10px;box-shadow:0 14px 42px #0009;max-height:72vh;overflow:auto}
+    #menu div{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+    button{font:inherit;background:#123038;border:1px solid #18424c;color:inherit;border-radius:4px;padding:7px 12px;cursor:pointer}
+    button:hover,summary:hover{background:#1d464f}
+    button:disabled{cursor:wait;opacity:.5}
+    #menu p{margin:10px 0 0;font-size:12px;line-height:1.8;letter-spacing:.03em}
+    #menu a{font-size:12px;color:#7fc1c4}
+    @media(max-height:500px),(max-width:500px){#nav{font-size:12px}#menu{max-height:70vmin}button{padding:5px 9px}}
+    @media(max-height:460px){h1,p{margin:6px}}
+  </style>
+  <script type="systemjs-importmap">{"imports":{"cc":"./src/cocos-js/cc.js"}}</script>
+</head>
+<body>
+  <div id="GameDiv">
+    <div id="Cocos3dGameContainer"><canvas id="GameCanvas" tabindex="0" aria-label="3D 宇宙，滚轮或双指缩放，拖动旋转"></canvas></div>
+    <details id="nav" hidden>
+      <summary>快速漫游</summary>
+      <section id="menu">
+        <div>{{destinations}}</div>
+        <p>滚轮或双指缩放，拖动旋转<br>左下角查找天体，左上角调整时间</p>
+        <a href="credits.txt" target="_blank" rel="noopener">原作与开源许可</a>
+      </section>
+    </details>
+  </div>
+  <aside id="rotate">请横握手机，双指缩放星图</aside>
+  <div id="intro">
+    <svg viewBox="0 0 120 110" fill="none" stroke="currentColor" aria-hidden="true">
+      <circle cx="60" cy="55" r="34"/>
+      <ellipse cx="60" cy="55" rx="62" ry="13" transform="rotate(-28 60 55)"/>
+      <circle cx="89" cy="13" r="3" fill="currentColor"/>
+    </svg>
+    <h1>{{title}}</h1>
+    <progress value="0" max="100"></progress>
+    <p id="status" role="status">正在启动 WebGL…</p>
+    <a id="retry" href="">重新载入</a>
+    <footer>
+      原作：圣子（DuskyHuang）· 星空守望者团队<span>Web 版：Xtaiyang 基于原作继续开发</span>
+      <a href="credits.txt" target="_blank" rel="noopener">原作与开源许可</a>
+    </footer>
+  </div>
+  <script src="src/system.js"></script>
+  <script src="src/named.js"></script>
+  <script>
+    const cover = document.querySelector('#intro');
+    const statusLine = document.querySelector('#status');
+    const progressBar = document.querySelector('progress');
+    const nav = document.querySelector('#nav');
+    const canvas = document.querySelector('#GameCanvas');
+    // Cocos 3.8.3 drops deltaMode when it converts WheelEvent to EventMouse.
+    canvas.addEventListener('wheel', event => {
+      const mode = event.deltaMode;
+      if (mode === WheelEvent.DOM_DELTA_PIXEL) return;
+      const page = mode === WheelEvent.DOM_DELTA_PAGE;
+      Object.defineProperties(event, {
+        deltaX: {value: event.deltaX * (page ? canvas.clientWidth : 16)},
+        deltaY: {value: event.deltaY * (page ? canvas.clientHeight : 16)},
+        deltaMode: {value: WheelEvent.DOM_DELTA_PIXEL}
+      });
+    }, {capture: true, passive: true});
+    let timeout;
+    function failure(error){
+      console.error(error);
+      statusLine.textContent = '加载失败，请检查网络并启用 WebGL 硬件加速。';
+      document.querySelector('#retry').style.display = 'block';
+    }
+    function setProgress(pct){
+      clearTimeout(timeout);
+      timeout = setTimeout(()=>failure('Scene timeout'),90000);
+      const percent = Math.floor(pct * 96 + 4);
+      if (progressBar.value === percent) return;
+      progressBar.value = percent;
+      statusLine.textContent = percent === 100 ? '正在进入宇宙…' : `载入星图  ${percent}%`;
+    }
+    function enableTravel(scene){
+      const {cosmos,CosmosProxy,solar,visit,ui,UI,View} = System.get('virtual:///prerequisite-imports/cosmos');
+      const cam = scene.getComponentInChildren('cocosmos.relative-camera');
+      const settings = scene.getComponentInChildren('cocosmos.setting-menu');
+      const panels = scene.getComponentInChildren('cocosmos.layers-mediator').panelLayer;
+      cosmos.notify(UI.Labels.STAR_NAME_LEVEL,0);
+      const initialAngle = {{heightAngle}};
+      const sun = visit.center;
+      // Sun.nearest does not include magnification until its first solar tick.
+      const panorama = () => Math.max({{zoom}}, CosmosProxy.Scopes.Solar[2] +
+        Math.log10(sun.config.diam) + Math.log10(solar.getMagnified('star')));
+      cam.heightAngle=initialAngle;
+      const startZoom = panorama();
+      // A zero step skips VISIT_OVER, which reveals the in-scene navigation.
+      cosmos.zoomToBy(startZoom,Math.abs(startZoom-cosmos.pow10) || 1,null,View.Transform.VISIT_OVER);
+      const summary = nav.querySelector('summary');
+      const buttons = nav.querySelectorAll('button');
+      const refresh = () => {
+        const hidden = ui.fullscreen || settings.settingList.activeInHierarchy || panels.children.length>0;
+        if(nav.hidden!==hidden) nav.hidden=hidden;
+        const busy=visit.transforming;
+        const caption=busy?'跃迁中…':'快速漫游';
+        if(summary.textContent!==caption){
+          summary.textContent=caption;
+          buttons.forEach(el=>el.disabled=busy);
+        }
+      };
+      setTimeout(()=>{refresh();setInterval(refresh,250)},1100);
+      document.addEventListener('pointerdown',e=>{if(!nav.contains(e.target)) nav.open=false});
+      document.addEventListener('keydown',e=>{if(e.key==='Escape') nav.open=false});
+      nav.addEventListener('click',e=>{
+        const dest=e.target.dataset.dest;
+        if(!dest || visit.transforming) return;
+        nav.open=false;
+        canvas.focus();
+        const level=CosmosProxy.Bases[dest];
+        if(typeof level==='number'){
+          cam.heightAngle=dest==='MilkyWay'?42:16;
+          cosmos.zoomToDur(level,Math.min(5,Math.abs(level-cosmos.pow10)/3+.5));
+        }else if(visit.centerName===dest){
+          cam.heightAngle=initialAngle;
+          cosmos.zoomToDur(dest==='Sun'?panorama():visit.center.suggest,2);
+        }else{
+          if(dest==='Sun') cosmos.notify(UI.VISIT,dest,'star',panorama());
+          else cosmos.notify(UI.VISIT,dest,'planet');
+        }
+        refresh();
+      });
+    }
+    async function launch(){
+      if(location.protocol==='file:') throw Error('Use an HTTP server');
+      const cc = await System.import('cc');
+      setProgress(0);
+      if (!localStorage.getItem('cocosmos.language')) localStorage.setItem('cocosmos.language','cn');
+      if (!localStorage.getItem('cocosmos.guided')) localStorage.setItem('cocosmos.guided','guided');
+      await cc.game.init({debugMode:cc.DebugMode.WARN,settingsPath:'src/settings.json'});
+      cc.director.on(cc.Director.EVENT_AFTER_SCENE_LAUNCH,scene=>{
+        if (scene.name!=='cosmos') return;
+        clearTimeout(timeout);
+        cover.style.opacity='0';
+        cover.style.pointerEvents='none';
+        setTimeout(()=>cover.remove(),680);
+        setTimeout(()=>document.querySelector('#rotate')?.remove(),5200);
+        canvas.focus();
+        enableTravel(scene);
+      });
+      cc.game.run();
+    }
+    launch().catch(failure);
+  </script>
+</body>
+</html>

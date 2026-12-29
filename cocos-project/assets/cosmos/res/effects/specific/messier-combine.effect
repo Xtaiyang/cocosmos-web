@@ -1,0 +1,121 @@
+/**
+ * @shader 梅西耶天体组合着色器
+ * @author DuskyHuang 圣子
+ * @description 渲染深空梅西耶天体精确天体、包括被命名的星云、星团和星系。
+ * @description 该着色器使用实例化UV将110（梅西耶天体数量）个drawcall降到1。
+*/
+
+CCEffect %{
+  techniques:
+  - name: opaque
+    passes:
+    - vert: deep-sky-vert:vert
+      frag: deep-sky-frag:frag
+      properties: &props
+        mainTexture:    { value: white }
+        mainColor:      { value: [1, 1, 1, 1], editor: { type: color } }
+        tilingOffset:   { value: [1, 1, 0, 0] }
+        distAtte:       { value: [0, 1, 50, 100], editor: { displayName: Distance Attenuation, parent: USE_DISTANCE_ATTENUATE } }
+        magnification:  { value: [5, 5], editor: { parent: USE_NEAR_MAGNIFY }}
+  - name: transparent
+    passes:
+    - vert: deep-sky-vert:vert
+      frag: deep-sky-frag:frag
+      blendState:
+        targets:
+        - blend: true
+          blendSrc: src_alpha
+          blendDst: one_minus_src_alpha
+          blendSrcAlpha: src_alpha
+          blendDstAlpha: one_minus_src_alpha
+      properties: *props
+}%
+
+CCProgram deep-sky-vert %{
+  precision mediump float;
+  #include <builtin/internal/particle-common>
+  #include <builtin/uniforms/cc-global>
+  #include <legacy/input>
+  #include <legacy/decode-base>
+  #include <legacy/local-batch>
+  #include <common/utils>
+
+  out vec4 v_position;
+  #if USE_INSTANCING 
+    #pragma format(RGBA8)
+    in vec4 instanced_uv;
+  #endif
+  
+  uniform builtin {
+    vec4 tilingOffset;
+    vec2 magnification;
+  };
+
+  vec4 vert() {
+   
+    vec4 pos;
+    CCVertInput(pos);
+
+    mat4 matWorld;
+    CCGetWorldMatrix(matWorld);
+
+    pos = matWorld * pos;
+    v_position = pos;
+    vec2 vfs = a_texCoord.xy - 0.5;
+
+    float size = 1.0;
+
+    // 启用世界节点缩放（使用相对变换）
+    #if USE_NODE_WOLRD_SCALE
+        scalize(size, matWorld);
+    #endif
+
+    // 启用随逼近距离缩放（近处的天体将被强调）
+    #if USE_NEAR_MAGNIFY
+        magnify(size, length(v_position.xyz), magnification.x, magnification.y);
+    #endif
+
+    // 启用实例化颜色（每个恒星根据类型各有颜色）
+    vec4 sheetTiling = tilingOffset;
+    #if USE_INSTANCING
+        computeVertPos(pos, vfs, quaternionFromEuler(vec3(0.)), vec3(size,size,0.), cc_matViewInv);
+        sheetTiling = instanced_uv;
+    #endif
+
+    pos = cc_matViewProj * pos;
+    uv = a_texCoord.xy * sheetTiling.xy + sheetTiling.zw;
+
+    return pos;
+  }
+}%
+
+CCProgram deep-sky-frag %{
+  precision highp float;
+  #include <builtin/uniforms/cc-global>
+  #include <legacy/output>
+  #include <common/utils>
+
+  in vec4 v_position;
+  in vec2 uv;
+
+  uniform sampler2D mainTexture;
+
+  uniform Constant {
+    vec4 mainColor;
+    vec4 distAtte;
+  };
+
+  vec4 frag () {
+
+    vec4 col = mainColor * texture(mainTexture, uv);
+    float dist = length(v_position.xyz);
+    if (dist < 0.01) discard;
+
+    // 启用距离消退（过远和过近处的天体变暗淡）
+    #if USE_DISTANCE_ATTENUATE
+        attenuate(length(v_position.xyz - cc_cameraPos.xyz), distAtte, col.rgb);
+    #endif
+    
+    return col;
+  }
+}%

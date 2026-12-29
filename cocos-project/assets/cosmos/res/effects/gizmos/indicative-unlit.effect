@@ -1,0 +1,70 @@
+/**
+ * @shader 纯色指示物着色器
+ * @author DuskyHuang 圣子
+ * @description 渲染尺度范围、方向箭头等无需光照的指示物。
+*/
+
+CCEffect %{
+  techniques:
+  - name: opaque
+    passes:
+    - vert: general-vs:vert # cocos builtin header
+      frag: indictive-fs:frag
+      properties:
+        mainColor:  { value: [1, 1, 1, 1], editor: { type: color } }
+        scaleAtte:  { value: [0, 0.1, 5, 20] , editor: { displayName: Scale Attenuation, parent: USE_SCALE_ATTENUATE } }
+        distAtte:   { value: [0, 1, 50, 100] , editor: { displayName: Distance Attenuation, parent: USE_DISTANCE_ATTENUATE } }
+      depthStencilState:
+        depthTest: false
+        depthWrite: false
+      rasterizerState:
+        cullMode: none
+      blendState:
+        targets:
+        - blend: true
+          blendSrc: src_color
+          blendDst: one
+          blendSrcAlpha: src_color
+          blendDstAlpha: one
+}%
+
+CCProgram indictive-fs %{
+
+  #extension GL_OES_standard_derivatives : enable
+  precision highp float;
+  #include <builtin/uniforms/cc-global>
+  #include <builtin/uniforms/cc-local>
+  #include <legacy/output>
+  #include <common/utils>
+
+  uniform Constant {
+    vec4 mainColor;    
+    vec4 scaleAtte;
+    vec4 distAtte;
+  };
+
+  in vec2 v_uv;
+  in vec3 v_position;
+
+  vec4 frag () {
+
+    vec4 color = mainColor;
+
+    if(v_uv.y < 0.5){
+        color.rgb *= smoothstep(0.1, .25, abs(v_uv.y - 0.25));
+    }
+    
+    // 启用随世界尺寸渐隐
+    #if USE_SCALE_ATTENUATE
+        float scale = (cc_matWorld[0][0] + cc_matWorld[1][1] + cc_matWorld[2][2]) / 3.0;
+        attenuate(scale, scaleAtte, color.rgb);
+    #endif
+
+    // 启用随视野距离渐隐
+    #if USE_DISTANCE_ATTENUATE
+        attenuate(length(v_position - cc_cameraPos.xyz), distAtte, color.rgb);
+    #endif
+
+    return color;
+  }
+}%

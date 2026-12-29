@@ -1,0 +1,65 @@
+/**
+ * @shader 日冕着色器
+ * @author DuskyHuang 圣子
+*/
+
+CCEffect %{
+  techniques:
+  - name: opaque
+    passes:
+    - vert: general-vs:vert
+      frag: corona-fs:frag
+      properties: &props
+        mainTexture:    { value: white }
+        mainColor:      { value: [1, 1, 1, 1], editor: { type: color } }
+        speed:          { value: 1, target: args.x, editor: { slide: true, range: [0, 10, 0.01], parent: USE_ROTATE_ATTE } }
+        strengthen:     { value: 1, target: args.y, editor: { slide: true, range: [0, 10, 0.01], parent: USE_ROTATE_ATTE } }
+  - name: transparent
+    passes:
+    - vert: general-vs:vert
+      frag: corona-fs:frag
+      blendState:
+        targets:
+        - blend: true
+          blendSrc: src_alpha
+          blendDst: one_minus_src_alpha
+          blendSrcAlpha: src_alpha
+          blendDstAlpha: one_minus_src_alpha
+      properties: *props
+}%
+
+CCProgram corona-fs %{
+  precision highp float;
+  #include <legacy/output>
+  #include <builtin/uniforms/cc-global>
+  #include <common/common-define>
+
+  in vec2 v_uv;
+  in vec3 v_position;
+  in vec3 v_normal;
+
+  uniform sampler2D mainTexture;
+
+  uniform Constant {
+    vec4 mainColor;
+    vec2 args;
+  };
+
+  vec4 frag () {    
+    vec4 col = mainColor * texture(mainTexture, v_uv);
+    col.rgb *= mainColor.a;
+    #if USE_VIEW_DIR_ATTE
+        vec3 N = normalize(v_normal);
+        vec3 V = normalize(v_position - cc_cameraPos.xyz);
+        col *= smoothstep(0.35, 0.7, abs(dot(V,N)));
+    #endif
+    #if USE_ROTATE_ATTE
+        vec2 uv = v_uv - vec2(0.5);
+        float rad = atan(uv.y, uv.x) + HALF_PI;
+        float dis = mod(rad + cc_time.x / 6.0 * args.x , PI2 / 3.0);
+        dis = abs(dis - PI2 / 6.0);
+        col.rgb *= pow(dis, 4.0) * args.y;
+    #endif
+    return col;
+  }
+}%

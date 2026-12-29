@@ -1,0 +1,13 @@
+{
+  "title": "星际漫游",
+  "heightAngle": 21,
+  "zoom": -4.48,
+  "destinations": {
+    "Earth": "地球",
+    "Saturn": "土星",
+    "Sun": "太阳系",
+    "MilkyWay": "银河系",
+    "LocalGG": "本星系群",
+    "Observable": "可观测宇宙"
+  }
+}

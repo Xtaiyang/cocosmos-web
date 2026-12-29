@@ -1,0 +1,81 @@
+/**
+ * @shader 天体无光照表面着色器
+ * @author DuskyHuang 圣子
+ * @description 提供无光照实例化合图，使用在主行星LOD2、矮行星LOD1远视。
+*/
+
+CCEffect %{
+  techniques:
+  - name: opaque
+    passes:
+    - vert: unlit-vs:vert
+      frag: unlit-fs:frag
+      properties:
+        mainTexture:    { value: white, editor: { displayName: Surface Land Sheet }  }
+        mainColor:      { value: [1, 1, 1, 1], editor: { displayName: Surface Color, type: color } }
+        tilingOffset:   { value: [1.0, 1.0, 0.0, 0.0] }
+      rasterizerState:
+        cullMode: back
+      depthStencilState:
+        depthTest: true
+        depthWrite: true
+}%
+
+
+CCProgram unlit-vs %{
+  precision mediump float;
+  #include <builtin/uniforms/cc-global>
+  #include <legacy/input>
+  #include <legacy/decode-base>
+  #include <legacy/local-batch>
+  #pragma define-meta PASS_INSTANCE_UV
+  #define USE_INSTANCE_UV PASS_INSTANCE_UV  
+
+  out vec2 v_uv;
+
+  #if USE_INSTANCING && USE_INSTANCE_UV
+    #pragma format(RGBA8)
+    in vec4 instanced_uv;
+  #endif
+  
+  uniform builtin {
+    vec4 tilingOffset;
+  };
+
+  vec4 vert() {
+   
+    vec4 pos;
+    CCVertInput(pos);
+
+    mat4 matWorld;
+    CCGetWorldMatrix(matWorld);
+
+    pos = matWorld * pos;
+
+    v_uv = a_texCoord.xy * tilingOffset.xy + tilingOffset.zw;
+    // 启用实例化纹理UV
+    #if USE_INSTANCING && USE_INSTANCE_UV
+        v_uv = a_texCoord.xy * instanced_uv.xy + instanced_uv.zw;
+    #endif
+
+    return cc_matViewProj * pos;
+  }
+}%
+
+CCProgram unlit-fs %{
+  precision highp float;
+  #include <legacy/output>
+
+  in vec2 v_uv;
+
+  uniform sampler2D mainTexture;
+
+  uniform Constant {
+    vec4 mainColor;
+  };
+
+  vec4 frag () {
+    vec4 col = mainColor * texture(mainTexture, v_uv);
+    return col;
+  }
+}%

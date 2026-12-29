@@ -1,0 +1,189 @@
+/**
+ * @shader 吸积盘状着色器
+ * @author DuskyHuang 圣子
+*/
+
+CCEffect %{
+  techniques:
+  - name: opaque
+    passes:
+    - vert: disk-vs:vert
+      frag: disk-fs:frag
+      properties:
+        mainTexture:    { value: white , editor: { displayName: Disk Texture } }
+        startColor:     { value: [1, 1, 1, 1], editor: { type: color, displayName: Disk Start Color } }
+        fadeColor:      { value: [1, 1, 1, 1], editor: { type: color, displayName: Disk Fade Color } }
+        attenuation:    { value: [0, 0.15, 0.5, 1], editor: { displayName: Disk Attenuation } }
+        flowSpeed:      { value: [4, 10], target: args0.xy, editor: { parent: USE_FLOW } }
+        fade:           { value: [0.0, 0.2], target: args0.zw, editor: { parent: USE_VIEW_FADE } }
+        colorFactor:    { value: 1.0, target: args1.x, editor: { slide: true, range: [0,3,0.01] } }
+        contrFactor:    { value: 0.5, target: args1.y, editor: { slide: true, range: [0,1,0.01] } }
+        densityTangent: { value: 1.0, target: args1.z, editor: { slide: true, range: [0.1,10,0.1] } }
+        densityRadical: { value: 1.0, target: args1.w, editor: { slide: true, range: [0.1,10,0.1] } }
+        scaleFactor:    { value: 1.0, target: vertArgs.x, editor: { slide: true, range: [0,3,0.01] }  }
+        liftFactor:     { value: 1.35, target: vertArgs.y , editor: { slide: true, range: [0,3,0.01] } }
+        peakFactor:     { value: 1.0, target: vertArgs.z, editor: { slide: true, range: [0,3,0.01] }  }
+        slopeFactor:    { value: 1.25, target: vertArgs.w , editor: { slide: true, range: [0,3,0.01] } }
+      depthStencilState:
+        depthTest: false
+        depthWrite: false
+      rasterizerState:
+        cullMode: none
+      blendState:
+        targets:
+        - blend: true
+          blendSrc: src_color
+          blendDst: one
+          blendSrcAlpha: src_color
+          blendDstAlpha: one
+}%
+
+CCProgram disk-vs %{
+    precision highp float;
+    #include <legacy/input-standard>
+    #include <builtin/uniforms/cc-global>
+    #include <legacy/local-batch>
+    #include <legacy/input-standard>
+    #include <common/math/transform>
+
+    uniform VertUniforms {
+        vec4 vertArgs;        
+    };
+
+    in vec4 a_color;
+
+    out vec3 v_position;
+    out vec3 v_normal;
+    out vec3 v_tangent;
+    out vec3 v_bitangent;
+    out vec2 v_uv;
+    out vec4 v_color;
+    out float v_daz;
+
+    vec4 vert () {
+    StandardVertInput In;
+    CCVertInput(In);
+
+    mat4 matWorld, matWorldIT;
+    CCGetWorldMatrixFull(matWorld, matWorldIT);
+
+    vec4 pos = matWorld * In.position;
+
+    v_position = pos.xyz;
+    v_normal = normalize((matWorldIT * vec4(In.normal, 0.0)).xyz);
+    v_tangent = normalize((matWorld * vec4(In.tangent.xyz, 0.0)).xyz);
+    v_bitangent = cross(v_normal, v_tangent) * In.tangent.w;
+
+    // DISCARD
+    // #if USE_BACK
+    //     vec3 viewDir = cc_cameraPos.xyz;
+    //     float vha = atan2(viewDir.y, length(viewDir.xz));
+    //     float vaz = atan2(viewDir.x, viewDir.z);
+    //     float paz = atan2(v_position.x, v_position.z);
+    //     float radius = length(In.position.xyz);
+    //     float esc = radius * abs(matWorld[1][1]);
+    //     esc = pow(esc, 0.5) * 0.2;
+    //     float opposite = max(0., -cos(abs(vaz-paz)));
+    //     opposite = pow(opposite, 4.0);
+    //     vha = pow(cos(vha), 4.0);
+    //     float face = -1.0;
+    //     #if USE_BACK_UP
+    //         face = 1.0;
+    //     #endif
+    //     v_position.y += opposite * esc * vha * face;
+    // #endif
+
+    #if USE_GRAVITATIONAL_LENS
+        float scaleFactor = vertArgs.x;
+        float liftFactor = vertArgs.y;
+        float peakFactor = vertArgs.z;
+        float slopeFactor = vertArgs.w;
+        vec3 view = cc_cameraPos.xyz;
+
+        float vha = max(0.,dot(normalize(view), normalize(vec3(view.x,0.,view.z))));
+        float daz = max(0.,dot(normalize(-view.xz), normalize(pos.xz)));
+        float peak = daz * pow(daz, 2.0 * peakFactor) + (1.0 - daz) * smoothstep(0.5, 1.0, daz);
+        float dist = length(pos.xyz) * scaleFactor;
+        float lift = mix(1.0, liftFactor, smoothstep(.5, .95, vha));
+        float slope = pow(dist, 0.5 * slopeFactor) * lift;
+        float pitch = pow(vha, 4.0);
+        float add = peak * slope * pitch * lift;
+        #if USE_DOWN_LIFT
+            add = -add;
+        #endif
+        v_position.y += add;
+        v_daz = daz;
+    #endif
+
+    v_uv = a_texCoord;
+    v_color = a_color;
+
+    // return cc_matProj * (cc_matView * matWorld) * In.position;
+    return cc_matProj * cc_matView * vec4(v_position, 1.0);
+    }
+}%
+
+
+
+CCProgram disk-fs %{
+  precision highp float;
+  #include <legacy/output>
+  #include <common/utils>
+  #include <common/math/transform>
+
+  in vec2 v_uv;
+  in vec3 v_position;
+  in vec3 v_normal;
+  in float v_daz;
+
+  uniform sampler2D mainTexture;
+
+  uniform Constant {
+    vec4 startColor;
+    vec4 fadeColor;
+    vec4 attenuation;
+    vec4 args0;
+    vec4 args1;
+  };
+
+  vec4 frag () {
+
+    vec2 flowSpeed = vec2(-args0.x,args0.y);
+    vec2 fade = args0.zw;
+    float colorFactor = args1.x * mix(0.8, 1.6, args1.y);
+    vec2 density = args1.zw * vec2(2., 4.);
+    vec2 uv = v_uv * density;
+    #if USE_FLOW
+        uv += flowSpeed * cc_time.x * 0.01;
+    #endif
+
+    vec4 f = fbm(mainTexture, uv);
+    float contrFactor = args1.y;
+    f = mix(vec4(1.), gain(f,2.0), contrFactor);
+
+    vec4 color = mix(startColor * startColor.a, fadeColor * fadeColor.a, v_uv.y) * f;
+    attenuate(v_uv.y, attenuation, color);
+    color *= colorFactor;
+    
+    vec3 view = cc_cameraPos.xyz;
+    // 启用随视野距离渐隐
+    #if USE_VIEW_FADE
+        attenuate(length(v_position - view.xyz), fade, color);
+    #endif
+
+    #if USE_GRAVITATIONAL_LENS
+        float vha = dot(normalize(view),vec3(0.,1.,0.));
+        float fac = pow(v_daz,2.0);
+        float oppo = 1.0;
+        #if USE_DOWN_LIFT
+            oppo = mix(0.,1.,smoothstep(0.1,0.,vha));
+            color *= mix(oppo,1.,v_daz) * smoothstep(0.4,0.2,vha);
+        #else
+            oppo = mix(0.,1.,smoothstep(-0.1,0., vha));
+            color *= mix(oppo,1.,v_daz) * smoothstep(-0.4,-0.2,vha);
+        #endif        
+    #endif
+
+    return color;
+  }
+}%

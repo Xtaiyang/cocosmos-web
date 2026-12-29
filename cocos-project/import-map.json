@@ -1,0 +1,12 @@
+{
+    "imports": {
+        "cfw": "./assets/cfw/index.ts",
+        "proxies": "./assets/cosmos/scripts/proxies/index.ts",
+        "const": "./assets/cosmos/scripts/misc/const.ts",
+        "notifications": "./assets/cosmos/scripts/misc/notifications.ts",
+        "algorithms": "./assets/cosmos/scripts/misc/algorithms.ts",
+        "helpers": "./assets/cosmos/scripts/misc/helpers.ts",
+        "prefabs": "./assets/cosmos/res/prefabs/index.ts",
+        "stories": "./assets/stories/index.ts"
+    }
+}

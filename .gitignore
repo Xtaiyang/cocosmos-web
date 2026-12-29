@@ -1,0 +1,11 @@
+/dist/
+/.upstream/
+node_modules/
+__pycache__/
+.DS_Store
+.env*
+*.log
+*.hap
+*.zip
+*.mp3
+*.xlsx
