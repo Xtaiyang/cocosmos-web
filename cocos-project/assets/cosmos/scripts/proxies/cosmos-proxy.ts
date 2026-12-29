@@ -98,7 +98,9 @@ export class CosmosProxy extends Proxy {
     protected onTick(dt?: time.sec, tick?: num.int): void {
         this._delta = this._pow10;
         if (this._step == 0) {
-            this._pow10 = Math.lerp(this._pow10, this._dest10, dt);
+            // Web port: follow manual zoom with the same response at any frame rate.
+            const blend = -Math.expm1(-dt / 0.18);
+            this._pow10 = Math.lerp(this._pow10, this._dest10, blend);
         } else {
             this._pow10 += this._step * dt * TRANS_ACC;
             if (this._step > 0 && this._pow10 >= this._dest10 || this._step < 0 && this._pow10 <= this._dest10) {

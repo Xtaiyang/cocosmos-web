@@ -10,7 +10,8 @@ Web 版：Xtaiyang 基于原作继续开发
 本仓库在上述参赛工程的基础上继续开发。cocos-project/assets 中的
 TypeScript、着色器及相应元数据来自原作，原有作者注释予以保留。
 Web 版修改了 env.ts、preload-mediator.ts、cosmos-proxy.ts、
-math.d.ts 和 tsconfig.json，调整网页启动、语言、镜头速度及类型配置。
+relative-camera.ts、math.d.ts 和 tsconfig.json，调整网页启动、语言、
+镜头速度、滚轮缩放及类型配置。
 本项目贡献者新增 web-env.ts、WebGL 构建与资源适配工具、中文启动页、
 镜头配置、快速漫游菜单和合成音频生成器。网页从本地源码编译应用脚本，
 调整纹理与动画加载，移除原站备案号与原音频。

@@ -10,7 +10,7 @@
     "page": "python3 tools/page.py",
     "typecheck": "tsc -p cocos-project",
     "test": "npm run typecheck && python3 tools/check.py",
-    "start": "python3 -m http.server 8173 --bind 127.0.0.1 --directory dist"
+    "start": "python3 tools/preview.py"
   },
   "dependencies": {
     "@dusky/ts-common": "1.1.0",

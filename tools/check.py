@@ -4,6 +4,8 @@ import json
 import re
 import subprocess
 import unittest
+from struct import unpack_from
+from uuid import UUID
 from zipfile import ZipFile
 
 from page import ROOT, render
@@ -69,11 +71,45 @@ class WebPort(unittest.TestCase):
         self.assertEqual(settings["engine"]["platform"], "web-mobile")
         for bundle in ("main", "cosmos", "internal", "resources", "stories"):
             self.assertEqual(json.loads((DIST / f"assets/{bundle}/config.json").read_bytes())["name"], bundle)
-        self.assertTrue(any(DIST.rglob("*.ccon")))
         for path in DIST.rglob("*"):
             self.assertNotIn(path.suffix, {".hap", ".so", ".astc", ".pkm"})
             if path.suffix == ".json":
                 self.assertNotIn("沪ICP备2023035167号", path.read_text(encoding="utf-8"))
+
+    def test_image_packs(self):
+        count = 0
+        for manifest in (DIST / "assets").glob("*/config.json"):
+            config = json.loads(manifest.read_bytes())
+            imports = manifest.parent / config["importBase"]
+            for key, indices in config["packs"].items():
+                if not key.startswith("web-images-"):
+                    continue
+                package = json.loads((imports / key[:2] / (key + ".json")).read_bytes())
+                self.assertEqual(package["type"], "cc.ImageAsset")
+                self.assertEqual(len(indices), len(package["data"]))
+                for index, doc in zip(indices, package["data"]):
+                    uid = config["uuids"][index]
+                    if len(uid) == 22:
+                        uid = str(UUID(uid[:2] + base64.b64decode(uid[2:]).hex()))
+                    original = imports / uid[:2] / (uid + ".json")
+                    self.assertEqual(doc, json.loads(original.read_bytes()))
+                    count += 1
+        self.assertEqual(count, 106)
+
+    def test_animation_packs(self):
+        clips = list(DIST.rglob("*.cconb"))
+        self.assertEqual(len(clips), 40)
+        with ZipFile(ROOT / ".upstream/xkswz/openharmony/entry-default-signed.hap") as hap:
+            for clip in clips:
+                original = "resources/rawfile/Resources/" + clip.relative_to(DIST).with_suffix("").as_posix()
+                data = clip.read_bytes()
+                magic, version, size, length = unpack_from("<4sIII", data)
+                self.assertEqual((magic, version, size), (b"CCON", 1, len(data)))
+                self.assertEqual(json.loads(data[16:16 + length]), json.loads(hap.read(original + ".json"))["document"])
+                offset = (16 + length + 7) // 8 * 8
+                chunk = hap.read(original + ".bin")
+                self.assertEqual(unpack_from("<I", data, offset)[0], len(chunk))
+                self.assertEqual(data[offset + 4:], chunk)
 
     def test_audio(self):
         tracks = list(DIST.rglob("*.mp3"))

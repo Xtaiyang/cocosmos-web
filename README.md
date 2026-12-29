@@ -28,7 +28,9 @@ npm start
 
 如果只克隆了开发分支，请先执行 `git fetch origin upstream/xkswz:refs/remotes/origin/upstream/xkswz`，再运行 `npm run setup`。也可以把完整 Git 备份放到 `.upstream/xkswz.bundle` 后运行 `npm run setup`。
 
-滚轮缩放，拖动旋转。手机按横屏设计，单指旋转，双指缩放。右上角「快速漫游」可以跳转，左下角可查找天体。为便于看清，部分星体显示尺寸有放大，实际倍率以界面为准。
+滚轮或触控板滚动缩放，轻滑可微调，拖动旋转。手机按横屏设计，单指旋转，双指缩放。右上角「快速漫游」可以跳转，左下角可查找天体。为便于看清，部分星体显示尺寸有放大，实际倍率以界面为准。
+
+构建时会按资源包合并图片描述，并将每个动画及其数据块打包为 Cocos 支持的 `.cconb`。本地预览通过 gzip 压缩脚本、JSON、动画和模型数据。使用其他静态服务器时，需为 `.js`、`.json`、`.cconb` 和 `.bin` 启用 gzip 或 Brotli，才能获得相应的传输量节省。
 
 ## 修改原作逻辑
 

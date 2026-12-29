@@ -7,6 +7,8 @@
   <meta name="robots" content="noindex,nofollow">
   <meta name="theme-color" content="#040912">
   <link rel="icon" href="data:,">
+  <link rel="preload" as="script" href="src/cocos-js/cc.js">
+  <link rel="preload" as="script" href="assets/main/index.js" crossorigin="anonymous">
   <style>
     *{box-sizing:border-box}
     body,html,#GameDiv,#Cocos3dGameContainer,canvas{width:100%;height:100%;margin:0;padding:0;overflow:hidden}
@@ -78,6 +80,7 @@
   <script>
     const cover = document.querySelector('#intro');
     const statusLine = document.querySelector('#status');
+    const progressBar = document.querySelector('progress');
     const nav = document.querySelector('#nav');
     let timeout;
     function failure(error){
@@ -89,7 +92,8 @@
       clearTimeout(timeout);
       timeout = setTimeout(()=>failure('Scene timeout'),90000);
       const percent = Math.floor(pct * 96 + 4);
-      document.querySelector('progress').value = percent;
+      if (progressBar.value === percent) return;
+      progressBar.value = percent;
       statusLine.textContent = percent === 100 ? '正在进入宇宙…' : `载入星图  ${percent}%`;
     }
     function enableTravel(scene){
@@ -108,12 +112,16 @@
       // A zero step skips VISIT_OVER, which reveals the in-scene navigation.
       cosmos.zoomToBy(startZoom,Math.abs(startZoom-cosmos.pow10) || 1,null,View.Transform.VISIT_OVER);
       const summary = nav.querySelector('summary');
+      const buttons = nav.querySelectorAll('button');
       const refresh = () => {
-        nav.hidden = ui.fullscreen || settings.settingList.activeInHierarchy || panels.children.length>0;
+        const hidden = ui.fullscreen || settings.settingList.activeInHierarchy || panels.children.length>0;
+        if(nav.hidden!==hidden) nav.hidden=hidden;
         const busy=visit.transforming;
         const caption=busy?'跃迁中…':'快速漫游';
-        if(summary.textContent!==caption) summary.textContent=caption;
-        nav.querySelectorAll('button').forEach(el=>el.disabled=busy);
+        if(summary.textContent!==caption){
+          summary.textContent=caption;
+          buttons.forEach(el=>el.disabled=busy);
+        }
       };
       setTimeout(()=>{refresh();setInterval(refresh,250)},1100);
       document.addEventListener('pointerdown',e=>{if(!nav.contains(e.target)) nav.open=false});

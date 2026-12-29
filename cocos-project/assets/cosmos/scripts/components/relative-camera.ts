@@ -219,7 +219,10 @@ export class RelativeCamera extends Component {
     protected onMouseWheel(mouse: EventMouse): void {
         this._checkInteractive(mouse, () => {
             const { wheelSensitivity, _zoomNotify } = this;
-            const delta = Math.sign(-mouse.getScrollY()) * wheelSensitivity * 0.1;
+            // Web port: Cocos reports five units per wheel pixel. Keep small
+            // trackpad movements proportional, capped at one step per event.
+            const steps = Math.clamp(mouse.getScrollY() / (5 * 40), -1, 1);
+            const delta = Math.expm1(steps * Math.log1p(-wheelSensitivity * 0.1));
             if (delta != 0 && _zoomNotify) {
                 core.notify(_zoomNotify, delta);
             }
