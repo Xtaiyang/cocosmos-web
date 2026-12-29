@@ -8,7 +8,7 @@
 
 **[直接查看原作源码及本版修改](cocos-project/assets)** · [相机控制](cocos-project/assets/cosmos/scripts/components/relative-camera.ts) · [宇宙尺度](cocos-project/assets/cosmos/scripts/proxies/cosmos-proxy.ts) · [天体实现](cocos-project/assets/cosmos/res/prefabs)
 
-仓库收录了原工程全部 152 个 TypeScript 文件（含 6 个类型声明）、37 个着色器源文件及相应元数据。**网页从这里的 TypeScript 编译项目逻辑，不使用参赛包中的 JavaScript。** 上游场景包、图像、字库和原声未纳入 Git。首次构建需联网获取资源，运行不需要 OpenHarmony、DevEco Studio 或 Cocos Creator 编辑器。
+WebGL 开发分支收录了原工程全部 152 个 TypeScript 文件（含 6 个类型声明）、37 个着色器源文件及相应元数据。**网页从这里的 TypeScript 编译项目逻辑，不使用参赛包中的 JavaScript。** 同仓库的 [原工程备份分支](https://github.com/Xtaiyang/cocosmos-web/tree/upstream/xkswz) 保存完整的 Creator 工程（含场景、预制体、材质和模型），以及可恢复原始提交记录和 HAP 的 Git 备份。运行网页不需要 OpenHarmony、DevEco Studio 或 Cocos Creator 编辑器。
 
 ## 在 Mac 上运行
 
@@ -24,7 +24,9 @@ npm test
 npm start
 ```
 
-打开 <http://127.0.0.1:8173/>，不要双击 HTML。按 `Ctrl+C` 停止。首次获取上游需要能访问 GitCode 和 GitHub，建议预留 2 GB 磁盘空间。后续启动只需 `npm start`。
+打开 <http://127.0.0.1:8173/>。按 `Ctrl+C` 停止。首次安装还需访问 npm 和 GitHub 获取依赖与引擎，建议预留 4 GB 磁盘空间。后续启动只需 `npm start`。
+
+如果只克隆了开发分支，请先执行 `git fetch origin upstream/xkswz:refs/remotes/origin/upstream/xkswz`，再运行 `npm run setup`。也可以把完整 Git 备份放到 `.upstream/xkswz.bundle` 后运行 `npm run setup`。
 
 滚轮缩放，拖动旋转。手机按横屏设计，单指旋转，双指缩放。右上角「快速漫游」可以跳转，左下角可查找天体。为便于看清，部分星体显示尺寸有放大，实际倍率以界面为准。
 
@@ -88,11 +90,11 @@ npm run scripts
 
 ## 构建边界
 
-`setup` 将固定版本的 [参赛工程](https://gitcode.com/cocos_projects/xkswz/tree/8cba60886f0edaaf30045d45b4281ea799ea3d07) 和 [Cocos Engine 3.8.3](https://github.com/cocos/cocos-engine/tree/3.8.3) 放入 `.upstream/`。`build` 从源码编译 HTML5 引擎，校验参赛 HAP 的摘要，提取场景和资源，跳过其中的 JavaScript、原音频与原生库。
+`setup` 优先从本地 Git 备份还原固定版本的参赛工程。没有备份时从 [GitCode 原工程](https://gitcode.com/cocos_projects/xkswz/tree/8cba60886f0edaaf30045d45b4281ea799ea3d07) 下载。`setup` 同时将固定版本的 [Cocos Engine 3.8.3](https://github.com/cocos/cocos-engine/tree/3.8.3) 放入 `.upstream/`。`build` 从源码编译 HTML5 引擎，校验参赛 HAP 的摘要，提取场景和资源，跳过其中的 JavaScript、原音频与原生库。
 
 [脚本构建器](tools/scripts.cjs) 读取本仓库的 TypeScript、模块别名和组件 UUID，用 Babel 与 Rollup 生成 SystemJS 模块。`npm run scripts` 只更新这些模块。`npm test` 运行类型检查，并检查组件注册、启动配置、音频和许可文件。
 
-**资源边界**：这不是完整的 Creator 编辑器工程。场景、预制体、材质和着色器仍使用参赛包内导出的资源。仓库中的 `.effect` 和 `.chunk` 供继续开发，修改后需要重新导出相关资源或另接资源转换步骤，`npm run scripts` 不会编译它们。
+**资源编辑**：从备份分支取出完整的 Creator 工程进行编辑。WebGL 的场景、预制体、材质和着色器来自参赛包内导出的资源。修改这些文件后需要重新导出并接入网页资源构建流程。`npm run scripts` 只编译 TypeScript。
 
 ## 许可与贡献
 
